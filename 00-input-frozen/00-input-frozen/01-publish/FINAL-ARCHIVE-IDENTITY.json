@@ -1,0 +1,36 @@
+{
+ "schema": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01/archive-identity/v2",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01",
+ "generated_at_utc": "2026-12-29T03:33:28.690826+00:00",
+ "containers": {
+  "V0_dev_frozen_authoritative_zip": {
+   "bytes": 287604175,
+   "sha256": "3cd36ba027bb1255b7e1eb5c057c0b6b7598e75fcd4cb565ed83cf0a65804e4f",
+   "members": 59,
+   "directory_entries": 0,
+   "role": "原始历史证据的权威冻结容器（唯一权威，未修改）"
+  },
+  "codeload_repo_archive": {
+   "bytes": 287621057,
+   "sha256": "35ffb5015b3538d782bd8624d241b0226277c65188d7e7b94e4154fd10c28684",
+   "raw_entries": 80,
+   "file_members": 62,
+   "directory_entries": 18,
+   "role": "部署仓库 main 分支的 codeload 归档；59 内容成员逐字节一致"
+  }
+ },
+ "uncompressed_extras": {
+  ".gitattributes": 8,
+  ".nojekyll": 0,
+  "index.html": 26721,
+  "total": 26729
+ },
+ "identity_relation": "同一冻结内容的两个不同 ZIP 容器；59 个内容成员逐字节一致；codeload 容器多 3 个仓库根文件（解压合计 26,729B）与 18 个目录条目；每个成员名带 58 字符顶层前缀并含 9B extra field。",
+ "conclusion": "DIFFERENT_ARCHIVE_EXPLAINED",
+ "authoritative_zip_whole_file_sha256_measured": "3cd36ba027bb1255b7e1eb5c057c0b6b7598e75fcd4cb565ed83cf0a65804e4f",
+ "evidence_files": [
+  "FINAL-ARCHIVE-BYTE-ACCOUNTING.json",
+  "FINAL-ARCHIVE-STRUCTURE-ANALYSIS.json",
+  "FINAL-ARCHIVE-MEMBER-COMPARISON.json"
+ ]
+}

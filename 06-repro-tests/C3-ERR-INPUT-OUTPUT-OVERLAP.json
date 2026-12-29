@@ -1,0 +1,11 @@
+{
+ "test": "C3-ERR-INPUT-OUTPUT-OVERLAP",
+ "command": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe -X utf8 -B -I D:\\DLOS-REPRO-TEST\\Correction-03\\02-scripts\\run_all_verifications.py --output-dir D:\\DLOS-REPRO-TEST\\Correction-03\\01-publish\\overlap",
+ "cwd": "D:/DLOS-REPRO-TEST",
+ "exit_code": 2,
+ "stdout": "",
+ "stderr": "ERROR (portable_paths): input publish directory and output directory overlap: D:\\DLOS-REPRO-TEST\\Correction-03\\01-publish vs D:\\DLOS-REPRO-TEST\\Correction-03\\01-publish\\overlap\n",
+ "expected_exit_zero": false,
+ "exit_code_ok": true,
+ "generated_at_utc": "2026-12-29T09:40:34.338357+00:00"
+}

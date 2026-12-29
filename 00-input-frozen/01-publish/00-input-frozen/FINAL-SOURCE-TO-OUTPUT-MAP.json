@@ -1,0 +1,43 @@
+{
+ "schema": ".../final-source-to-output-map/v1",
+ "task": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02",
+ "generated_at_utc": "2026-12-28T18:59:16.124180+00:00",
+ "versions": {
+  "V0": "桌面 DLOS-GLM-Round03-Phase2-STABILITY-EVIDENCE-FREEZE-01（+权威 ZIP）",
+  "V1": "桌面 DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT",
+  "V2": "桌面 DLOS-GLM-Phase2-STABILITY-EVIDENCE-AUDIT-CORRECTION-01",
+  "V3": "本目录"
+ },
+ "file_mapping": [
+  {
+   "V1_original": "GLM-STABILITY-EVIDENCE-AUDIT-REPORT.md",
+   "V2_counterpart": "同报告（Correction-01 修复表格/口径）",
+   "V3_counterpart": "GLM-STABILITY-EVIDENCE-AUDIT-REPORT.md 的最终版收录于此 changelog 引用链",
+   "modified_in_V3": false,
+   "reason": "V2 已修复；V3 仅复核",
+   "orig_sha256": "见 V1 SHA256SUMS"
+  },
+  {
+   "V2_original": "CORRECTION-01-ARCHIVE-IDENTITY-REVIEW.json",
+   "V3_counterpart": "FINAL-ARCHIVE-BYTE-ACCOUNTING.json + FINAL-ARCHIVE-STRUCTURE-ANALYSIS.json",
+   "modified_in_V3": true,
+   "reason": "uncompressed_extras=0 字段错误 + 残差 9,894B 需结构级分解",
+   "orig_sha256": "见 CORRECTION-01-SHA256SUMS.txt"
+  },
+  {
+   "V2_original": "GLM-VIDEO-SEGMENT-VERIFICATION.json",
+   "V3_counterpart": "FINAL-RUN04-VIDEO-REVIEW.json + FINAL-VIDEO-BOUNDARY-MATRIX.json",
+   "modified_in_V3": true,
+   "reason": "口径统一 + 独立复算（非沿用）",
+   "orig_sha256": "见 CORRECTION-01-SHA256SUMS.txt"
+  },
+  {
+   "V2_original": "CORRECTION-01-PACKAGE-IDENTITY.json",
+   "V3_counterpart": "FINAL-DELIVERABLE-INVENTORY.json + FINAL-HASH-COVERAGE-MATRIX.json + FINAL-PACKAGE-IDENTITY.json",
+   "modified_in_V3": true,
+   "reason": "deliverable_count=13 与 sums 11 条的覆盖口径问题 → 全量覆盖矩阵",
+   "orig_sha256": "见 CORRECTION-01-SHA256SUMS.txt"
+  }
+ ],
+ "unchanged_files": "V1/V2 中未列出的文件全部未修改（哈希见各自包身份文件）"
+}

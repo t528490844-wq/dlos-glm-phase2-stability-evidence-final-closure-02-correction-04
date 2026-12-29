@@ -1,0 +1,17 @@
+{
+ "schema": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01/closure-02-package-identity/v2",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01",
+ "generated_at_utc": "2026-12-29T03:32:09.955514+00:00",
+ "frozen_at_utc": "2026-12-29T03:32:09.955514+00:00",
+ "package_file_count": 66,
+ "package_total_bytes": 18095928,
+ "outer_sums_files": 64,
+ "outer_sums_total_bytes": 18087657,
+ "package_fingerprint_sha256": "c4bc0a3053d4fc3da772e2b8efeeba34db449c638b5a584cf88a5f646080c524",
+ "fingerprint_definition": "sha256 over domain header 'DLOS-CORRECTION-01-FINGERPRINT-v2\\n' + sorted 64 lines 'path  bytes  sha256' (LF, trailing LF); this identity file and FINAL-CLOSURE-02-SHA256SUMS.txt are the only files outside the listing",
+ "outer_sums_sha256": "9cd56abca0fafd76e669998cd669274cd7166f3ad93438616e29d319637e1c01",
+ "layer1_sums_file": "FINAL-SHA256SUMS.txt",
+ "layer1_sums_sha256": "759b3c90cad78347ffa7e58932441e8aeeac889891462b6f5de119d9136b4f14",
+ "self_reference_policy": "Neither this identity file nor FINAL-CLOSURE-02-SHA256SUMS.txt appears in the 64-entry list; both are covered by the package-root SHA256SUMS.txt and the outer ZIP sidecar.",
+ "outer_zip": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01.zip（由包外 .sha256 凭据覆盖，无循环哈希）"
+}

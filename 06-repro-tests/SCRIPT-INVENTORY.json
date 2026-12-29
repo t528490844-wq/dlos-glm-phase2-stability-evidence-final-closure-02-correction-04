@@ -1,0 +1,186 @@
+{
+ "generated_at_utc": "2026-12-29T09:56:13.584973+00:00",
+ "script_version": "c3_p2_write_reports.py/1.1-deployment-gated",
+ "script_count": 16,
+ "all_portable": true,
+ "runtime": {
+  "python_version": "3.13.14",
+  "platform": "win32",
+  "third_party_dependencies": []
+ },
+ "test_exit_codes": {
+  "C1-DEFAULT-NO-ARGS": 0,
+  "C2-EXPLICIT-ARGS-INDEPENDENT-COPY": 0,
+  "C4-CWD-PROJECT-ROOT": 0,
+  "C4-CWD-EXTERNAL-TEMP": 0,
+  "C4-CWD-OTHER-DISK": 0,
+  "C3-ERR-MISSING-ZIP": 2,
+  "C3-ERR-MISSING-PUBLISH": 2,
+  "C3-ERR-INVALID-ROOT": 2,
+  "C3-ERR-UNWRITABLE-OUTPUT": 2,
+  "C3-ERR-INPUT-OUTPUT-OVERLAP": 2,
+  "C3-ERR-FROZEN-OVERLAP": 2
+ },
+ "scripts": [
+  {
+   "path": "02-scripts/c3_p0_freeze_input.py",
+   "bytes": 4948,
+   "sha256": "c4ede42af6375680ac2119b8c9d02ebc4c9930fda58d3ed5d5c4458712ab071c",
+   "script_version": "c3_p0_freeze_input.py/1.0",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/c3_p0_freeze_input.py"
+  },
+  {
+   "path": "02-scripts/c3_p1_run_repro_tests.py",
+   "bytes": 7545,
+   "sha256": "f593bd453859842dc28b69ca38e09f309e61ea2d6d691ef4e607564ceab49659",
+   "script_version": "c3_p1_run_repro_tests.py/1.0",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/c3_p1_run_repro_tests.py"
+  },
+  {
+   "path": "02-scripts/c3_p2_write_reports.py",
+   "bytes": 17066,
+   "sha256": "607ec438d53e34942cedc84adecf1c4937b4bd544e456f58b3d0667970806c5e",
+   "script_version": "c3_p2_write_reports.py/1.1-deployment-gated",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/c3_p2_write_reports.py"
+  },
+  {
+   "path": "02-scripts/c3_p3_build_archive.py",
+   "bytes": 6855,
+   "sha256": "ce34049be5517962bb566a126459e983a2ec9498b85fbfe6c38294f7b8c3f00f",
+   "script_version": "c3_p3_build_archive.py/1.1-strict-dag",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/c3_p3_build_archive.py"
+  },
+  {
+   "path": "02-scripts/c3_p4_deploy_verify.py",
+   "bytes": 11865,
+   "sha256": "b03ce95d171c1724dc34e1fe95f7cf24497c52b0268aa0ef3753402487e647e2",
+   "script_version": "c3_p4_deploy_verify.py/1.2-final-dag",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/c3_p4_deploy_verify.py"
+  },
+  {
+   "path": "02-scripts/p0_freeze_input.py",
+   "bytes": 10932,
+   "sha256": "658a0c1027ab1e64232b98d6a91a187ca091aa83209ccf89e62e20df12035c82",
+   "script_version": "p0_freeze_input.py/1.0",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/p0_freeze_input.py"
+  },
+  {
+   "path": "02-scripts/p1_generate_publish.py",
+   "bytes": 8948,
+   "sha256": "346eaf2d302f94953b06db30a36bd26891ae3b162e362c59f5f4b06c71e75fd0",
+   "script_version": "p1_generate_publish.py/1.0",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/p1_generate_publish.py"
+  },
+  {
+   "path": "02-scripts/p2_generate_publish_manifest.py",
+   "bytes": 8592,
+   "sha256": "efe4944b2306e936ad0edb4fe5f0f90b973a212c4563ad75f5ceed914a482689",
+   "script_version": "p2_generate_publish_manifest.py/1.0",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/p2_generate_publish_manifest.py"
+  },
+  {
+   "path": "02-scripts/p3_build_final_archive.py",
+   "bytes": 3851,
+   "sha256": "760602af439401edb3965fc353805188131c79e73a1562a43dde923d6e75339d",
+   "script_version": "p3_build_final_archive.py/1.0",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/p3_build_final_archive.py"
+  },
+  {
+   "path": "02-scripts/p4_verify_archive.py",
+   "bytes": 9472,
+   "sha256": "481c6ccb89e921b63d37f0cbdaa0e0d8b04c8d4744944d09ae6e8b3433c08478",
+   "script_version": "p4_verify_archive.py/2.0-portable",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/p4_verify_archive.py"
+  },
+  {
+   "path": "02-scripts/p5_generate_external_identity.py",
+   "bytes": 10267,
+   "sha256": "43d3c4b40db11eb9274f03b2b27f823aa5daef66a581b30f3e969e1c51f1829c",
+   "script_version": "p5_generate_external_identity.py/1.0",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/p5_generate_external_identity.py"
+  },
+  {
+   "path": "02-scripts/p6_deploy_and_verify.py",
+   "bytes": 11441,
+   "sha256": "36226539afd83e1303df220f9115bc78975f4e0a39b8fb7e93963380148e1251",
+   "script_version": "p6_deploy_and_verify.py/1.0",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/p6_deploy_and_verify.py"
+  },
+  {
+   "path": "02-scripts/p7_write_reports.py",
+   "bytes": 9835,
+   "sha256": "5bbbdd63934a1b666c8f941d049f5537f0e26f68ac793faf2be7c1a1926c938e",
+   "script_version": "p7_write_reports.py/1.0",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/p7_write_reports.py"
+  },
+  {
+   "path": "02-scripts/p8_write_delivery_docs.py",
+   "bytes": 5618,
+   "sha256": "53f7224da58edd919dc792c808fecd1bf06a4f88a401f2523eb1a562e751d5b8",
+   "script_version": "p8_write_delivery_docs.py/1.0",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/p8_write_delivery_docs.py"
+  },
+  {
+   "path": "02-scripts/portable_paths.py",
+   "bytes": 6213,
+   "sha256": "268a3374ab912568a438984114f35799e3eecc8f0d01af0c2e53fe9e4c18810a",
+   "script_version": "1.0-portable",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/portable_paths.py"
+  },
+  {
+   "path": "02-scripts/run_all_verifications.py",
+   "bytes": 13257,
+   "sha256": "2c683b32f9e6c570d4d3f6f8c5e400576c9fd175bdfabc2845c3f0d50bcd3490",
+   "script_version": "run_all_verifications.py/2.0-portable",
+   "imports_portable_paths": true,
+   "hardcoded_absolute_user_path": false,
+   "dependencies": "Python 3.x standard library only (portable_paths.py for path resolution)",
+   "standard_command": "python -X utf8 -B -I 02-scripts/run_all_verifications.py"
+  }
+ ]
+}

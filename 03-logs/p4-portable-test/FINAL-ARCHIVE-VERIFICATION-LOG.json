@@ -1,0 +1,65 @@
+{
+ "generated_at_utc": "2026-12-29T09:39:55.020088+00:00",
+ "verification_started_at_utc": "2026-12-29T09:39:53.949032+00:00",
+ "script_version": "p4_verify_archive.py/2.0-portable",
+ "verification_dir": "C:/Users/SHAONV~1/AppData/Local/Temp/c3-verify-extract-rr6pn286",
+ "path_context": {
+  "root": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-03",
+  "publish": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-03/01-publish",
+  "archive": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-03/FINAL-ARCHIVE.zip",
+  "output": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-03/03-logs/p4-portable-test"
+ },
+ "verification_dir_outside_build_dir": true,
+ "archive_filename": "FINAL-ARCHIVE.zip",
+ "archive_size_bytes": 32561638,
+ "archive_sha256": "45c96d6d5ecc23623a60fc105d32b7818cf2ce0eabe2bf5641896718096c4ec1",
+ "archive_member_count": 177,
+ "archive_directory_entry_count": 0,
+ "archive_uncompressed_total_bytes": 36377175,
+ "publish_file_count": 177,
+ "publish_total_bytes": 36377175,
+ "extracted_file_count": 177,
+ "extracted_total_bytes": 36377175,
+ "testzip": null,
+ "crc_failures": [],
+ "duplicate_members": [],
+ "unsafe_paths": [],
+ "case_conflict_paths": [],
+ "size_mismatches": [],
+ "sha256_mismatches": [],
+ "missing_extracted_files": [],
+ "extra_extracted_files": [],
+ "directory_structure_match": true,
+ "sha256sums_check": {
+  "entries": 175,
+  "mismatches": [],
+  "missing": [],
+  "extra": [],
+  "status": "PASS"
+ },
+ "identity_member_check": {
+  "entries": 177,
+  "mismatches": [],
+  "self_reference_entry": {
+   "path": "CORRECTION-01-ARCHIVE-IDENTITY.json",
+   "bytes": 31914,
+   "sha256": null,
+   "self_reference": true,
+   "covered_by": "04-external-identity/FINAL-PUBLISH-MANIFEST.json"
+  },
+  "self_reference_ok": true,
+  "root_total_bytes": 36377175
+ },
+ "statuses": {
+  "ARCHIVE_CRC_STATUS": "PASS",
+  "ARCHIVE_TESTZIP_STATUS": "PASS",
+  "DUPLICATE_PATH_STATUS": "PASS",
+  "PATH_SAFETY_STATUS": "PASS",
+  "EXTRACTION_STATUS": "PASS",
+  "FILE_BY_FILE_SIZE_STATUS": "PASS",
+  "FILE_BY_FILE_SHA256_STATUS": "PASS",
+  "ARCHIVE_MEMBER_MAPPING_STATUS": "PASS",
+  "SELF_REFERENCE_POLICY_STATUS": "PASS"
+ },
+ "all_verification_checks_passed": true
+}

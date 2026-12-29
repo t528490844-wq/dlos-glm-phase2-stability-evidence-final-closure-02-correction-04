@@ -1,0 +1,86 @@
+{
+ "schema": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01/archive-byte-accounting/v2",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01",
+ "generated_at_utc": "2026-12-29T03:33:28.690778+00:00",
+ "method": "Raw byte parsing of EOCD + Central Directory + Local File Headers; disjoint byte regions; direction = codeload minus dev; no heuristic estimation.",
+ "counterpart_archives": {
+  "dev_authoritative_frozen_zip": {
+   "path": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Round03-Phase2-STABILITY-EVIDENCE-FREEZE-01.zip",
+   "bytes": 287604175,
+   "sha256": "3cd36ba027bb1255b7e1eb5c057c0b6b7598e75fcd4cb565ed83cf0a65804e4f",
+   "raw_entries": 59,
+   "file_members": 59,
+   "directory_entries": 0
+  },
+  "codeload_repo_archive": {
+   "path": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-INDEPENDENT-AUDIT/_input_archive_main.zip",
+   "bytes": 287621057,
+   "sha256": "35ffb5015b3538d782bd8624d241b0226277c65188d7e7b94e4154fd10c28684",
+   "raw_entries": 80,
+   "file_members": 62,
+   "directory_entries": 18
+  }
+ },
+ "direction_definition": "Each decomposition value = bytes in codeload archive minus corresponding bytes in dev archive; positive means codeload is larger.",
+ "region_definitions": {
+  "A": "compressed data of the 59 common content members (codeload - dev)",
+  "B": "local file header bytes (30 + name + extra) of the 59 common content members (codeload - dev)",
+  "C": "central directory entry bytes (46 + name + extra + comment) of the 59 common content members (codeload - dev)",
+  "D": "compressed data of the 3 extra root files (.gitattributes, .nojekyll, index.html)",
+  "E": "local file header bytes of the 3 extra root files",
+  "F": "central directory entry bytes of the 3 extra root files",
+  "G": "local file header bytes of the 18 codeload directory entries",
+  "H": "central directory entry bytes of the 18 codeload directory entries",
+  "I": "EOCD region bytes (22 + comment length) difference"
+ },
+ "raw_size_delta": 16882,
+ "decomposition": {
+  "A_common59_compressed_data_delta": -3560,
+  "B_common59_local_header_delta": 3953,
+  "C_common59_central_directory_delta": 3953,
+  "D_extra3_compressed_data": 5274,
+  "E_extra3_local_header": 324,
+  "F_extra3_central_directory": 372,
+  "G_dir18_local_header": 3119,
+  "H_dir18_central_directory": 3407,
+  "I_eocd_region_delta": 40
+ },
+ "sum_check": 16882,
+ "unexplained_residual": 0,
+ "ARCHIVE_BYTE_ACCOUNTING_STATUS": "PASS",
+ "layout_checks": {
+  "dev": {
+   "file_size": 287604175,
+   "local_headers_and_data_total": 287595016,
+   "central_directory_total": 9137,
+   "eocd_region_total": 22,
+   "accounted_sum": 287604175,
+   "unaccounted": 0,
+   "layout_continuous": true,
+   "has_zip64": false,
+   "actual_data_descriptor_bytes_per_entry": 0
+  },
+  "codeload": {
+   "file_size": 287621057,
+   "local_headers_and_data_total": 287604126,
+   "central_directory_total": 16869,
+   "eocd_region_total": 62,
+   "accounted_sum": 287621057,
+   "unaccounted": 0,
+   "layout_continuous": true,
+   "has_zip64": false,
+   "actual_data_descriptor_bytes_per_entry": 0
+  },
+  "eocd_comment_bytes": "31393462383432663562656362316338346461373964343066343861663264303133616231343132",
+  "eocd_comment_text": "194b842f5becb1c84da79d40f48af2d013ab1412",
+  "flag_bit3_note": "Both archives contain no actual data descriptor bytes: local headers carry CRC/sizes inline and local layout is contiguous to cd_offset (actual_data_descriptor_bytes_per_entry=0).",
+  "extra_field_note": "codeload entries carry a 9-byte extra field (0x5554 timestamp extra); dev entries carry none."
+ },
+ "prior_v3_error": {
+  "old_sum_check": 23408,
+  "old_raw_size_delta": 16882,
+  "old_unexplained_residual": 0,
+  "root_cause": "V3 FINAL-ARCHIVE-BYTE-ACCOUNTING.json listed E=3443 and F=3779 (which already include the 18 directory entries' local 3119B and central 3407B) AND separately listed G=3119 and H=3407, double-counting directory entries by 3,119+3,407=6,526B. Correct E=324, F=372. 23,408-6,526=16,882.",
+  "old_p2_forensics_error": "_p2_archive_forensics.json assumed 16 bytes of data descriptor per bit3 entry (delta -64+16=-48) and summed overlapping sub-fields (name_len/extra_len) into TOTAL=32,705, producing unaccounted -944/-896 in the structure analysis."
+ }
+}

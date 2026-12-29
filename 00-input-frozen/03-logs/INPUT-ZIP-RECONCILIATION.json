@@ -1,0 +1,60 @@
+{
+ "generated_at_utc": "2026-12-29T08:20:10.510579+00:00",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-02",
+ "selected_authoritative_input_zip": {
+  "path": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01.zip",
+  "archive_size_bytes": 32580742,
+  "archive_sha256": "520e9fe159de5c8b1e0de7ad8856c6eaab25911bb9b5631d138ffe1e3460f511",
+  "selection_basis": "Only this ZIP physically exists as the delivered archive; its whole-file SHA-256 matches the external sidecar and its 177 members match the 177 local C1 files byte-for-byte after independent extraction. Historical log declarations refer to intermediate pass1/pass2 builds whose ZIP files no longer exist on disk."
+ },
+ "distinct_zip_identities": 3,
+ "declarations": [
+  {
+   "identity_source": "actual_input_zip_on_disk + external_sidecar",
+   "evidence_files": [
+    "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01.zip",
+    "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01.zip.sha256"
+   ],
+   "archive_size_bytes": 32580742,
+   "archive_sha256": "520e9fe159de5c8b1e0de7ad8856c6eaab25911bb9b5631d138ffe1e3460f511",
+   "sidecar_content": "520e9fe159de5c8b1e0de7ad8856c6eaab25911bb9b5631d138ffe1e3460f511  32580742  DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01.zip",
+   "sidecar_consistent": true,
+   "status": "AUTHORITATIVE_INPUT_ZIP"
+  },
+  {
+   "identity_source": "CORRECTION-01 03-logs/s9_build_final_archive.json",
+   "evidence_files": [
+    "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01/03-logs/s9_build_final_archive.json"
+   ],
+   "archive_size_bytes": 32579203,
+   "archive_sha256": "71bdacb62f6c7f6b96aa15bad2e31a327f454732174cb317fb5f3da2cd7135b3",
+   "matches_actual_zip": false,
+   "status": "HISTORICAL_BUILD_RECORD_SUPERSEDED"
+  },
+  {
+   "identity_source": "Desktop/CORRECTION-01-S9-PASS1-STDOUT.json",
+   "evidence_files": [
+    "CORRECTION-01-S9-PASS1-STDOUT.json"
+   ],
+   "archive_size_bytes": 32580638,
+   "archive_sha256": "120151de093944a0dc294f1482981ef27cd8b90d9f37a176365182d31af4b30b",
+   "matches_actual_zip": false,
+   "status": "HISTORICAL_BUILD_RECORD_SUPERSEDED"
+  }
+ ],
+ "historical_logs_preserved_unmodified": true,
+ "input_zip_independent_unpack": {
+  "zip_member_count": 177,
+  "zip_directory_entries": 0,
+  "duplicate_members": 0,
+  "unsafe_paths": [],
+  "testzip": null,
+  "member_path_prefix": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01/",
+  "extracted_file_count": 177,
+  "extracted_total_bytes": 36379717,
+  "local_file_count": 177,
+  "file_by_file_mismatches": [],
+  "extra_extracted_files": [],
+  "all_members_match_local": true
+ }
+}

@@ -1,0 +1,4 @@
+  File "C:\Users\SHAONVDEMENG\Desktop\DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01\02-scripts\s7_final_verification.py", line 138
+    add("V-10", ok_gc, {"checks": gc["checks_passed"], "/", gc["checks_total"],
+                                                         ^
+SyntaxError: ':' expected after dictionary key

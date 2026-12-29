@@ -1,0 +1,11 @@
+{
+ "test": "C3-ERR-MISSING-ZIP",
+ "command": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe -X utf8 -B -I D:\\DLOS-REPRO-TEST\\Correction-03\\02-scripts\\run_all_verifications.py --archive D:\\DLOS-REPRO-TEST\\Correction-03\\DOES-NOT-EXIST.zip",
+ "cwd": "D:/DLOS-REPRO-TEST",
+ "exit_code": 2,
+ "stdout": "",
+ "stderr": "ERROR (portable_paths): archive ZIP does not exist: D:\\DLOS-REPRO-TEST\\Correction-03\\DOES-NOT-EXIST.zip (use --archive to specify)\n",
+ "expected_exit_zero": false,
+ "exit_code_ok": true,
+ "generated_at_utc": "2026-12-29T09:40:33.947705+00:00"
+}

@@ -1,0 +1,71 @@
+{
+ "png_path": "FRAME-EVIDENCE/seg-012-174809Z-last.png",
+ "png_sha256": "385d0535e2e395804714df85e7d818e6d839f87a54540c10fa65b9de1076cc24",
+ "png_bytes": 565710,
+ "png_pixel_identical_to_decoded_last_frame": true,
+ "decoded_last_frame_stats": {
+  "shape": [
+   720,
+   1280,
+   3
+  ],
+  "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+  "dtype": "uint8",
+  "mean_bgr": 105.372883,
+  "median_bgr": 130.0,
+  "max_bgr": 255,
+  "min_bgr": 0,
+  "channel_means_bgr": [
+   109.785525,
+   109.001381,
+   97.331742
+  ],
+  "channel_medians_bgr": [
+   130.0,
+   131.0,
+   129.0
+  ],
+  "mean_gray": 105.487718,
+  "median_gray": 130.0,
+  "max_gray": 254,
+  "dark_pixel_fraction_gray_lt_10": 0.00718,
+  "dark_pixel_fraction_gray_lt_20": 0.019396,
+  "dark_pixel_fraction_gray_lt_40": 0.056592,
+  "is_dark_under_declared_rule": false,
+  "is_dark_under_legacy_mean40_rule": false
+ },
+ "png_stats": {
+  "shape": [
+   720,
+   1280,
+   3
+  ],
+  "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+  "dtype": "uint8",
+  "mean_bgr": 105.372883,
+  "median_bgr": 130.0,
+  "max_bgr": 255,
+  "min_bgr": 0,
+  "channel_means_bgr": [
+   109.785525,
+   109.001381,
+   97.331742
+  ],
+  "channel_medians_bgr": [
+   130.0,
+   131.0,
+   129.0
+  ],
+  "mean_gray": 105.487718,
+  "median_gray": 130.0,
+  "max_gray": 254,
+  "dark_pixel_fraction_gray_lt_10": 0.00718,
+  "dark_pixel_fraction_gray_lt_20": 0.019396,
+  "dark_pixel_fraction_gray_lt_40": 0.056592,
+  "is_dark_under_declared_rule": false,
+  "is_dark_under_legacy_mean40_rule": false
+ },
+ "visual_description": "桌面画面整体变暗（含 Windows 激活弹窗与 DLOS-OBSERVER 17:59:20Z seg=012 frame=11460 烙印），非黑屏；中位灰度 130、最大灰度 254、近黑像素占比仅 1.94%（gray<20）。",
+ "verdict_basis": "原始 PNG 与解码末帧逐像素一致；在固定阈值下 is_dark=false；旧 mean<40 规则同样为 false。FINAL-VIDEO-BOUNDARY-MATRIX.json 与 V3 最终报告中的 last_frame_dark=true / 末帧黑屏 无像素证据支撑，已更正。",
+ "last_frame_dark_status": "PROVEN_FALSE"
+}

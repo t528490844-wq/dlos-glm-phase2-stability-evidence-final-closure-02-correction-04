@@ -1,0 +1,11 @@
+{
+ "test": "C3-ERR-UNWRITABLE-OUTPUT",
+ "command": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe -X utf8 -B -I D:\\DLOS-REPRO-TEST\\Correction-03\\02-scripts\\run_all_verifications.py --output-dir D:\\DLOS-REPRO-TEST\\Correction-03\\BLOCKED-OUTPUT-FILE",
+ "cwd": "D:/DLOS-REPRO-TEST",
+ "exit_code": 2,
+ "stdout": "",
+ "stderr": "ERROR (portable_paths): output directory is not writable: D:\\DLOS-REPRO-TEST\\Correction-03\\BLOCKED-OUTPUT-FILE ([WinError 183] 当文件已存在时，无法创建该文件。: 'D:\\\\DLOS-REPRO-TEST\\\\Correction-03\\\\BLOCKED-OUTPUT-FILE')\n",
+ "expected_exit_zero": false,
+ "exit_code_ok": true,
+ "generated_at_utc": "2026-12-29T09:40:34.238183+00:00"
+}

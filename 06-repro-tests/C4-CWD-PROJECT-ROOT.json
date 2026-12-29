@@ -1,0 +1,11 @@
+{
+ "test": "C4-CWD-PROJECT-ROOT",
+ "command": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe -X utf8 -B -I D:\\DLOS-REPRO-TEST\\Correction-03\\02-scripts\\run_all_verifications.py",
+ "cwd": "D:/DLOS-REPRO-TEST/Correction-03",
+ "exit_code": 0,
+ "stdout": "{\n \"INPUT_BASELINE_STATUS\": \"PASS\",\n \"PUBLISH_DIRECTORY_STATUS\": \"PASS\",\n \"PUBLISH_FILE_COUNT\": 177,\n \"PUBLISH_TOTAL_BYTES\": 36377175,\n \"PUBLISH_MANIFEST_STATUS\": \"PASS\",\n \"ARCHIVE_BUILD_STATUS\": \"PASS\",\n \"ARCHIVE_FILE_SIZE\": 32561638,\n \"ARCHIVE_SHA256\": \"45c96d6d5ecc23623a60fc105d32b7818cf2ce0eabe2bf5641896718096c4ec1\",\n \"ARCHIVE_MEMBER_COUNT\": 177,\n \"ARCHIVE_CRC_STATUS\": \"PASS\",\n \"ARCHIVE_TESTZIP_STATUS\": \"PASS\",\n \"DUPLICATE_PATH_STATUS\": \"PASS\",\n \"PATH_SAFETY_STATUS\": \"PASS\",\n \"EXTRACTION_STATUS\": \"PASS\",\n \"EXTRACTED_FILE_COUNT\": 177,\n \"FILE_BY_FILE_SIZE_STATUS\": \"PASS\",\n \"FILE_BY_FILE_SHA256_STATUS\": \"PASS\",\n \"ARCHIVE_MEMBER_MAPPING_STATUS\": \"PASS\",\n \"SELF_REFERENCE_POLICY_STATUS\": \"PASS\",\n \"ARCHIVE_IDENTITY_STATUS\": \"PASS\",\n \"SIDECAR_STATUS\": \"PASS\",\n \"JSON_SCHEMA_STATUS\": \"PASS\",\n \"E3_E4_STATUS_REVIEW\": \"PASS\",\n \"DEPLOYMENT_IDENTITY_STATUS\": \"PASS\",\n \"OVERALL_CORRECTION_02_STATUS\": \"PASS\"\n}\n",
+ "stderr": "",
+ "expected_exit_zero": true,
+ "exit_code_ok": true,
+ "generated_at_utc": "2026-12-29T09:40:31.965239+00:00"
+}

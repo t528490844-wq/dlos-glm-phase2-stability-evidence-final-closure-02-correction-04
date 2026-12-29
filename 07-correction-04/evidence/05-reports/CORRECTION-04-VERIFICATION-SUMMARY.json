@@ -1,0 +1,81 @@
+{
+ "generated_at_utc": "2026-12-29T10:36:55.703329+00:00",
+ "script_version": "c4_p8_write_final_reports.py/1.0",
+ "task": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-04",
+ "checks": {
+  "A_INPUT_FREEZE": "PASS",
+  "B_DIFFERENCE_ANALYSIS": "PASS",
+  "C_AUTHORITATIVE_PUBLISH_SET": "PASS",
+  "D_EXTERNAL_ARCHIVE_IDENTITY": "PASS",
+  "E_SHA_SIDECAR": "PASS",
+  "F_MEMBER_LIST": "PASS",
+  "G_PUBLISH_MANIFEST": "PASS",
+  "H_ZIP_INTEGRITY": "PASS",
+  "I_INDEPENDENT_EXTRACT": "PASS",
+  "J_PORTABILITY": "PASS",
+  "K_NEGATIVE_TESTS": "PASS",
+  "L_HISTORICAL_IDENTITY": "PASS",
+  "M_DEPLOYMENT_CONSISTENCY": "PENDING",
+  "N_REPORT_COMPLETENESS": "PASS",
+  "O_DELIVERY_COMPLETENESS": "PASS",
+  "P_TRACEABILITY": "PASS"
+ },
+ "counts_by_scope": {
+  "correction_03_local_input_files": 668,
+  "correction_03_local_input_bytes": 142680401,
+  "correction_03_uploaded_zip_members": 664,
+  "correction_03_uploaded_zip_directory_entries": 0,
+  "correction_03_uploaded_zip_uncompressed_bytes": 142466266,
+  "correction_03_uploaded_zip_size_bytes": 130508759,
+  "correction_03_uploaded_zip_sha256": "eb693ec404dc55f3775cac8e2a42e5e40942bbea88bda2e481fb3e6b4669654c",
+  "correction_02_original_publish_files": 177,
+  "correction_02_original_publish_bytes": 36377175,
+  "correction_02_original_zip_size_bytes": 32561638,
+  "correction_02_original_zip_sha256": "45c96d6d5ecc23623a60fc105d32b7818cf2ce0eabe2bf5641896718096c4ec1",
+  "correction_02_original_zip_members": 177,
+  "correction_04_publish_files": 693,
+  "correction_04_publish_bytes": 143075177,
+  "correction_04_outer_zip_members": 693,
+  "correction_04_outer_zip_directory_entries": 0,
+  "correction_04_outer_zip_uncompressed_bytes": 143075177,
+  "correction_04_outer_zip_size_bytes": 130649408,
+  "correction_04_outer_zip_sha256": "76083293888802c393d0090aa06655711b3394f1db304e8129f885b835018a06",
+  "correction_04_github_pages_deployed_files": 0,
+  "correction_04_github_pages_sha_verified_files": 0
+ },
+ "four_file_difference": {
+  "count": 4,
+  "bytes": 214135,
+  "paths": [
+   "06-repro-tests/CORRECTION-03-ARCHIVE-IDENTITY.json",
+   "06-repro-tests/FINAL-ARCHIVE-MEMBER-LIST.txt",
+   "06-repro-tests/FINAL-ARCHIVE-SHA256.txt",
+   "06-repro-tests/FINAL-DIRECTORY-INVENTORY.json"
+  ],
+  "analysis_status": "PASS"
+ },
+ "repro_tests": {
+  "run": 21,
+  "passed": 21,
+  "all_passed": true,
+  "old_new_comparison": "PASS",
+  "compared_keys": 25,
+  "differences": []
+ },
+ "deployment": {
+  "status": "PENDING",
+  "checked_files": 0,
+  "matched_files": 0,
+  "pages_url": null,
+  "zip_release_asset_url": null
+ },
+ "CORRECTION_04_DELIVERY": "NOT PASS",
+ "scope_statement": "本轮通过仅代表最终交付包完整性、归档身份链与复现能力通过；不自动宣布 Phase 2 整体 PASS，不授权 P1、生产接入或 Phase 3；等待 GPT 独立审查与 Owner 最终裁定。",
+ "historical_boundary": {
+  "E3": "NOT_EXECUTED",
+  "E4": "NOT_EXECUTED",
+  "manual_visual_life_acceptance": "INCOMPLETE",
+  "device_offline_root_cause": "NOT_VERIFIABLE",
+  "AC_03": "Owner 方案 A 不变，不主张 v0.2.5 与 v0.2.6 等价"
+ }
+}

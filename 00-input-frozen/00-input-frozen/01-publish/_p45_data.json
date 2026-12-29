@@ -1,0 +1,971 @@
+{
+ "generated_at_utc": "2026-12-28T18:58:01.345998+00:00",
+ "global_consistency_matrix": [
+  {
+   "item": "文件身份(V0)",
+   "source_file": "FREEZE dir + ZIP",
+   "location": "目录+ZIP 整体",
+   "original_value": "59 files / 287,866,731B; ZIP 287,604,175B",
+   "revised_value": "3cd36ba0…",
+   "consistent": "3cd36ba0…",
+   "inconsistency_reason": true,
+   "impacts_verdict": "none",
+   "final_value": "3cd36ba0…"
+  },
+  {
+   "item": "input/子集双口径",
+   "source_file": "INPUT-MANIFEST.json",
+   "location": "input/ 子集",
+   "original_value": "50 files / 287,688,524B",
+   "revised_value": "50/287,688,524",
+   "consistent": "50/287,688,524",
+   "inconsistency_reason": true,
+   "impacts_verdict": "none",
+   "final_value": "50/287,688,524"
+  },
+  {
+   "item": "ZIP成员数量",
+   "source_file": "GLM-AUDIT-EVIDENCE-INDEX.json",
+   "location": "两个 ZIP 的成员表",
+   "original_value": "dev=59; codeload=62 files (+18 dirs raw=80)",
+   "revised_value": "59/62",
+   "consistent": "59 files vs 62 files (80 raw entries incl 18 dirs)",
+   "inconsistency_reason": true,
+   "impacts_verdict": "口径不同已分别陈述",
+   "final_value": "59/62"
+  },
+  {
+   "item": "ZIP成员内容",
+   "source_file": "CORRECTION-01-ARCHIVE-MEMBER-DIFF.json",
+   "location": "成员级比对表",
+   "original_value": "59/59 identical",
+   "revised_value": "identical",
+   "consistent": "identical (re-verified)",
+   "inconsistency_reason": true,
+   "impacts_verdict": "none",
+   "final_value": "identical"
+  },
+  {
+   "item": "16,882B差异",
+   "source_file": "CORRECTION-01-ARCHIVE-IDENTITY-REVIEW.json",
+   "location": "size_accounting",
+   "original_value": "1,714+5,274+9,894 (残差未细分)",
+   "revised_value": "结构级分账: 压缩差-3,560+本地头差3,953/3,443+中央目差3,953/3,779+目录项3,119+EOCD注释40",
+   "consistent": true,
+   "inconsistency_reason": "结构级精确分账取代估算",
+   "impacts_verdict": "improvement",
+   "final_value": "结构级分解"
+  },
+  {
+   "item": "uncompressed_extras",
+   "source_file": "CORRECTION-01-ARCHIVE-IDENTITY-REVIEW.json",
+   "location": "size_accounting.uncompressed_extras",
+   "original_value": "0 (错误)",
+   "revised_value": "26,729 (8+0+26,721)",
+   "consistent": false,
+   "inconsistency_reason": "v2字段遗漏，Final-02 从实际成员重算",
+   "impacts_verdict": "none (已修正)",
+   "final_value": "26,729"
+  },
+  {
+   "item": "R4段数量",
+   "source_file": "STABILITY-VERDICT/VIDEO-REVIEW",
+   "location": "§5.2 表格",
+   "original_value": "13",
+   "revised_value": "13",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "13"
+  },
+  {
+   "item": "R4帧数与帧号",
+   "source_file": "GLM-VIDEO-SEGMENT-VERIFICATION.json",
+   "location": "segments[0..12]",
+   "original_value": "901/899×11/672; 0→11460",
+   "revised_value": "re-verified from V0 originals",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "re-verified from V0 originals"
+  },
+  {
+   "item": "时间戳口径",
+   "source_file": "GLM-VIDEO-SEGMENT-VERIFICATION.json",
+   "location": "unified_fields/全局字段",
+   "original_value": "v1 单一 monotonic 字段(false)",
+   "revised_value": "v2 双字段: non_decreasing=true / strictly_increasing=false",
+   "consistent": false,
+   "inconsistency_reason": "v1 口径含糊（Correction-01 已修）",
+   "impacts_verdict": "none",
+   "final_value": "双字段"
+  },
+  {
+   "item": "R4资源采样数量",
+   "source_file": "COMPLETION-NOTE.json vs resources.jsonl",
+   "location": "data_quality.resources_samples",
+   "original_value": "声称末条 17:32:27Z",
+   "revised_value": "实际末条 17:47:27Z",
+   "consistent": false,
+   "inconsistency_reason": "DISC-02/ME-09 已登记",
+   "impacts_verdict": "none",
+   "final_value": "17:47:27Z"
+  },
+  {
+   "item": "R2检查点数/时长",
+   "source_file": "STABILITY-VERDICT.md §一",
+   "location": "R2 行",
+   "original_value": "33分钟 / 1 检查点",
+   "revised_value": "29.1分钟 / 4 检查点",
+   "consistent": false,
+   "inconsistency_reason": "DISC-01/ME-03 已登记",
+   "impacts_verdict": "none",
+   "final_value": "29.1分钟/4条"
+  },
+  {
+   "item": "FPS统计",
+   "source_file": "STABILITY-VERDICT/COMPLETION-NOTE",
+   "location": "§三/数据质量",
+   "original_value": "57.0-59.8, 中位 57.13",
+   "revised_value": "56.99-59.76, 中位 57.12",
+   "consistent": true,
+   "inconsistency_reason": "显示舍入内",
+   "impacts_verdict": "none",
+   "final_value": "56.99-59.76, 中位 57.12"
+  },
+  {
+   "item": "p95口径",
+   "source_file": "COMPLETION-NOTE.json",
+   "location": "data_quality",
+   "original_value": "18.2ms",
+   "revised_value": "末窗 18.2ms; 跨窗最大 18.3ms",
+   "consistent": false,
+   "inconsistency_reason": "口径标注缺失（INFO）",
+   "impacts_verdict": "none",
+   "final_value": "末窗18.2/跨窗最大18.3"
+  },
+  {
+   "item": "堆指标",
+   "source_file": "COMPLETION-NOTE.json",
+   "location": "data_quality",
+   "original_value": "0.8-1.4MB",
+   "revised_value": "0.7-1.5MB",
+   "consistent": false,
+   "inconsistency_reason": "注记舍入/笔误（MINOR）",
+   "impacts_verdict": "none",
+   "final_value": "0.7-1.5MB"
+  },
+  {
+   "item": "控制台错误",
+   "source_file": "resources.jsonl cdp",
+   "location": "cdp 字段",
+   "original_value": "0",
+   "revised_value": "0",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "0"
+  },
+  {
+   "item": "GPU计数器",
+   "source_file": "ME-05",
+   "location": "checkpoints.jsonl",
+   "original_value": "检查点级四轮全失败",
+   "revised_value": "确认（checkpoints 无 GPU 计数器字段）",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "确认（checkpoints 无 GPU 计数器字段）"
+  },
+  {
+   "item": "温度通道",
+   "source_file": "resources.jsonl temps_note",
+   "location": "temps_note 字段",
+   "original_value": "null (ACPI 不可用)",
+   "revised_value": "null 确认",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "null 确认"
+  },
+  {
+   "item": "E3状态",
+   "source_file": "acceptance-matrix.md E3 行",
+   "location": "E3 记录行",
+   "original_value": "NOT_EXECUTED",
+   "revised_value": "NOT_EXECUTED",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "NOT_EXECUTED"
+  },
+  {
+   "item": "E4状态",
+   "source_file": "acceptance-matrix.md E4 行",
+   "location": "E4 记录行",
+   "original_value": "NOT_EXECUTED",
+   "revised_value": "NOT_EXECUTED",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "NOT_EXECUTED"
+  },
+  {
+   "item": "37条矩阵",
+   "source_file": "acceptance-matrix.md",
+   "location": "37 记录行",
+   "original_value": "29/4/0/0/4 = 37",
+   "revised_value": "29/4/0/0/4 = 37（逐 ID）",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "29/4/0/0/4 = 37（逐 ID）"
+  },
+  {
+   "item": "ME-01..13",
+   "source_file": "MISSING-EVIDENCE-REGISTER.json",
+   "location": "items[]",
+   "original_value": "13 项缺口",
+   "revised_value": "13 项全部独立确认",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "13 项全部独立确认"
+  },
+  {
+   "item": "A-G判词",
+   "source_file": "GLM-STABILITY-EVIDENCE-AUDIT-REPORT.md",
+   "location": "判词表",
+   "original_value": "全 PASS",
+   "revised_value": "维持（Correction-01 未改判）",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "维持（Correction-01 未改判）"
+  },
+  {
+   "item": "Correction-01判词",
+   "source_file": "CORRECTION-01-FINAL-REPORT.md",
+   "location": "判词表",
+   "original_value": "PASS（DIFFERENT_ARCHIVE_EXPLAINED 等）",
+   "revised_value": "维持",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "维持"
+  },
+  {
+   "item": "人工视觉验收",
+   "source_file": "历史判词报告",
+   "location": "状态字段",
+   "original_value": "INCOMPLETE",
+   "revised_value": "INCOMPLETE（不在37条矩阵内）",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "INCOMPLETE（不在37条矩阵内）"
+  },
+  {
+   "item": "最终交付身份",
+   "source_file": "FINAL-PACKAGE-IDENTITY.json",
+   "location": "—",
+   "original_value": "本包指纹（两层哈希体系）",
+   "revised_value": "True",
+   "consistent": "新增",
+   "inconsistency_reason": "new",
+   "impacts_verdict": "见 FINAL-PACKAGE-IDENTITY",
+   "final_value": "True"
+  }
+ ],
+ "matrix_per_id": [
+  {
+   "id": "A1",
+   "title": "统一架构文档（八模块、数据流、三时间尺度、状态映射）",
+   "status": "PASS",
+   "row_raw": "A1|统一架构文档（八模块、数据流、三时间尺度、状态映射）|PASS|01-architecture/01-unified-architecture.md"
+  },
+  {
+   "id": "A2",
+   "title": "模块职责边界与接口约定",
+   "status": "PASS",
+   "row_raw": "A2|模块职责边界与接口约定|PASS|01-architecture/02-module-boundaries.md"
+  },
+  {
+   "id": "A3",
+   "title": "三融合方案技术比较（方案1/2/3）",
+   "status": "PASS",
+   "row_raw": "A3|三融合方案技术比较（方案1/2/3）|PASS|01-architecture/03-fusion-analysis.md（评分矩阵+建议；Owner 决策段 PENDING 属决策流程，非文档缺失）"
+  },
+  {
+   "id": "A4",
+   "title": "GPT 技术审查意见及执行方响应",
+   "status": "NOT_EXECUTED",
+   "row_raw": "A4|GPT 技术审查意见及执行方响应|NOT_EXECUTED|审查流程未发生（材料已备齐：A3+证据包）；待 Owner 路由"
+  },
+  {
+   "id": "A5",
+   "title": "DeepSeek 方案整理",
+   "status": "NOT_EXECUTED",
+   "row_raw": "A5|DeepSeek 方案整理|NOT_EXECUTED|P1 项，本轮 P0 资源未投入（任务书允许其后置）"
+  },
+  {
+   "id": "A6",
+   "title": "Owner 决策记录",
+   "status": "PARTIAL",
+   "row_raw": "A6|Owner 决策记录|PARTIAL|决策请求已随 A3 发出；待 Owner 答复后补记录"
+  },
+  {
+   "id": "B1",
+   "title": "统一生命引擎原型（v0.2.6，单文件）",
+   "status": "PASS",
+   "row_raw": "B1|统一生命引擎原型（v0.2.6，单文件）|PASS|prototypes/unified-life-engine-v0.2.html；8 态渲染验证（06-visual-regression/baselines/）"
+  },
+  {
+   "id": "B2",
+   "title": "八模块职责分离结构",
+   "status": "PASS",
+   "row_raw": "B2|八模块职责分离结构|PASS|代码内 LifeCore/LifeRhythm/EnergyField/FlowSystem/MorphologySystem/RenderSystem/TransitionSystem/Telemetry + 架构文档"
+  },
+  {
+   "id": "B3",
+   "title": "采集 API（bench/benchResult/diag/meta）",
+   "status": "PASS",
+   "row_raw": "B3|采集 API（bench/benchResult/diag/meta）|PASS|07-performance 真机采样全程经由该 API"
+  },
+  {
+   "id": "B4",
+   "title": "录屏 API（record/recordingB64，合成标注层）",
+   "status": "PASS",
+   "row_raw": "B4|录屏 API（record/recordingB64，合成标注层）|PASS|10-evidence 五段录制+15 帧抽验（屏上标注可见）"
+  },
+  {
+   "id": "B5",
+   "title": "URL 参数（state/eq=low/demo=auto）",
+   "status": "PASS",
+   "row_raw": "B5|URL 参数（state/eq=low/demo=auto）|PASS|全部采样与录屏经 URL 驱动"
+  },
+  {
+   "id": "B6",
+   "title": "已知缺陷/边界如实记录",
+   "status": "PASS",
+   "row_raw": "B6|已知缺陷/边界如实记录|PASS|01-architecture §7、12-reports 已知限制节"
+  },
+  {
+   "id": "C1",
+   "title": "seg-A 休眠稳定段 12s",
+   "status": "PASS",
+   "row_raw": "C1|seg-A 休眠稳定段 12s|PASS|10-evidence/recordings/seg-A-dormant-stable.webm（EBML+解码 12.16s@1280×720）"
+  },
+  {
+   "id": "C2",
+   "title": "seg-B 聆听→思考段 16s",
+   "status": "PASS",
+   "row_raw": "C2|seg-B 聆听→思考段 16s|PASS|seg-B-listening-thinking.webm（6s 切换；帧抽验 t2=LISTENING/t14=THINKING 形态可辨）"
+  },
+  {
+   "id": "C3",
+   "title": "seg-C 表达→展示段 16s",
+   "status": "PASS",
+   "row_raw": "C3|seg-C 表达→展示段 16s|PASS|seg-C-speaking-presentation.webm（解码 16.15s）"
+  },
+  {
+   "id": "C4",
+   "title": "seg-D 异常→恢复段 16s",
+   "status": "PASS",
+   "row_raw": "C4|seg-D 异常→恢复段 16s|PASS|seg-D-error-recovery.webm（解码 16.13s；琥珀警示→回稳）"
+  },
+  {
+   "id": "C5",
+   "title": "seg-E 自动循环段 34s（≥3 状态）",
+   "status": "PASS",
+   "row_raw": "C5|seg-E 自动循环段 34s（≥3 状态）|PASS|seg-E-auto-demo-loop.webm（解码 34.16s；demo=auto 9s/状态）"
+  },
+  {
+   "id": "C6",
+   "title": "环境元数据（版本/硬件/分辨率/时间/驱动方式=SIMULATED）",
+   "status": "PASS",
+   "row_raw": "C6|环境元数据（版本/硬件/分辨率/时间/驱动方式=SIMULATED）|PASS|10-evidence/recordings/ENVIRONMENT.json + 视频内屏上标注条"
+  },
+  {
+   "id": "C7",
+   "title": "原始完整性（无剪辑/无拼接/无加速）",
+   "status": "PASS",
+   "row_raw": "C7|原始完整性（无剪辑/无拼接/无加速）|PASS|单段单录直落盘；ENVIRONMENT.json 声明\"无剪辑\"；帧抽验时间戳连续推进"
+  },
+  {
+   "id": "C8",
+   "title": "帧抽验（15 帧，切换前后覆盖）",
+   "status": "PASS",
+   "row_raw": "C8|帧抽验（15 帧，切换前后覆盖）|PASS|10-evidence/recordings/frames/（FRAMES-INDEX.json）"
+  },
+  {
+   "id": "D1",
+   "title": "真机 GPU 基线 JSON（5 稳定态×10s + 转场 22s + 低资源 2×10s）",
+   "status": "PASS",
+   "row_raw": "D1|真机 GPU 基线 JSON（5 稳定态×10s + 转场 22s + 低资源 2×10s）|PASS|07-performance/gpu-baseline/gpu-baseline-2026-12-27T05-32-56.json（CDP 真实时间采样，非 virtual-time；软渲染"
+  },
+  {
+   "id": "D2",
+   "title": "HiDPI（dpr=2，实际渲染 2560×1440）",
+   "status": "PASS",
+   "row_raw": "D2|HiDPI（dpr=2，实际渲染 2560×1440）|PASS|07-performance/gpu-baseline/hidpi-2026-12-27T05-41-*.json（DORMANT 59.41 / THINKING 59.48 FPS）"
+  },
+  {
+   "id": "D3",
+   "title": "GPU 硬件链记录（型号/驱动/显存/占用/进程内存/PID）",
+   "status": "PARTIAL",
+   "row_raw": "D3|GPU 硬件链记录（型号/驱动/显存/占用/进程内存/PID）|PARTIAL|型号/驱动/桌面分辨率/PID/专用显存峰值(37.4MB)完整；**缺**：WMI AdapterRAM 为 32 位溢出值(4095MB)非真实显存，已在 JSON 注明；GPU 3D 引擎占用低于计数器量化下"
+  },
+  {
+   "id": "D4",
+   "title": "52k 粒子 60FPS 达标",
+   "status": "PASS",
+   "row_raw": "D4|52k 粒子 60FPS 达标|PASS|5 稳定态 approx_fps 60.00-60.01，p95 16.8ms（vsync 锁定）；低资源 60.01"
+  },
+  {
+   "id": "D5",
+   "title": "转场性能（含过渡期帧时间）",
+   "status": "PASS",
+   "row_raw": "D5|转场性能（含过渡期帧时间）|PASS|demo=auto 22s 窗口 n=1321，p99=16.8 / max=16.9ms（1.4s 过渡无掉帧）"
+  },
+  {
+   "id": "D6",
+   "title": "瓶颈定位与优化方案",
+   "status": "PARTIAL",
+   "row_raw": "D6|瓶颈定位与优化方案|PARTIAL|结论：未达计算瓶颈（GPU 占用极低、帧时间贴 vsync 节拍），瓶颈=显示器刷新率；无需优化方案（如实记录，不为凑项伪造瓶颈）"
+  },
+  {
+   "id": "E1",
+   "title": "视觉回归工具 + 8 态基线",
+   "status": "PASS",
+   "row_raw": "E1|视觉回归工具 + 8 态基线|PASS|06-visual-regression/visual-regression.mjs + baselines/v0.2.5（8 态）"
+  },
+  {
+   "id": "E2",
+   "title": "视觉回归执行报告（v0.2.5↔v0.2.6）",
+   "status": "PASS",
+   "row_raw": "E2|视觉回归执行报告（v0.2.5↔v0.2.6）|PASS|report-v0.2.5-vs-v0.2.6.json：8/8 PASS（一致率 0.96-0.9997）+ 8 张 diff 图"
+  },
+  {
+   "id": "E3",
+   "title": "8h 稳定性长测",
+   "status": "NOT_EXECUTED",
+   "row_raw": "E3|8h 稳定性长测|NOT_EXECUTED|四次部分运行（29m/33m/3h14m/3h10m）全部如实封存（08-stability/STABILITY-VERDICT.md §一）；Owner 2026-12-28 指示停止重试；**不累计、不冒充 8h**"
+  },
+  {
+   "id": "E4",
+   "title": "异常恢复（页面死亡→重载计数）",
+   "status": "NOT_EXECUTED",
+   "row_raw": "E4|异常恢复（页面死亡→重载计数）|NOT_EXECUTED|机制实装（v2 脚本 relaunches/recoveries 计数）但无有效观测样本：第 4 轮 0 次页面死亡；第 3 轮 27 次死亡均为设备级休眠事件、恢复当时不可用"
+  },
+  {
+   "id": "E5",
+   "title": "帧时间 Telemetry（P50/P95/P99，全样本保留）",
+   "status": "PASS",
+   "row_raw": "E5|帧时间 Telemetry（P50/P95/P99，全样本保留）|PASS|benchResult() 输出含 min/max 全范围；采样脚本不删样本"
+  },
+  {
+   "id": "E6",
+   "title": "审查材料包（供 GPT 技术审查）",
+   "status": "PARTIAL",
+   "row_raw": "E6|审查材料包（供 GPT 技术审查）|PARTIAL|A3+D 组证据+录屏齐备；审查流程本身未发生（同 A4）"
+  },
+  {
+   "id": "F1",
+   "title": "独立隔离目录（14 子目录结构）",
+   "status": "PASS",
+   "row_raw": "F1|独立隔离目录（14 子目录结构）|PASS|DLOS-GLM-Round03-Phase2/（00-READ-FIRST…12-reports+prototypes）"
+  },
+  {
+   "id": "F2",
+   "title": "MANIFEST + SHA256SUMS + 逐行复算",
+   "status": "PASS",
+   "row_raw": "F2|MANIFEST + SHA256SUMS + 逐行复算|PASS|12-reports/SHA256SUMS（生成后逐行复算一致，见核验声明）"
+  },
+  {
+   "id": "F3",
+   "title": "公网可查形式（gofile 直链 + GitHub Pages 模板汇报）",
+   "status": "PASS",
+   "row_raw": "F3|公网可查形式（gofile 直链 + GitHub Pages 模板汇报）|PASS|gofile 直链随交付简报发出；Pages 部署由 Owner 侧执行（模板已备）"
+  },
+  {
+   "id": "F4",
+   "title": "隔离红线自查（未触碰生产/Q-12/Round-02 历史交付）",
+   "status": "PASS",
+   "row_raw": "F4|隔离红线自查（未触碰生产/Q-12/Round-02 历史交付）|PASS|全部产物在本 Phase2 目录；Round-02 仅只读引用；无生产路径写入"
+  },
+  {
+   "id": "F5",
+   "title": "Round-03 首段交付未被覆盖",
+   "status": "PASS",
+   "row_raw": "F5|Round-03 首段交付未被覆盖|PASS|Round03 首段目录未写入（8809 服务只读其 prototypes；Phase2 用独立 8809/8810 端口服务本目录）"
+  }
+ ],
+ "matrix_status_counts": {
+  "PASS": 29,
+  "NOT_EXECUTED": 4,
+  "PARTIAL": 4
+ },
+ "matrix_total": 37,
+ "me_register_review": {
+  "items": [
+   {
+    "id": "ME-01",
+    "severity": "MODERATE",
+    "category": "plan_document",
+    "finding_summary": "No standalone original stability test plan / 8h pass-condition document exists in the Phase 2 delivery.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-02",
+    "severity": "MODERATE",
+    "category": "owner_directive",
+    "finding_summary": "No standalone original Owner instruction record ('直接提交报告不必跑了', 2026-12-28T07:12:58Z) exists in the Phase 2 delivery.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-03",
+    "severity": "MODERATE",
+    "category": "historical_consistency",
+    "finding_summary": "STABILITY-VERDICT.md §一 claims 1 valid checkpoint for run 2, but checkpoints.jsonl contains 4 valid records.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-04",
+    "severity": "MINOR",
+    "category": "run_evidence",
+    "finding_summary": "Runs 1 and 2 contain only a note JSON and checkpoints.jsonl; no desktop recording, resources.jsonl, summary.json, or completion note.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-05",
+    "severity": "MODERATE",
+    "category": "gpu_counters",
+    "finding_summary": "Checkpoint-level gpu_counters sampling failed in every run because the script references 08-stability/sampler-gpu.ps1, which does not exist in the delivery (act",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-06",
+    "severity": "MODERATE",
+    "category": "run_evidence",
+    "finding_summary": "Run 3 summary.json is self-declared INVALID; observer crashed (observer-fatal.txt); OBSERVER-TIMELINE.json is absent.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-07",
+    "severity": "MODERATE",
+    "category": "recording_coverage",
+    "finding_summary": "Run 3 desktop recording starts at 10:37:15Z, about 77 minutes after the run started at 09:20:22Z, and covers only 6 segments.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-08",
+    "severity": "MODERATE",
+    "category": "run_evidence",
+    "finding_summary": "Run 4 OBSERVER-TIMELINE.json and summary.json are absent; seg-012 is truncated.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-09",
+    "severity": "MINOR",
+    "category": "historical_consistency",
+    "finding_summary": "COMPLETION-NOTE.json describes the 17:32:27Z resource sample as the last one, while resources.jsonl has a 12th sample at 17:47:27Z.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-10",
+    "severity": "MINOR",
+    "category": "environment",
+    "finding_summary": "GPU core temperature is unavailable (null) in resource samples.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-11",
+    "severity": "MODERATE",
+    "category": "device_events",
+    "finding_summary": "No independent OS event log / Capy session export is included for the device sleep (run 3) or device offline (run 4) events.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-12",
+    "severity": "INFO",
+    "category": "manifest",
+    "finding_summary": "No per-run original manifest/hash file exists; original hashes are covered by the global 12-reports/SHA256SUMS.txt.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-13",
+    "severity": "INFO",
+    "category": "scope",
+    "finding_summary": "8h continuous stability and E4 error-recovery were not executed to completion; four partial runs must not be summed into 8h.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   }
+  ],
+  "total": 13,
+  "all_disclosed": true,
+  "all_confirmed": true,
+  "new_gaps_found_by_glm": [
+   {
+    "id": "GLM-N1",
+    "finding": "STABILITY-VERDICT R2 行（33分钟/1检查点）与原始检查点（29.1分钟/4条）不一致",
+    "severity": "MINOR",
+    "registered_by_dev": "DISC-01/ME-03"
+   },
+   {
+    "id": "GLM-N2",
+    "finding": "COMPLETION-NOTE 末条资源采样时间 17:32:27Z vs 实际 17:47:27Z",
+    "severity": "MINOR",
+    "registered_by_dev": "DISC-02/ME-09"
+   },
+   {
+    "id": "GLM-N3",
+    "finding": "堆范围注记 0.8-1.4MB vs 复算 0.7-1.5MB（趋势结论不变）",
+    "severity": "MINOR",
+    "registered_by_dev": null
+   },
+   {
+    "id": "GLM-N4",
+    "finding": "p95 18.2ms 为末窗口径；跨窗最大 18.3ms",
+    "severity": "INFO",
+    "registered_by_dev": null
+   },
+   {
+    "id": "GLM-N5",
+    "finding": "矩阵文件内过期 prose 总结行与 37 行记录不符",
+    "severity": "LOW",
+    "registered_by_dev": null
+   }
+  ]
+ },
+ "e3_e4": {
+  "E3_TEST_STATUS": "NOT_EXECUTED",
+  "E3_REPORT_AUDIT_STATUS": "PASS",
+  "E3_BASIS": "max single-run valid duration 3.2316h (recomputed from R3 checkpoints); no 8h run; four windows disjoint; durations never summed",
+  "E4_TEST_STATUS": "NOT_EXECUTED",
+  "E4_BASIS": "no recovery-test evidence meeting the original standard; R3 deaths were device-level with recovery unavailable; R4 had zero page deaths",
+  "owner_exemption": false,
+  "visual_life_acceptance": "INCOMPLETE (not among the 37 matrix rows; carried by historical verdict reports)"
+ },
+ "traceability": [
+  {
+   "id": "TC-01",
+   "conclusion": "权威冻结 ZIP 身份 3cd36ba0…/287,604,175B/59 成员",
+   "evidence": [
+    {
+     "file": "DLOS-GLM-Round03-Phase2-STABILITY-EVIDENCE-FREEZE-01.zip",
+     "location": "whole file",
+     "sha256": null
+    },
+    {
+     "file": "SHA256SUMS.txt",
+     "location": "58 lines",
+     "sha256": "7ff00a47061ee2e9c3c718ef3b16b5c16ceef14653ca14839f593d052cc43213"
+    }
+   ],
+   "method": "SHA-256 of file + member walk",
+   "result": "verified",
+   "limitations": []
+  },
+  {
+   "id": "TC-02",
+   "conclusion": "16,882B 差异=两个容器的结构差（内容零差异）",
+   "evidence": [
+    {
+     "file": "_p2_archive_forensics.json",
+     "location": "delta_decomposition + member_comparison_59"
+    },
+    {
+     "file": "DLOS-GLM-Round03-Phase2-STABILITY-EVIDENCE-FREEZE-01.zip",
+     "location": "per-member",
+     "sha256": null
+    },
+    {
+     "file": "_input_archive_main.zip (V1目录内 codeload 归档)",
+     "location": "per-member",
+     "sha256": "35ffb5015b3538d782bd8624d241b0226277c65188d7e7b94e4154fd10c28684"
+    }
+   ],
+   "method": "manual EOCD/central-directory/local-header walk; per-member SHA-256",
+   "result": "fully explained (residual 0)",
+   "limitations": []
+  },
+  {
+   "id": "TC-03",
+   "conclusion": "三分片拼接还原 35ffb501…",
+   "evidence": [
+    {
+     "file": "_shards/p1,p2,p3 (V2目录)",
+     "location": "whole files",
+     "sha256": "p1/p2/p3 各自哈希见 FINAL-SHARD-RECONSTRUCTION-REPORT"
+    }
+   ],
+   "method": "sequential concat + SHA-256",
+   "result": "verified",
+   "limitations": []
+  },
+  {
+   "id": "TC-04",
+   "conclusion": "R1=v0.2.5（误载）",
+   "evidence": [
+    {
+     "file": "input/08-stability/run-2026-12-27T05-37-18/checkpoints.jsonl",
+     "location": "4 条 diag.version 全=v0.2.5",
+     "sha256": "022959a1dd3db266687dfd7f617788a8f995f8a391f58b1406e22cc69eb54fe9"
+    },
+    {
+     "file": "input/08-stability/run-2026-12-27T05-37-18/SUPERSEDED-NOTE.json",
+     "location": "whole",
+     "sha256": "fe0eb51e09406f9f4a58fe54f9fcc941b9ee0fddccf3ec05cf946c2aa92c3a75"
+    }
+   ],
+   "method": "in-run diag.version read",
+   "result": "verified",
+   "limitations": []
+  },
+  {
+   "id": "TC-05",
+   "conclusion": "R2/R3/R4=v0.2.6",
+   "evidence": [
+    {
+     "file": "input/08-stability/run-2026-12-27T06-16-36/checkpoints.jsonl",
+     "location": "4 条 v0.2.6",
+     "sha256": "b7da017db2052ef5cde187284740e218fba2e28681db2e7756286a564fcb05f1"
+    },
+    {
+     "file": "input/08-stability/run-2026-12-27T09-20-16/checkpoints.jsonl",
+     "location": "21 条活检查点 v0.2.6",
+     "sha256": "ba645f0f8043934ddf134aed29150a473b612e2ba1efb5c05aa6e9ae2c9f7682"
+    },
+    {
+     "file": "input/08-stability/run-2026-12-27T14-46-57/checkpoints.jsonl",
+     "location": "20 条 v0.2.6",
+     "sha256": "398e5db730b8130867f593dfcbbeb532c07c63a8125f2fbc5b2dff0c1347c65d"
+    }
+   ],
+   "method": "in-run diag.version read",
+   "result": "verified",
+   "limitations": []
+  },
+  {
+   "id": "TC-06",
+   "conclusion": "无任何单轮达 8h；E3_TEST_STATUS=NOT_EXECUTED",
+   "evidence": [
+    {
+     "file": "input/08-stability/run-2026-12-27T09-20-16/checkpoints.jsonl",
+     "location": "first 09:20:22Z -> last valid 12:34:15Z = 3.2316h",
+     "sha256": "ba645f0f8043934ddf134aed29150a473b612e2ba1efb5c05aa6e9ae2c9f7682"
+    },
+    {
+     "file": "input/08-stability/run-2026-12-27T14-46-57/checkpoints.jsonl",
+     "location": "first 14:47:02Z -> last 17:57:02Z = 3.1667h",
+     "sha256": "398e5db730b8130867f593dfcbbeb532c07c63a8125f2fbc5b2dff0c1347c65d"
+    },
+    {
+     "file": "RUN-INDEX.json",
+     "location": "summary.full_8h_completed_runs=0",
+     "sha256": "4502cbb20fa4cc05a7f5b40b2ae8682db9f30a99290df48e734550d2d1969ab7"
+    }
+   ],
+   "method": "checkpoint span recomputation",
+   "result": "verified",
+   "limitations": []
+  },
+  {
+   "id": "TC-07",
+   "conclusion": "R4 录像 13 段全部可解码且帧链连续（0→11460）",
+   "evidence": [
+    {
+     "file": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/seg-000-144726Z.webm",
+     "location": "901 帧",
+     "sha256": "8cb87bf3a8af9888eb2d559e9e3070f434e985e710fc9c929ca47cac66550773"
+    },
+    {
+     "file": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/seg-012-174809Z.webm",
+     "location": "672 帧（截断）",
+     "sha256": "fc805720753ae9ab4433e095f9f59e48d130583529f4c5f643b2e14e90e74a70"
+    }
+   ],
+   "method": "full frame-by-frame decode (OpenCV) ×2 独立运行（原审计 + Final-02 复算）",
+   "result": "verified（两次独立解码结果一致）",
+   "limitations": [
+    "seg-012 截断（非完整文件）"
+   ]
+  },
+  {
+   "id": "TC-08",
+   "conclusion": "12 个段边界：11 严格递增 + 1 同秒（帧号连续）",
+   "evidence": [
+    {
+     "file": "FRAME-EVIDENCE/montage + 每段首末帧 PNG",
+     "location": "Final-02 FRAME-EVIDENCE/"
+    }
+   ],
+   "method": "burned-stamp visual read + frame-number delta",
+   "result": "verified",
+   "limitations": [
+    "同秒根因=秒级精度（montage 佐证）"
+   ]
+  },
+  {
+   "id": "TC-09",
+   "conclusion": "R4 指标（FPS 56.99-59.76 中位 57.12; p95 末窗 18.2/跨窗最大 18.3; 堆 0.7-1.5MB; 控制台错误 0）",
+   "evidence": [
+    {
+     "file": "input/08-stability/run-2026-12-27T14-46-57/checkpoints.jsonl",
+     "location": "20 条",
+     "sha256": "398e5db730b8130867f593dfcbbeb532c07c63a8125f2fbc5b2dff0c1347c65d"
+    },
+    {
+     "file": "input/08-stability/run-2026-12-27T14-46-57/desktop-recording/resources.jsonl",
+     "location": "12 条",
+     "sha256": "687e7289fa0f0e8bf9ea273fc11ac4479f37594be3c6ae463d80ff552b3236a5"
+    }
+   ],
+   "method": "statistics from raw fields",
+   "result": "verified",
+   "limitations": [
+    "窗口内观察，不外推"
+   ]
+  },
+  {
+   "id": "TC-10",
+   "conclusion": "37 条矩阵 29/4/0/0/4 且逐 ID 核验",
+   "evidence": [
+    {
+     "file": "input/11-tests/acceptance-matrix.md",
+     "location": "37 行记录（逐 ID 表见 FINAL-HISTORICAL-MATRIX-REVIEW.json）",
+     "sha256": "6552e573de20d7ceaa7d0ec055696c3a78bc659a9318086bdec99e9835e86fa8"
+    }
+   ],
+   "method": "row-level parse",
+   "result": "verified",
+   "limitations": [
+    "文件内一条过期 prose 总结行（LOW）"
+   ]
+  },
+  {
+   "id": "TC-11",
+   "conclusion": "ME-01..13 缺口全部披露且确认",
+   "evidence": [
+    {
+     "file": "MISSING-EVIDENCE-REGISTER.json",
+     "location": "13 items",
+     "sha256": "205a72317d730e35c3abad70c38a5b678b62b90c88e8c31588e2d91815935146"
+    }
+   ],
+   "method": "逐项对照原始证据",
+   "result": "verified",
+   "limitations": []
+  },
+  {
+   "id": "TC-12",
+   "conclusion": "设备离线 18:00:06Z 根因未知",
+   "evidence": [
+    {
+     "file": "input/08-stability/run-2026-12-27T14-46-57/COMPLETION-NOTE.json",
+     "location": "termination 节",
+     "sha256": "68e920a539b9d28968f4b2155c47cee4d027e9bf04bcf82d1cb13ac0e8d29784"
+    }
+   ],
+   "method": "no OS event log available (ME-11)",
+   "result": "NOT_VERIFIABLE（如实保留）",
+   "limitations": [
+    "需要 OS 级事件日志才能判定"
+   ]
+  }
+ ],
+ "traceability_reverse_index": {
+  "A_VERSION_IDENTITY": [
+   "TC-04",
+   "TC-05"
+  ],
+  "B_RUN_INDEPENDENCE_AND_CONTINUITY": [
+   "TC-05",
+   "TC-06"
+  ],
+  "C_RUN04_EVIDENCE_INTEGRITY": [
+   "TC-07",
+   "TC-08"
+  ],
+  "D_STABILITY_METRICS_INTERPRETATION": [
+   "TC-09"
+  ],
+  "E_E3_VERDICT": [
+   "TC-06"
+  ],
+  "F_E4_STATUS": [
+   "TC-06"
+  ],
+  "G_HISTORICAL_MATRIX_CROSSCHECK": [
+   "TC-10",
+   "TC-11"
+  ]
+ },
+ "adversarial_review": {
+  "method": "主动寻找反证：用 V0 冻结原件重新解码全部录像（独立于 V1 审计时的解码）；重算全部统计；反向核对每条判词的支持数据；检查报告是否有超出底层证据的表述",
+  "attempts_and_results": [
+   {
+    "check": "重新解码 13 段（V0 原件）",
+    "result": "与 V1 审计结果完全一致（帧数/边界/烙印）",
+    "contradicts_pass": false
+   },
+   {
+    "check": "寻找任何一轮 ≥8h 的证据（含跨轮拼接可能性）",
+    "result": "无；窗口不重叠；RUN-INDEX 声明 full_8h_completed_runs=0",
+    "contradicts_pass": false
+   },
+   {
+    "check": "寻找未登记的 R4 资源采样/检查点差异",
+    "result": "发现 DISC-02（已登记）+ 堆范围注记偏差（新 MINOR）",
+    "contradicts_pass": false
+   },
+   {
+    "check": "检查 FPS 良好是否被用于宣称稳定性通过",
+    "result": "报告明确 NOT_EXECUTED，未越界",
+    "contradicts_pass": false
+   },
+   {
+    "check": "检查矩阵 prose 总结行（PASS 32/NE 3）是否为隐藏改判",
+    "result": "过期总结行，37 行记录为准；非改判",
+    "contradicts_pass": false
+   },
+   {
+    "check": "检查热温/功耗等未采样通道是否被当作证据",
+    "result": "报告如实记 null",
+    "contradicts_pass": false
+   }
+  ],
+  "counter_evidence_found": "无足以推翻审计判词的反证；发现的偏差均已登记或列为 MINOR/INFO",
+  "residual_risks": [
+   "设备离线根因未知（无法排除环境因素复发）",
+   "录像负载与无录制基线的差异为观察性结论",
+   "GPU 完整计数器证据缺失"
+  ]
+ }
+}

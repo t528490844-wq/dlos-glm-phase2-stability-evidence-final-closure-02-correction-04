@@ -1,0 +1,15 @@
+{
+ "zip": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01.zip",
+ "zip_bytes": 32579203,
+ "zip_sha256": "71bdacb62f6c7f6b96aa15bad2e31a327f454732174cb317fb5f3da2cd7135b3",
+ "sidecar": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01.zip.sha256",
+ "sidecar_content": "71bdacb62f6c7f6b96aa15bad2e31a327f454732174cb317fb5f3da2cd7135b3  32579203  DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01.zip",
+ "members": 176,
+ "root_files": 176,
+ "root_total_bytes": 36377040,
+ "testzip": null,
+ "duplicate_paths": 0,
+ "member_mismatches": [],
+ "root_sums_sha256": "65ca3fd186d28f6f4749384a6528d4d8b1a57ba29b04ffe263beed9a0b4a11eb",
+ "all_ok": true
+}

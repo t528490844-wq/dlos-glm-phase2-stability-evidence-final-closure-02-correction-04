@@ -1,0 +1,17 @@
+{
+ "schema": ".../final-package-identity/v1",
+ "task": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02",
+ "generated_at_utc": "2026-12-28T19:02:54.757827+00:00",
+ "package": "C:/Users/SHAONVDEMENG/Desktop\\DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02",
+ "file_count": 58,
+ "layer1_sums_file": "FINAL-SHA256SUMS.txt",
+ "layer1_sums_entries": 56,
+ "layer1_sums_sha256": "999d899aff71b57342317bda33d0f04f48491d617c650e807587ea68c7165e61",
+ "layer2_package_fingerprint_sha256": "6a234cf522e3d09ca92c97bd9ca55b31933ffd7d97cd7ed75abf16adfe0affcf",
+ "independent_recompute_steps": [
+  "1) 校验 FINAL-SHA256SUMS.txt 每行对磁盘文件复算",
+  "2) 以清单行重建 layer2 指纹并比对",
+  "3) 外层 ZIP 解压后逐成员复验"
+ ],
+ "self_reference_policy": "身份文件自身不入 layer1；由 FINAL-CLOSURE-02-SHA256SUMS.txt 全量覆盖；外层 ZIP 由包外 .sha256 凭据覆盖"
+}

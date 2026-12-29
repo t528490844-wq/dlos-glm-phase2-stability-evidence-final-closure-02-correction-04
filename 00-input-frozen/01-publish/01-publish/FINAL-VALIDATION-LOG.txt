@@ -1,0 +1,10 @@
+FINAL-VALIDATION LOG (Correction-01 修订, UTC 2026-12-29T03:48:43.736859+00:00)
+[OK] s0: Final Closure-02 ZIP 16224061 B sha ba3db79bc35bbebc89413554abb6cfdc396084f64e01439448ea29f5dd1a4693; 66 members match published dir; 66 files frozen read-only
+[OK] s1: V0 287,604,175 B / codeload 287,621,057 B -> raw delta 16,882; A..I mutually exclusive sum 16,882; residual 0
+[OK] s1: 59/59 content members byte-identical; unaccounted 0/0; no ZIP64 / no actual data descriptor
+[OK] s2: 13 segments full decode: 11,461 frames (901+10*899+898+672); global 0->11460; 0 dup / 0 missing
+[OK] s2: boundaries 11 strict + 1 equal-second + 0 regressions; 26/26 PNG pixel-identical
+[OK] s2: seg-012 last_frame_dark=false (mean 105.372883, median 130.0, dark_frac 0.019396)
+[OK] s4: global consistency 14/14 PASS; all_consistent_after_notation=true; 7 historical issues retained
+[OK] s5: 16 claims (15 verified, 1 NOT_VERIFIABLE); authoritative ZIP SHA measured
+[DONE] s3/s7 inventory, identity files and final verification executed (see 03-logs/)

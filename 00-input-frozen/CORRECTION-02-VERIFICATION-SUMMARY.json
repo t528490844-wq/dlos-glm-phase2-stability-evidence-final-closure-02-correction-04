@@ -1,0 +1,45 @@
+{
+ "generated_at_utc": "2026-12-29T09:24:28.288503+00:00",
+ "script_version": "run_all_verifications.py/1.0",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-02",
+ "time_format": "UTC ISO-8601 (+00:00)",
+ "results": {
+  "INPUT_BASELINE_STATUS": "PASS",
+  "PUBLISH_DIRECTORY_STATUS": "PASS",
+  "PUBLISH_FILE_COUNT": 177,
+  "PUBLISH_TOTAL_BYTES": 36377175,
+  "PUBLISH_MANIFEST_STATUS": "PASS",
+  "ARCHIVE_BUILD_STATUS": "PASS",
+  "ARCHIVE_FILE_SIZE": 32561638,
+  "ARCHIVE_SHA256": "45c96d6d5ecc23623a60fc105d32b7818cf2ce0eabe2bf5641896718096c4ec1",
+  "ARCHIVE_MEMBER_COUNT": 177,
+  "ARCHIVE_CRC_STATUS": "PASS",
+  "ARCHIVE_TESTZIP_STATUS": "PASS",
+  "DUPLICATE_PATH_STATUS": "PASS",
+  "PATH_SAFETY_STATUS": "PASS",
+  "EXTRACTION_STATUS": "PASS",
+  "EXTRACTED_FILE_COUNT": 177,
+  "FILE_BY_FILE_SIZE_STATUS": "PASS",
+  "FILE_BY_FILE_SHA256_STATUS": "PASS",
+  "ARCHIVE_MEMBER_MAPPING_STATUS": "PASS",
+  "SELF_REFERENCE_POLICY_STATUS": "PASS",
+  "ARCHIVE_IDENTITY_STATUS": "PASS",
+  "SIDECAR_STATUS": "PASS",
+  "JSON_SCHEMA_STATUS": "PASS",
+  "E3_E4_STATUS_REVIEW": "PASS",
+  "DEPLOYMENT_IDENTITY_STATUS": "PASS",
+  "OVERALL_CORRECTION_02_STATUS": "PASS"
+ },
+ "failed_or_unverifiable": [],
+ "schema_checked_files": 88,
+ "empty_log_captures_excluded": [
+  "01-publish/03-logs/s7_final.json",
+  "01-publish/03-logs/s7_pre.json"
+ ],
+ "non_json_log_captures_preserved_verbatim": [
+  "01-publish/03-logs/s2_video_frame_verification.json"
+ ],
+ "schema_issues": [],
+ "historical_zip_identities_separated": 3,
+ "scope_statement": "OVERALL_CORRECTION_02_STATUS=PASS 仅表示 Correction-02 归档身份链与交付冻结通过；不代表 Phase 2 整体 PASS；E3/E4 NOT_EXECUTED；人工视觉验收 INCOMPLETE；等待 GPT 独立复核与 Owner 裁定。"
+}

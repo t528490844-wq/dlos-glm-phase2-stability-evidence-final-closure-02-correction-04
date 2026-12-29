@@ -1,0 +1,11 @@
+{
+ "schema": ".../final-closure-02-package-identity/v1",
+ "task": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02",
+ "frozen_at_utc": "2026-12-28T19:02:54.820944+00:00",
+ "package_file_count": 64,
+ "package_total_bytes": 17953488,
+ "package_fingerprint_sha256": "615cdda41493293fd22bfd01b8d8a008917fd45497ecf9e20b4c3170cb6abbd8",
+ "fingerprint_definition": "sha256 over sorted FULL package listing lines 'path  bytes  sha256' (LF, trailing LF); this identity file and FINAL-CLOSURE-02-SHA256SUMS.txt are the only files outside the listing",
+ "layer1": "FINAL-SHA256SUMS.txt",
+ "outer_zip": "FINAL-CLOSURE-02.zip（包外 .sha256 凭据）"
+}

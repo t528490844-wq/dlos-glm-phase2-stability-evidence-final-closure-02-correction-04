@@ -1,0 +1,1518 @@
+{
+ "schema": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01/run04-video-review/v2",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01",
+ "verified_at_utc": "2026-12-29T03:34:27.089351+00:00",
+ "source": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Round03-Phase2-STABILITY-EVIDENCE-FREEZE-01/input/08-stability/run-2026-12-27T14-46-57/desktop-recording",
+ "method": "Full frame-by-frame decode of 13 VP9 segments with OpenCV; per-frame POS_MSEC monotonicity; burned-stamp boundary table from V1/V2/V3 visual read; PNG evidence pixel-equality check; declared numerical dark-frame rule.",
+ "dark_frame_rule": {
+  "mean_bgr_threshold_lt": 40.0,
+  "median_gray_threshold_lt": 40.0,
+  "dark_pixel_gray_lt": 20,
+  "dark_pixel_fraction_gt": 0.5,
+  "rationale": "A black/dark display cannot have a bright median or a bright maximum; requiring mean<40 AND median<40 AND >50% near-black pixels avoids misclassifying a dimmed desktop with a modal dialog as black.",
+  "previously_used_rule": "FINAL-VALIDATION-SCRIPTS/f2_video_decode_boundaries.py used last.mean()<40 (BGR mean only), which also yields False for seg-012 last frame."
+ },
+ "decoder_environment": {
+  "python": "3.12.10",
+  "opencv": "5.1.0",
+  "numpy": "2.5.5"
+ },
+ "segments": [
+  {
+   "segment": "seg-000-144726Z.webm",
+   "bytes": 14196031,
+   "sha256": "8cb87bf3a8af9888eb2d559e9e3070f434e985e710fc9c929ca47cac66550773",
+   "container_format": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "video_codec": "VP9",
+   "opened_and_fully_decoded": true,
+   "decoded_frames": 901,
+   "container_fps": 1.0,
+   "duration_s": 901,
+   "first_frame_timestamp_ms": 0.0,
+   "last_frame_timestamp_ms": 900000.0,
+   "timestamps_monotonic_ms": true,
+   "duplicate_consecutive_timestamp_ms": 0,
+   "burned_first_stamp_utc": "2026-12-27T14:47:27Z",
+   "burned_first_frame_no": 0,
+   "burned_last_stamp_utc": "2026-12-27T15:02:26Z",
+   "burned_last_frame_no": 900,
+   "global_frame_range": [
+    0,
+    900
+   ],
+   "frame_ids_contiguous_within_segment": true,
+   "frame_ids_contiguous_with_previous": null,
+   "frame_evidence_first_png_pixel_identical": true,
+   "frame_evidence_last_png_pixel_identical": true,
+   "first_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 204.745035,
+    "median_bgr": 241.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     205.796472,
+     207.154385,
+     201.284249
+    ],
+    "channel_medians_bgr": [
+     241.0,
+     242.0,
+     240.0
+    ],
+    "mean_gray": 205.122888,
+    "median_gray": 241.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004906,
+    "dark_pixel_fraction_gray_lt_20": 0.011533,
+    "dark_pixel_fraction_gray_lt_40": 0.025367,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 208.331226,
+    "median_bgr": 241.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     212.315767,
+     209.782187,
+     202.895724
+    ],
+    "channel_medians_bgr": [
+     241.0,
+     242.0,
+     240.0
+    ],
+    "mean_gray": 207.926407,
+    "median_gray": 241.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004015,
+    "dark_pixel_fraction_gray_lt_20": 0.006552,
+    "dark_pixel_fraction_gray_lt_40": 0.014085,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_dark": false,
+   "decode_anomalies": [],
+   "truncated": false,
+   "seg012_all_frame_mean_bgr_min": null,
+   "seg012_frames_below_mean40": null
+  },
+  {
+   "segment": "seg-001-150234Z.webm",
+   "bytes": 14858932,
+   "sha256": "c2b1925469427a5033e60c96eef79cf044cf8a32e04c12849952ac5b1e780021",
+   "container_format": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "video_codec": "VP9",
+   "opened_and_fully_decoded": true,
+   "decoded_frames": 899,
+   "container_fps": 1.0,
+   "duration_s": 899,
+   "first_frame_timestamp_ms": 0.0,
+   "last_frame_timestamp_ms": 898000.0,
+   "timestamps_monotonic_ms": true,
+   "duplicate_consecutive_timestamp_ms": 0,
+   "burned_first_stamp_utc": "2026-12-27T15:02:43Z",
+   "burned_first_frame_no": 901,
+   "burned_last_stamp_utc": "2026-12-27T15:17:43Z",
+   "burned_last_frame_no": 1799,
+   "global_frame_range": [
+    901,
+    1799
+   ],
+   "frame_ids_contiguous_within_segment": true,
+   "frame_ids_contiguous_with_previous": true,
+   "frame_evidence_first_png_pixel_identical": true,
+   "frame_evidence_last_png_pixel_identical": true,
+   "first_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 208.339721,
+    "median_bgr": 241.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     212.316662,
+     209.800178,
+     202.902322
+    ],
+    "channel_medians_bgr": [
+     241.0,
+     242.0,
+     240.0
+    ],
+    "mean_gray": 207.941737,
+    "median_gray": 241.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.003996,
+    "dark_pixel_fraction_gray_lt_20": 0.006587,
+    "dark_pixel_fraction_gray_lt_40": 0.013917,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 197.679687,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     202.315446,
+     198.963997,
+     191.759617
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 197.111372,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.00403,
+    "dark_pixel_fraction_gray_lt_20": 0.006564,
+    "dark_pixel_fraction_gray_lt_40": 0.013543,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_dark": false,
+   "decode_anomalies": [],
+   "truncated": false,
+   "seg012_all_frame_mean_bgr_min": null,
+   "seg012_frames_below_mean40": null
+  },
+  {
+   "segment": "seg-002-151737Z.webm",
+   "bytes": 14691257,
+   "sha256": "bff5540961b1bd98f769ec0617edec092d169b674e5b9258cb6da1437851149a",
+   "container_format": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "video_codec": "VP9",
+   "opened_and_fully_decoded": true,
+   "decoded_frames": 899,
+   "container_fps": 1.0,
+   "duration_s": 899,
+   "first_frame_timestamp_ms": 0.0,
+   "last_frame_timestamp_ms": 898000.0,
+   "timestamps_monotonic_ms": true,
+   "duplicate_consecutive_timestamp_ms": 0,
+   "burned_first_stamp_utc": "2026-12-27T15:17:47Z",
+   "burned_first_frame_no": 1800,
+   "burned_last_stamp_utc": "2026-12-27T15:32:37Z",
+   "burned_last_frame_no": 2698,
+   "global_frame_range": [
+    1800,
+    2698
+   ],
+   "frame_ids_contiguous_within_segment": true,
+   "frame_ids_contiguous_with_previous": true,
+   "frame_evidence_first_png_pixel_identical": true,
+   "frame_evidence_last_png_pixel_identical": true,
+   "first_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 197.669337,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     202.293062,
+     198.97049,
+     191.74446
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 197.111733,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004025,
+    "dark_pixel_fraction_gray_lt_20": 0.006606,
+    "dark_pixel_fraction_gray_lt_40": 0.013462,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 188.685976,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     196.961284,
+     194.522606,
+     174.574039
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 188.720416,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004185,
+    "dark_pixel_fraction_gray_lt_20": 0.007882,
+    "dark_pixel_fraction_gray_lt_40": 0.021151,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_dark": false,
+   "decode_anomalies": [],
+   "truncated": false,
+   "seg012_all_frame_mean_bgr_min": null,
+   "seg012_frames_below_mean40": null
+  },
+  {
+   "segment": "seg-003-153240Z.webm",
+   "bytes": 15107921,
+   "sha256": "e95820ce2d0d809504213131c369d32a023b9740ad05f63b5a0b5e2994084201",
+   "container_format": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "video_codec": "VP9",
+   "opened_and_fully_decoded": true,
+   "decoded_frames": 899,
+   "container_fps": 1.0,
+   "duration_s": 899,
+   "first_frame_timestamp_ms": 0.0,
+   "last_frame_timestamp_ms": 898000.0,
+   "timestamps_monotonic_ms": true,
+   "duplicate_consecutive_timestamp_ms": 0,
+   "burned_first_stamp_utc": "2026-12-27T15:32:40Z",
+   "burned_first_frame_no": 2699,
+   "burned_last_stamp_utc": "2026-12-27T15:47:42Z",
+   "burned_last_frame_no": 3597,
+   "global_frame_range": [
+    2699,
+    3597
+   ],
+   "frame_ids_contiguous_within_segment": true,
+   "frame_ids_contiguous_with_previous": true,
+   "frame_evidence_first_png_pixel_identical": true,
+   "frame_evidence_last_png_pixel_identical": true,
+   "first_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 188.6898,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     196.968682,
+     194.54351,
+     174.557207
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     236.0
+    ],
+    "mean_gray": 188.724978,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004206,
+    "dark_pixel_fraction_gray_lt_20": 0.007828,
+    "dark_pixel_fraction_gray_lt_40": 0.020951,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 188.69668,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     196.973191,
+     194.53367,
+     174.583179
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 188.731059,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004188,
+    "dark_pixel_fraction_gray_lt_20": 0.007877,
+    "dark_pixel_fraction_gray_lt_40": 0.021146,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_dark": false,
+   "decode_anomalies": [],
+   "truncated": false,
+   "seg012_all_frame_mean_bgr_min": null,
+   "seg012_frames_below_mean40": null
+  },
+  {
+   "segment": "seg-004-154743Z.webm",
+   "bytes": 15446209,
+   "sha256": "c078a0a5b52e05989380cc3173db05c6d0eb18ab074bc456187aee3267a22626",
+   "container_format": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "video_codec": "VP9",
+   "opened_and_fully_decoded": true,
+   "decoded_frames": 899,
+   "container_fps": 1.0,
+   "duration_s": 899,
+   "first_frame_timestamp_ms": 0.0,
+   "last_frame_timestamp_ms": 898000.0,
+   "timestamps_monotonic_ms": true,
+   "duplicate_consecutive_timestamp_ms": 0,
+   "burned_first_stamp_utc": "2026-12-27T15:47:43Z",
+   "burned_first_frame_no": 3598,
+   "burned_last_stamp_utc": "2026-12-27T16:02:44Z",
+   "burned_last_frame_no": 4496,
+   "global_frame_range": [
+    3598,
+    4496
+   ],
+   "frame_ids_contiguous_within_segment": true,
+   "frame_ids_contiguous_with_previous": true,
+   "frame_evidence_first_png_pixel_identical": true,
+   "frame_evidence_last_png_pixel_identical": true,
+   "first_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 188.697529,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     196.975959,
+     194.552158,
+     174.564468
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     236.0
+    ],
+    "mean_gray": 188.733365,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.00421,
+    "dark_pixel_fraction_gray_lt_20": 0.007837,
+    "dark_pixel_fraction_gray_lt_40": 0.020962,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 193.280706,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     195.848635,
+     197.896481,
+     186.097003
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 194.02813,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.005643,
+    "dark_pixel_fraction_gray_lt_20": 0.01633,
+    "dark_pixel_fraction_gray_lt_40": 0.043213,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_dark": false,
+   "decode_anomalies": [],
+   "truncated": false,
+   "seg012_all_frame_mean_bgr_min": null,
+   "seg012_frames_below_mean40": null
+  },
+  {
+   "segment": "seg-005-160247Z.webm",
+   "bytes": 16625883,
+   "sha256": "40982a3db21583f3684c4b6708b38cf92379eef770cdc447d3b7a8ce22222f79",
+   "container_format": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "video_codec": "VP9",
+   "opened_and_fully_decoded": true,
+   "decoded_frames": 899,
+   "container_fps": 1.0,
+   "duration_s": 899,
+   "first_frame_timestamp_ms": 0.0,
+   "last_frame_timestamp_ms": 898000.0,
+   "timestamps_monotonic_ms": true,
+   "duplicate_consecutive_timestamp_ms": 0,
+   "burned_first_stamp_utc": "2026-12-27T16:02:47Z",
+   "burned_first_frame_no": 4497,
+   "burned_last_stamp_utc": "2026-12-27T16:17:47Z",
+   "burned_last_frame_no": 5395,
+   "global_frame_range": [
+    4497,
+    5395
+   ],
+   "frame_ids_contiguous_within_segment": true,
+   "frame_ids_contiguous_with_previous": true,
+   "frame_evidence_first_png_pixel_identical": true,
+   "frame_evidence_last_png_pixel_identical": true,
+   "first_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 193.278712,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     195.845419,
+     197.917374,
+     186.073344
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 194.035101,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.005536,
+    "dark_pixel_fraction_gray_lt_20": 0.01626,
+    "dark_pixel_fraction_gray_lt_40": 0.042944,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 193.284741,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     195.854084,
+     197.901347,
+     186.098791
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 194.031973,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.005636,
+    "dark_pixel_fraction_gray_lt_20": 0.016327,
+    "dark_pixel_fraction_gray_lt_40": 0.043213,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_dark": false,
+   "decode_anomalies": [],
+   "truncated": false,
+   "seg012_all_frame_mean_bgr_min": null,
+   "seg012_frames_below_mean40": null
+  },
+  {
+   "segment": "seg-006-161750Z.webm",
+   "bytes": 16315307,
+   "sha256": "5444f466ce0ccbed68df34d8c5b689669a42281285d997a662f17110703070c9",
+   "container_format": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "video_codec": "VP9",
+   "opened_and_fully_decoded": true,
+   "decoded_frames": 898,
+   "container_fps": 1.0,
+   "duration_s": 898,
+   "first_frame_timestamp_ms": 0.0,
+   "last_frame_timestamp_ms": 897000.0,
+   "timestamps_monotonic_ms": true,
+   "duplicate_consecutive_timestamp_ms": 0,
+   "burned_first_stamp_utc": "2026-12-27T16:17:50Z",
+   "burned_first_frame_no": 5396,
+   "burned_last_stamp_utc": "2026-12-27T16:32:40Z",
+   "burned_last_frame_no": 6293,
+   "global_frame_range": [
+    5396,
+    6293
+   ],
+   "frame_ids_contiguous_within_segment": true,
+   "frame_ids_contiguous_with_previous": true,
+   "frame_evidence_first_png_pixel_identical": true,
+   "frame_evidence_last_png_pixel_identical": true,
+   "first_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 193.284794,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     195.85002,
+     197.922884,
+     186.081479
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 194.042166,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.005514,
+    "dark_pixel_fraction_gray_lt_20": 0.01626,
+    "dark_pixel_fraction_gray_lt_40": 0.042947,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 193.509105,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     194.966038,
+     196.089288,
+     189.471989
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 193.863385,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004693,
+    "dark_pixel_fraction_gray_lt_20": 0.013054,
+    "dark_pixel_fraction_gray_lt_40": 0.035142,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_dark": false,
+   "decode_anomalies": [],
+   "truncated": false,
+   "seg012_all_frame_mean_bgr_min": null,
+   "seg012_frames_below_mean40": null
+  },
+  {
+   "segment": "seg-007-163253Z.webm",
+   "bytes": 14269332,
+   "sha256": "cd9bc1e88080ecf808e66ca6d647f8ff6f6044a59e56553875a072682c8185b4",
+   "container_format": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "video_codec": "VP9",
+   "opened_and_fully_decoded": true,
+   "decoded_frames": 899,
+   "container_fps": 1.0,
+   "duration_s": 899,
+   "first_frame_timestamp_ms": 0.0,
+   "last_frame_timestamp_ms": 898000.0,
+   "timestamps_monotonic_ms": true,
+   "duplicate_consecutive_timestamp_ms": 0,
+   "burned_first_stamp_utc": "2026-12-27T16:32:53Z",
+   "burned_first_frame_no": 6294,
+   "burned_last_stamp_utc": "2026-12-27T16:47:53Z",
+   "burned_last_frame_no": 7192,
+   "global_frame_range": [
+    6294,
+    7192
+   ],
+   "frame_ids_contiguous_within_segment": true,
+   "frame_ids_contiguous_with_previous": true,
+   "frame_evidence_first_png_pixel_identical": true,
+   "frame_evidence_last_png_pixel_identical": true,
+   "first_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 193.503493,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     194.957806,
+     196.104831,
+     189.447843
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 193.866318,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004683,
+    "dark_pixel_fraction_gray_lt_20": 0.012986,
+    "dark_pixel_fraction_gray_lt_40": 0.035343,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 193.516382,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     194.975037,
+     196.096412,
+     189.477697
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 193.870202,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004696,
+    "dark_pixel_fraction_gray_lt_20": 0.013054,
+    "dark_pixel_fraction_gray_lt_40": 0.03513,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_dark": false,
+   "decode_anomalies": [],
+   "truncated": false,
+   "seg012_all_frame_mean_bgr_min": null,
+   "seg012_frames_below_mean40": null
+  },
+  {
+   "segment": "seg-008-164756Z.webm",
+   "bytes": 14407992,
+   "sha256": "0c930a6024d5fcf8e03b9dec8d7d9d85ec474d383259d2f06b0c86954c649726",
+   "container_format": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "video_codec": "VP9",
+   "opened_and_fully_decoded": true,
+   "decoded_frames": 899,
+   "container_fps": 1.0,
+   "duration_s": 899,
+   "first_frame_timestamp_ms": 0.0,
+   "last_frame_timestamp_ms": 898000.0,
+   "timestamps_monotonic_ms": true,
+   "duplicate_consecutive_timestamp_ms": 0,
+   "burned_first_stamp_utc": "2026-12-27T16:47:56Z",
+   "burned_first_frame_no": 7193,
+   "burned_last_stamp_utc": "2026-12-27T17:02:56Z",
+   "burned_last_frame_no": 8091,
+   "global_frame_range": [
+    7193,
+    8091
+   ],
+   "frame_ids_contiguous_within_segment": true,
+   "frame_ids_contiguous_with_previous": true,
+   "frame_evidence_first_png_pixel_identical": true,
+   "frame_evidence_last_png_pixel_identical": true,
+   "first_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 193.51176,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     194.966143,
+     196.112255,
+     189.456884
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 193.873804,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004666,
+    "dark_pixel_fraction_gray_lt_20": 0.012964,
+    "dark_pixel_fraction_gray_lt_40": 0.035323,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 197.684753,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     202.316387,
+     198.970047,
+     191.767824
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 197.117623,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004031,
+    "dark_pixel_fraction_gray_lt_20": 0.006566,
+    "dark_pixel_fraction_gray_lt_40": 0.013571,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_dark": false,
+   "decode_anomalies": [],
+   "truncated": false,
+   "seg012_all_frame_mean_bgr_min": null,
+   "seg012_frames_below_mean40": null
+  },
+  {
+   "segment": "seg-009-170259Z.webm",
+   "bytes": 14436879,
+   "sha256": "7f4c16134253290754c554d374af08bfb69088eb4075aeaa264025f2ae8fd820",
+   "container_format": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "video_codec": "VP9",
+   "opened_and_fully_decoded": true,
+   "decoded_frames": 899,
+   "container_fps": 1.0,
+   "duration_s": 899,
+   "first_frame_timestamp_ms": 0.0,
+   "last_frame_timestamp_ms": 898000.0,
+   "timestamps_monotonic_ms": true,
+   "duplicate_consecutive_timestamp_ms": 0,
+   "burned_first_stamp_utc": "2026-12-27T17:03:02Z",
+   "burned_first_frame_no": 8092,
+   "burned_last_stamp_utc": "2026-12-27T17:18:02Z",
+   "burned_last_frame_no": 8990,
+   "global_frame_range": [
+    8092,
+    8990
+   ],
+   "frame_ids_contiguous_within_segment": true,
+   "frame_ids_contiguous_with_previous": true,
+   "frame_evidence_first_png_pixel_identical": true,
+   "frame_evidence_last_png_pixel_identical": true,
+   "first_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 197.680465,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     202.303949,
+     198.98267,
+     191.754775
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 197.122837,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004012,
+    "dark_pixel_fraction_gray_lt_20": 0.006606,
+    "dark_pixel_fraction_gray_lt_40": 0.013494,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 197.682178,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     202.312836,
+     198.967398,
+     191.766301
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 197.115298,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004043,
+    "dark_pixel_fraction_gray_lt_20": 0.006579,
+    "dark_pixel_fraction_gray_lt_40": 0.013589,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_dark": false,
+   "decode_anomalies": [],
+   "truncated": false,
+   "seg012_all_frame_mean_bgr_min": null,
+   "seg012_frames_below_mean40": null
+  },
+  {
+   "segment": "seg-010-171802Z.webm",
+   "bytes": 14697629,
+   "sha256": "c8393e3f15e7fd143c5cdffd5571ac75941d1634b75dea96418092cb17c099a1",
+   "container_format": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "video_codec": "VP9",
+   "opened_and_fully_decoded": true,
+   "decoded_frames": 899,
+   "container_fps": 1.0,
+   "duration_s": 899,
+   "first_frame_timestamp_ms": 0.0,
+   "last_frame_timestamp_ms": 898000.0,
+   "timestamps_monotonic_ms": true,
+   "duplicate_consecutive_timestamp_ms": 0,
+   "burned_first_stamp_utc": "2026-12-27T17:18:02Z",
+   "burned_first_frame_no": 8991,
+   "burned_last_stamp_utc": "2026-12-27T17:33:03Z",
+   "burned_last_frame_no": 9889,
+   "global_frame_range": [
+    8991,
+    9889
+   ],
+   "frame_ids_contiguous_within_segment": true,
+   "frame_ids_contiguous_with_previous": true,
+   "frame_evidence_first_png_pixel_identical": true,
+   "frame_evidence_last_png_pixel_identical": true,
+   "first_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 197.682602,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     202.305495,
+     198.98554,
+     191.756771
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 197.125457,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004012,
+    "dark_pixel_fraction_gray_lt_20": 0.006597,
+    "dark_pixel_fraction_gray_lt_40": 0.013483,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 189.044577,
+    "median_bgr": 239.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     197.317578,
+     194.881957,
+     174.934196
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     241.0,
+     239.0
+    ],
+    "mean_gray": 189.079708,
+    "median_gray": 240.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004185,
+    "dark_pixel_fraction_gray_lt_20": 0.007872,
+    "dark_pixel_fraction_gray_lt_40": 0.021143,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_dark": false,
+   "decode_anomalies": [],
+   "truncated": false,
+   "seg012_all_frame_mean_bgr_min": null,
+   "seg012_frames_below_mean40": null
+  },
+  {
+   "segment": "seg-011-173306Z.webm",
+   "bytes": 15046934,
+   "sha256": "78726e51f528e33336c801d159e77a53bb6bcc38b984ca82e683372a61971b0a",
+   "container_format": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "video_codec": "VP9",
+   "opened_and_fully_decoded": true,
+   "decoded_frames": 899,
+   "container_fps": 1.0,
+   "duration_s": 899,
+   "first_frame_timestamp_ms": 0.0,
+   "last_frame_timestamp_ms": 898000.0,
+   "timestamps_monotonic_ms": true,
+   "duplicate_consecutive_timestamp_ms": 0,
+   "burned_first_stamp_utc": "2026-12-27T17:33:06Z",
+   "burned_first_frame_no": 9890,
+   "burned_last_stamp_utc": "2026-12-27T17:48:06Z",
+   "burned_last_frame_no": 10788,
+   "global_frame_range": [
+    9890,
+    10788
+   ],
+   "frame_ids_contiguous_within_segment": true,
+   "frame_ids_contiguous_with_previous": true,
+   "frame_evidence_first_png_pixel_identical": true,
+   "frame_evidence_last_png_pixel_identical": true,
+   "first_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 189.047803,
+    "median_bgr": 239.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     197.327416,
+     194.902204,
+     174.913789
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     241.0,
+     239.0
+    ],
+    "mean_gray": 189.083037,
+    "median_gray": 240.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004194,
+    "dark_pixel_fraction_gray_lt_20": 0.007815,
+    "dark_pixel_fraction_gray_lt_40": 0.020936,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 188.686544,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     196.960273,
+     194.523411,
+     174.575947
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     237.0
+    ],
+    "mean_gray": 188.721363,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004182,
+    "dark_pixel_fraction_gray_lt_20": 0.007874,
+    "dark_pixel_fraction_gray_lt_40": 0.021148,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_dark": false,
+   "decode_anomalies": [],
+   "truncated": false,
+   "seg012_all_frame_mean_bgr_min": null,
+   "seg012_frames_below_mean40": null
+  },
+  {
+   "segment": "seg-012-174809Z.webm",
+   "bytes": 9437184,
+   "sha256": "fc805720753ae9ab4433e095f9f59e48d130583529f4c5f643b2e14e90e74a70",
+   "container_format": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "video_codec": "VP9",
+   "opened_and_fully_decoded": true,
+   "decoded_frames": 672,
+   "container_fps": 1.0,
+   "duration_s": 672,
+   "first_frame_timestamp_ms": 0.0,
+   "last_frame_timestamp_ms": 671000.0,
+   "timestamps_monotonic_ms": true,
+   "duplicate_consecutive_timestamp_ms": 0,
+   "burned_first_stamp_utc": "2026-12-27T17:48:07Z",
+   "burned_first_frame_no": 10789,
+   "burned_last_stamp_utc": "2026-12-27T17:59:20Z",
+   "burned_last_frame_no": 11460,
+   "global_frame_range": [
+    10789,
+    11460
+   ],
+   "frame_ids_contiguous_within_segment": true,
+   "frame_ids_contiguous_with_previous": true,
+   "frame_evidence_first_png_pixel_identical": true,
+   "frame_evidence_last_png_pixel_identical": true,
+   "first_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 188.690269,
+    "median_bgr": 238.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     196.96748,
+     194.543955,
+     174.559372
+    ],
+    "channel_medians_bgr": [
+     238.0,
+     239.0,
+     236.0
+    ],
+    "mean_gray": 188.726297,
+    "median_gray": 238.0,
+    "max_gray": 255,
+    "dark_pixel_fraction_gray_lt_10": 0.004197,
+    "dark_pixel_fraction_gray_lt_20": 0.00782,
+    "dark_pixel_fraction_gray_lt_40": 0.020947,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 105.372883,
+    "median_bgr": 130.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     109.785525,
+     109.001381,
+     97.331742
+    ],
+    "channel_medians_bgr": [
+     130.0,
+     131.0,
+     129.0
+    ],
+    "mean_gray": 105.487718,
+    "median_gray": 130.0,
+    "max_gray": 254,
+    "dark_pixel_fraction_gray_lt_10": 0.00718,
+    "dark_pixel_fraction_gray_lt_20": 0.019396,
+    "dark_pixel_fraction_gray_lt_40": 0.056592,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "last_frame_dark": false,
+   "decode_anomalies": [
+    "File ended prematurely (truncated final segment; 672 decoded frames vs ~899 in full segments)"
+   ],
+   "truncated": true,
+   "seg012_all_frame_mean_bgr_min": 105.36390227141203,
+   "seg012_frames_below_mean40": 0
+  }
+ ],
+ "totals": {
+  "segment_count": 13,
+  "decoded_frames": 11461,
+  "formula": "901 + 10*899 + 898 + 672 = 11461",
+  "global_frame_first": 0,
+  "global_frame_last": 11460,
+  "duplicate_frame_ids": 0,
+  "missing_frame_ids": 0,
+  "overlapping_frame_ranges": 0,
+  "truncated_segments": [
+   "seg-012-174809Z.webm"
+  ]
+ },
+ "boundaries": [
+  {
+   "boundary": "seg-000-144726Z.webm -> seg-001-150234Z.webm",
+   "prev_last_stamp": "2026-12-27T15:02:26Z",
+   "next_first_stamp": "2026-12-27T15:02:43Z",
+   "stamp_delta_s": 17,
+   "prev_last_frame": 900,
+   "next_first_frame": 901,
+   "frame_delta": 1,
+   "strictly_increasing": true,
+   "non_decreasing": true,
+   "frame_ids_contiguous": true,
+   "duplicate_frame": false
+  },
+  {
+   "boundary": "seg-001-150234Z.webm -> seg-002-151737Z.webm",
+   "prev_last_stamp": "2026-12-27T15:17:43Z",
+   "next_first_stamp": "2026-12-27T15:17:47Z",
+   "stamp_delta_s": 4,
+   "prev_last_frame": 1799,
+   "next_first_frame": 1800,
+   "frame_delta": 1,
+   "strictly_increasing": true,
+   "non_decreasing": true,
+   "frame_ids_contiguous": true,
+   "duplicate_frame": false
+  },
+  {
+   "boundary": "seg-002-151737Z.webm -> seg-003-153240Z.webm",
+   "prev_last_stamp": "2026-12-27T15:32:37Z",
+   "next_first_stamp": "2026-12-27T15:32:40Z",
+   "stamp_delta_s": 3,
+   "prev_last_frame": 2698,
+   "next_first_frame": 2699,
+   "frame_delta": 1,
+   "strictly_increasing": true,
+   "non_decreasing": true,
+   "frame_ids_contiguous": true,
+   "duplicate_frame": false
+  },
+  {
+   "boundary": "seg-003-153240Z.webm -> seg-004-154743Z.webm",
+   "prev_last_stamp": "2026-12-27T15:47:42Z",
+   "next_first_stamp": "2026-12-27T15:47:43Z",
+   "stamp_delta_s": 1,
+   "prev_last_frame": 3597,
+   "next_first_frame": 3598,
+   "frame_delta": 1,
+   "strictly_increasing": true,
+   "non_decreasing": true,
+   "frame_ids_contiguous": true,
+   "duplicate_frame": false
+  },
+  {
+   "boundary": "seg-004-154743Z.webm -> seg-005-160247Z.webm",
+   "prev_last_stamp": "2026-12-27T16:02:44Z",
+   "next_first_stamp": "2026-12-27T16:02:47Z",
+   "stamp_delta_s": 3,
+   "prev_last_frame": 4496,
+   "next_first_frame": 4497,
+   "frame_delta": 1,
+   "strictly_increasing": true,
+   "non_decreasing": true,
+   "frame_ids_contiguous": true,
+   "duplicate_frame": false
+  },
+  {
+   "boundary": "seg-005-160247Z.webm -> seg-006-161750Z.webm",
+   "prev_last_stamp": "2026-12-27T16:17:47Z",
+   "next_first_stamp": "2026-12-27T16:17:50Z",
+   "stamp_delta_s": 3,
+   "prev_last_frame": 5395,
+   "next_first_frame": 5396,
+   "frame_delta": 1,
+   "strictly_increasing": true,
+   "non_decreasing": true,
+   "frame_ids_contiguous": true,
+   "duplicate_frame": false
+  },
+  {
+   "boundary": "seg-006-161750Z.webm -> seg-007-163253Z.webm",
+   "prev_last_stamp": "2026-12-27T16:32:40Z",
+   "next_first_stamp": "2026-12-27T16:32:53Z",
+   "stamp_delta_s": 13,
+   "prev_last_frame": 6293,
+   "next_first_frame": 6294,
+   "frame_delta": 1,
+   "strictly_increasing": true,
+   "non_decreasing": true,
+   "frame_ids_contiguous": true,
+   "duplicate_frame": false
+  },
+  {
+   "boundary": "seg-007-163253Z.webm -> seg-008-164756Z.webm",
+   "prev_last_stamp": "2026-12-27T16:47:53Z",
+   "next_first_stamp": "2026-12-27T16:47:56Z",
+   "stamp_delta_s": 3,
+   "prev_last_frame": 7192,
+   "next_first_frame": 7193,
+   "frame_delta": 1,
+   "strictly_increasing": true,
+   "non_decreasing": true,
+   "frame_ids_contiguous": true,
+   "duplicate_frame": false
+  },
+  {
+   "boundary": "seg-008-164756Z.webm -> seg-009-170259Z.webm",
+   "prev_last_stamp": "2026-12-27T17:02:56Z",
+   "next_first_stamp": "2026-12-27T17:03:02Z",
+   "stamp_delta_s": 6,
+   "prev_last_frame": 8091,
+   "next_first_frame": 8092,
+   "frame_delta": 1,
+   "strictly_increasing": true,
+   "non_decreasing": true,
+   "frame_ids_contiguous": true,
+   "duplicate_frame": false
+  },
+  {
+   "boundary": "seg-009-170259Z.webm -> seg-010-171802Z.webm",
+   "prev_last_stamp": "2026-12-27T17:18:02Z",
+   "next_first_stamp": "2026-12-27T17:18:02Z",
+   "stamp_delta_s": 0,
+   "prev_last_frame": 8990,
+   "next_first_frame": 8991,
+   "frame_delta": 1,
+   "strictly_increasing": false,
+   "non_decreasing": true,
+   "frame_ids_contiguous": true,
+   "duplicate_frame": false
+  },
+  {
+   "boundary": "seg-010-171802Z.webm -> seg-011-173306Z.webm",
+   "prev_last_stamp": "2026-12-27T17:33:03Z",
+   "next_first_stamp": "2026-12-27T17:33:06Z",
+   "stamp_delta_s": 3,
+   "prev_last_frame": 9889,
+   "next_first_frame": 9890,
+   "frame_delta": 1,
+   "strictly_increasing": true,
+   "non_decreasing": true,
+   "frame_ids_contiguous": true,
+   "duplicate_frame": false
+  },
+  {
+   "boundary": "seg-011-173306Z.webm -> seg-012-174809Z.webm",
+   "prev_last_stamp": "2026-12-27T17:48:06Z",
+   "next_first_stamp": "2026-12-27T17:48:07Z",
+   "stamp_delta_s": 1,
+   "prev_last_frame": 10788,
+   "next_first_frame": 10789,
+   "frame_delta": 1,
+   "strictly_increasing": true,
+   "non_decreasing": true,
+   "frame_ids_contiguous": true,
+   "duplicate_frame": false
+  }
+ ],
+ "unified_fields": {
+  "timestamps_non_decreasing": true,
+  "timestamps_strictly_increasing": false,
+  "frame_ids_contiguous": true,
+  "video_decodable": true,
+  "file_integrity_complete": "PARTIAL",
+  "last_frame_dark": false
+ },
+ "seg012": {
+  "decoded_frames": 672,
+  "full_segment_frames": "~899",
+  "last_stamp": "2026-12-27T17:59:20Z",
+  "last_frame_global_id": 11460,
+  "last_frame_dark": false,
+  "device_offline_utc": "2026-12-27T18:00:06Z",
+  "observer_timeline_json": false,
+  "summary_json": false,
+  "all_frame_mean_bgr_min": 105.36390227141203,
+  "frames_below_mean40": 0,
+  "last_frame_analysis": {
+   "png_path": "FRAME-EVIDENCE/seg-012-174809Z-last.png",
+   "png_sha256": "385d0535e2e395804714df85e7d818e6d839f87a54540c10fa65b9de1076cc24",
+   "png_bytes": 565710,
+   "png_pixel_identical_to_decoded_last_frame": true,
+   "decoded_last_frame_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 105.372883,
+    "median_bgr": 130.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     109.785525,
+     109.001381,
+     97.331742
+    ],
+    "channel_medians_bgr": [
+     130.0,
+     131.0,
+     129.0
+    ],
+    "mean_gray": 105.487718,
+    "median_gray": 130.0,
+    "max_gray": 254,
+    "dark_pixel_fraction_gray_lt_10": 0.00718,
+    "dark_pixel_fraction_gray_lt_20": 0.019396,
+    "dark_pixel_fraction_gray_lt_40": 0.056592,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "png_stats": {
+    "shape": [
+     720,
+     1280,
+     3
+    ],
+    "colorspace": "BGR (OpenCV decode of VP9/yuv420p source)",
+    "dtype": "uint8",
+    "mean_bgr": 105.372883,
+    "median_bgr": 130.0,
+    "max_bgr": 255,
+    "min_bgr": 0,
+    "channel_means_bgr": [
+     109.785525,
+     109.001381,
+     97.331742
+    ],
+    "channel_medians_bgr": [
+     130.0,
+     131.0,
+     129.0
+    ],
+    "mean_gray": 105.487718,
+    "median_gray": 130.0,
+    "max_gray": 254,
+    "dark_pixel_fraction_gray_lt_10": 0.00718,
+    "dark_pixel_fraction_gray_lt_20": 0.019396,
+    "dark_pixel_fraction_gray_lt_40": 0.056592,
+    "is_dark_under_declared_rule": false,
+    "is_dark_under_legacy_mean40_rule": false
+   },
+   "visual_description": "桌面画面整体变暗（含 Windows 激活弹窗与 DLOS-OBSERVER 17:59:20Z seg=012 frame=11460 烙印），非黑屏；中位灰度 130、最大灰度 254、近黑像素占比仅 1.94%（gray<20）。",
+   "verdict_basis": "原始 PNG 与解码末帧逐像素一致；在固定阈值下 is_dark=false；旧 mean<40 规则同样为 false。FINAL-VIDEO-BOUNDARY-MATRIX.json 与 V3 最终报告中的 last_frame_dark=true / 末帧黑屏 无像素证据支撑，已更正。",
+   "last_frame_dark_status": "PROVEN_FALSE"
+  }
+ },
+ "conflict_resolution": {
+  "prior_conflicting_values": {
+   "FINAL-RUN04-VIDEO-REVIEW.json": false,
+   "FINAL-VIDEO-FILE-INTEGRITY.json": false,
+   "FINAL-VIDEO-BOUNDARY-MATRIX.json": true,
+   "FINAL-CLOSURE-02-REPORT.md": "末帧黑屏"
+  },
+  "resolved_value": false,
+  "basis": "Seg-012 last PNG pixel-identical to decoded last frame; mean BGR 105.372883, median gray 130, max gray 254, dark fraction (gray<20) 1.94%; 0 of 672 frames below mean 40."
+ }
+}

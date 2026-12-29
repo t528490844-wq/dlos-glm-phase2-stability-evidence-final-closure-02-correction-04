@@ -1,0 +1,8 @@
+{
+ "checks_total": 14,
+ "checks_passed": 14,
+ "checks_failed": 0,
+ "all_consistent_after_notation": true,
+ "GLOBAL_CONSISTENCY_STATUS": "PASS",
+ "historical_retained": 7
+}

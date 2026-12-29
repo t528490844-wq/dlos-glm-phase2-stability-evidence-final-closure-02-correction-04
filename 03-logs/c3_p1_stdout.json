@@ -1,0 +1,79 @@
+{
+ "generated_at_utc": "2026-12-29T09:40:34.446102+00:00",
+ "script_version": "c3_p1_run_repro_tests.py/1.0",
+ "python_version": "3.13.14",
+ "independent_copy_root": "D:/DLOS-REPRO-TEST/Correction-03",
+ "independent_copy_outside_correction_02": true,
+ "tests_run": 11,
+ "tests_passed": 11,
+ "test_records": [
+  {
+   "test": "C1-DEFAULT-NO-ARGS",
+   "exit_code": 0,
+   "exit_code_ok": true,
+   "stderr_head": ""
+  },
+  {
+   "test": "C2-EXPLICIT-ARGS-INDEPENDENT-COPY",
+   "exit_code": 0,
+   "exit_code_ok": true,
+   "stderr_head": ""
+  },
+  {
+   "test": "C4-CWD-PROJECT-ROOT",
+   "exit_code": 0,
+   "exit_code_ok": true,
+   "stderr_head": ""
+  },
+  {
+   "test": "C4-CWD-EXTERNAL-TEMP",
+   "exit_code": 0,
+   "exit_code_ok": true,
+   "stderr_head": ""
+  },
+  {
+   "test": "C4-CWD-OTHER-DISK",
+   "exit_code": 0,
+   "exit_code_ok": true,
+   "stderr_head": ""
+  },
+  {
+   "test": "C3-ERR-MISSING-ZIP",
+   "exit_code": 2,
+   "exit_code_ok": true,
+   "stderr_head": "ERROR (portable_paths): archive ZIP does not exist: D:\\DLOS-REPRO-TEST\\Correction-03\\DOES-NOT-EXIST.zip (use --archive to specify)"
+  },
+  {
+   "test": "C3-ERR-MISSING-PUBLISH",
+   "exit_code": 2,
+   "exit_code_ok": true,
+   "stderr_head": "ERROR (portable_paths): publish directory does not exist: D:\\DLOS-REPRO-TEST\\Correction-03\\DOES-NOT-EXIST-PUBLISH"
+  },
+  {
+   "test": "C3-ERR-INVALID-ROOT",
+   "exit_code": 2,
+   "exit_code_ok": true,
+   "stderr_head": "ERROR (portable_paths): project root does not exist or is not a directory: D:\\DLOS-REPRO-TEST\\Correction-03\\DOES-NOT-EXIST-ROOT"
+  },
+  {
+   "test": "C3-ERR-UNWRITABLE-OUTPUT",
+   "exit_code": 2,
+   "exit_code_ok": true,
+   "stderr_head": "ERROR (portable_paths): output directory is not writable: D:\\DLOS-REPRO-TEST\\Correction-03\\BLOCKED-OUTPUT-FILE ([WinError 183] 当文件已存在时，无法创建该文件。: 'D:\\\\DLOS-REPRO-TEST\\\\Correction-03\\\\BLOCKED-OUTPUT-FILE')"
+  },
+  {
+   "test": "C3-ERR-INPUT-OUTPUT-OVERLAP",
+   "exit_code": 2,
+   "exit_code_ok": true,
+   "stderr_head": "ERROR (portable_paths): input publish directory and output directory overlap: D:\\DLOS-REPRO-TEST\\Correction-03\\01-publish vs D:\\DLOS-REPRO-TEST\\Correction-03\\01-publish\\overlap"
+  },
+  {
+   "test": "C3-ERR-FROZEN-OVERLAP",
+   "exit_code": 2,
+   "exit_code_ok": true,
+   "stderr_head": "ERROR (portable_paths): output directory must not be inside frozen input: D:\\DLOS-REPRO-TEST\\Correction-03\\00-input-frozen"
+  }
+ ],
+ "old_new_status": "PASS",
+ "ALL_PORTABILITY_TESTS_PASSED": true
+}

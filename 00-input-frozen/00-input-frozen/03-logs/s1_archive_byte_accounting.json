@@ -1,0 +1,23 @@
+{
+ "dev_bytes": 287604175,
+ "codeload_bytes": 287621057,
+ "raw_size_delta": 16882,
+ "decomposition": {
+  "A_common59_compressed_data_delta": -3560,
+  "B_common59_local_header_delta": 3953,
+  "C_common59_central_directory_delta": 3953,
+  "D_extra3_compressed_data": 5274,
+  "E_extra3_local_header": 324,
+  "F_extra3_central_directory": 372,
+  "G_dir18_local_header": 3119,
+  "H_dir18_central_directory": 3407,
+  "I_eocd_region_delta": 40
+ },
+ "sum_check": 16882,
+ "unexplained_residual": 0,
+ "accounting_status": "PASS",
+ "dev_unaccounted": 0,
+ "codeload_unaccounted": 0,
+ "common_identical": 59,
+ "shards_ok": true
+}

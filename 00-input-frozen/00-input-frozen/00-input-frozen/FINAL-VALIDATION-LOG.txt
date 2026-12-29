@@ -1,0 +1,16 @@
+FINAL-VALIDATION LOG (UTC 2026-12-28T18:59:16.124180+00:00)
+[OK] V0 freeze dir 59 files / 287,866,731B; ZIP 287,604,175B sha 3cd36ba0...
+[OK] V0 SHA256SUMS.txt 58 entries, 0 mismatches
+[OK] V1 original audit 57 files; V2 correction 18 files; deployed 15/15 links + 3 shards verified
+[OK] authoritative zip members 59, all byte-identical to freeze dir
+[OK] codeload archive 35ffb501... 80 raw entries (59 content + 3 root files + 18 dirs), sha join-verified from 3 shards
+[OK] structural accounting exact: 9,110(local+data) + 7,732(central) + 40(eocd comment) = 16,882; residual 0
+[OK] 59-member comparison: 59/59 content-identical; 3 extras enumerated with sizes/hashes
+[OK] video: 13/13 decoded twice independently (V1 audit run + Final-02 run); frames 901/899x11/672; boundaries 11 strict + 1 equal-second; frame chain 0..11460 contiguous
+[OK] seg-012 truncated (672 frames, last frame dark, device offline 18:00:06Z) - registered ME-08
+[OK] R4 stats recomputed: fps 56.99-59.76 median 57.12; p95 last-window 18.2 / max 18.3; heap 0.7-1.5MB; cdp errors 0
+[OK] matrix 37 rows / 37 unique IDs: PASS 29 / PARTIAL 4 / FAIL 0 / BLOCKED 0 / NOT_EXECUTED 4
+[OK] E3=NOT_EXECUTED, E4=NOT_EXECUTED (report audit PASS preserved separately)
+[OK] ME-01..13 all disclosed and independently confirmed; GLM additions N1-N5
+[OK] no template residue in revised report; no stale hashes; no unauthorized verdict changes
+[DONE] Final Closure-02 package frozen

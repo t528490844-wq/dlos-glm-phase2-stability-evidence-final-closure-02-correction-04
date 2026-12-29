@@ -1,0 +1,16 @@
+# CORRECTION-02 FINAL DELIVERY RECEIPT
+
+- 任务：`DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-02`
+- 唯一权威发布目录：`01-publish/`（177 文件 / 36377175 bytes）
+- 最终唯一 ZIP：`DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-02.zip`
+- ZIP 大小：`32561638 bytes`
+- ZIP SHA-256：`45c96d6d5ecc23623a60fc105d32b7818cf2ce0eabe2bf5641896718096c4ec1`
+- ZIP 成员数：`177`（目录项 0，解压后 36377175 bytes）
+- 外部 SHA-256 sidecar：`04-external-identity/FINAL-ARCHIVE-SHA256.txt` 与同级 `.zip.sha256`
+- 发布目录逐件清单：`04-external-identity/FINAL-PUBLISH-MANIFEST.json`（177/177 精确 SHA-256）
+- 内部清单：`01-publish/SHA256SUMS.txt`（175 条，大小 20584 bytes，SHA-256 `d5276ec6e12315eb8626fc060e13ad15ef0b824dfa6e50db7d6c2c2246548912`）
+- 自引用处理：`01-publish/CORRECTION-01-ARCHIVE-IDENTITY.json` 自身 `sha256=null` 且 `self_reference=true`；其最终 SHA-256 `1d0289aa13659162b9e073767a407d1d8601bfc8135d497b790368f2e05a4c86` 仅由外部 `FINAL-PUBLISH-MANIFEST.json` 记录；ZIP 整体 SHA-256 仅由外部记录提供
+- 独立解压验证：`03-logs/FINAL-ARCHIVE-VERIFICATION-LOG.json`（9/9 PASS，逐件大小与 SHA-256 全一致）
+- 历史三个 ZIP 身份：仅保留在 `03-logs/INPUT-ZIP-RECONCILIATION.json`，不混入最终身份字段
+- 状态分离：`E3_TEST_STATUS=NOT_EXECUTED`、`E4_TEST_STATUS=NOT_EXECUTED`、`E3_E4_STATUS_REVIEW=PASS`（仅审查）；人工视觉验收 `INCOMPLETE`
+- 范围：本轮通过仅表示归档身份链通过，不代表 Phase 2 整体 PASS；等待 GPT 独立复核与 Owner 最终裁定。

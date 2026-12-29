@@ -1,0 +1,18 @@
+{
+ "generated_at_utc": "2026-12-29T08:27:29.146093+00:00",
+ "script_version": "p5_generate_external_identity.py/1.0",
+ "archive_filename": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-02.zip",
+ "archive_size_bytes": 32561638,
+ "archive_sha256": "45c96d6d5ecc23623a60fc105d32b7818cf2ce0eabe2bf5641896718096c4ec1",
+ "sidecar_sha256": "01405e7074a8aa7618dde4e4aac0dcc01f8c0abc72c21279b0c91217e8043f5e",
+ "publish_manifest_sha256": "9c76fcaf9bc56ca039ceb1e37b24df16e7462ab9da94a3f1df9d0264ae180887",
+ "external_files": [
+  "FINAL-ARCHIVE-IDENTITY.json",
+  "FINAL-ARCHIVE-MEMBER-LIST.txt",
+  "FINAL-ARCHIVE-SHA256.txt",
+  "FINAL-DELIVERY-RECEIPT.md",
+  "FINAL-PUBLISH-MANIFEST.json"
+ ],
+ "ARCHIVE_IDENTITY_STATUS": "PASS",
+ "SIDECAR_STATUS": "PASS"
+}

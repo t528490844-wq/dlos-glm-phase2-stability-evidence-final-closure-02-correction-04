@@ -1,0 +1,283 @@
+{
+ "schema": ".../final-global-consistency-matrix/v1",
+ "task": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02",
+ "generated_at_utc": "2026-12-28T18:59:16.121175+00:00",
+ "items": [
+  {
+   "item": "文件身份(V0)",
+   "source_file": "FREEZE dir + ZIP",
+   "location": "目录+ZIP 整体",
+   "original_value": "59 files / 287,866,731B; ZIP 287,604,175B",
+   "revised_value": "3cd36ba0…",
+   "consistent": "3cd36ba0…",
+   "inconsistency_reason": true,
+   "impacts_verdict": "none",
+   "final_value": "3cd36ba0…"
+  },
+  {
+   "item": "input/子集双口径",
+   "source_file": "INPUT-MANIFEST.json",
+   "location": "input/ 子集",
+   "original_value": "50 files / 287,688,524B",
+   "revised_value": "50/287,688,524",
+   "consistent": "50/287,688,524",
+   "inconsistency_reason": true,
+   "impacts_verdict": "none",
+   "final_value": "50/287,688,524"
+  },
+  {
+   "item": "ZIP成员数量",
+   "source_file": "GLM-AUDIT-EVIDENCE-INDEX.json",
+   "location": "两个 ZIP 的成员表",
+   "original_value": "dev=59; codeload=62 files (+18 dirs raw=80)",
+   "revised_value": "59/62",
+   "consistent": "59 files vs 62 files (80 raw entries incl 18 dirs)",
+   "inconsistency_reason": true,
+   "impacts_verdict": "口径不同已分别陈述",
+   "final_value": "59/62"
+  },
+  {
+   "item": "ZIP成员内容",
+   "source_file": "CORRECTION-01-ARCHIVE-MEMBER-DIFF.json",
+   "location": "成员级比对表",
+   "original_value": "59/59 identical",
+   "revised_value": "identical",
+   "consistent": "identical (re-verified)",
+   "inconsistency_reason": true,
+   "impacts_verdict": "none",
+   "final_value": "identical"
+  },
+  {
+   "item": "16,882B差异",
+   "source_file": "CORRECTION-01-ARCHIVE-IDENTITY-REVIEW.json",
+   "location": "size_accounting",
+   "original_value": "1,714+5,274+9,894 (残差未细分)",
+   "revised_value": "结构级分账: 压缩差-3,560+本地头差3,953/3,443+中央目差3,953/3,779+目录项3,119+EOCD注释40",
+   "consistent": true,
+   "inconsistency_reason": "结构级精确分账取代估算",
+   "impacts_verdict": "improvement",
+   "final_value": "结构级分解"
+  },
+  {
+   "item": "uncompressed_extras",
+   "source_file": "CORRECTION-01-ARCHIVE-IDENTITY-REVIEW.json",
+   "location": "size_accounting.uncompressed_extras",
+   "original_value": "0 (错误)",
+   "revised_value": "26,729 (8+0+26,721)",
+   "consistent": false,
+   "inconsistency_reason": "v2字段遗漏，Final-02 从实际成员重算",
+   "impacts_verdict": "none (已修正)",
+   "final_value": "26,729"
+  },
+  {
+   "item": "R4段数量",
+   "source_file": "STABILITY-VERDICT/VIDEO-REVIEW",
+   "location": "§5.2 表格",
+   "original_value": "13",
+   "revised_value": "13",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "13"
+  },
+  {
+   "item": "R4帧数与帧号",
+   "source_file": "GLM-VIDEO-SEGMENT-VERIFICATION.json",
+   "location": "segments[0..12]",
+   "original_value": "901/899×11/672; 0→11460",
+   "revised_value": "re-verified from V0 originals",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "re-verified from V0 originals"
+  },
+  {
+   "item": "时间戳口径",
+   "source_file": "GLM-VIDEO-SEGMENT-VERIFICATION.json",
+   "location": "unified_fields/全局字段",
+   "original_value": "v1 单一 monotonic 字段(false)",
+   "revised_value": "v2 双字段: non_decreasing=true / strictly_increasing=false",
+   "consistent": false,
+   "inconsistency_reason": "v1 口径含糊（Correction-01 已修）",
+   "impacts_verdict": "none",
+   "final_value": "双字段"
+  },
+  {
+   "item": "R4资源采样数量",
+   "source_file": "COMPLETION-NOTE.json vs resources.jsonl",
+   "location": "data_quality.resources_samples",
+   "original_value": "声称末条 17:32:27Z",
+   "revised_value": "实际末条 17:47:27Z",
+   "consistent": false,
+   "inconsistency_reason": "DISC-02/ME-09 已登记",
+   "impacts_verdict": "none",
+   "final_value": "17:47:27Z"
+  },
+  {
+   "item": "R2检查点数/时长",
+   "source_file": "STABILITY-VERDICT.md §一",
+   "location": "R2 行",
+   "original_value": "33分钟 / 1 检查点",
+   "revised_value": "29.1分钟 / 4 检查点",
+   "consistent": false,
+   "inconsistency_reason": "DISC-01/ME-03 已登记",
+   "impacts_verdict": "none",
+   "final_value": "29.1分钟/4条"
+  },
+  {
+   "item": "FPS统计",
+   "source_file": "STABILITY-VERDICT/COMPLETION-NOTE",
+   "location": "§三/数据质量",
+   "original_value": "57.0-59.8, 中位 57.13",
+   "revised_value": "56.99-59.76, 中位 57.12",
+   "consistent": true,
+   "inconsistency_reason": "显示舍入内",
+   "impacts_verdict": "none",
+   "final_value": "56.99-59.76, 中位 57.12"
+  },
+  {
+   "item": "p95口径",
+   "source_file": "COMPLETION-NOTE.json",
+   "location": "data_quality",
+   "original_value": "18.2ms",
+   "revised_value": "末窗 18.2ms; 跨窗最大 18.3ms",
+   "consistent": false,
+   "inconsistency_reason": "口径标注缺失（INFO）",
+   "impacts_verdict": "none",
+   "final_value": "末窗18.2/跨窗最大18.3"
+  },
+  {
+   "item": "堆指标",
+   "source_file": "COMPLETION-NOTE.json",
+   "location": "data_quality",
+   "original_value": "0.8-1.4MB",
+   "revised_value": "0.7-1.5MB",
+   "consistent": false,
+   "inconsistency_reason": "注记舍入/笔误（MINOR）",
+   "impacts_verdict": "none",
+   "final_value": "0.7-1.5MB"
+  },
+  {
+   "item": "控制台错误",
+   "source_file": "resources.jsonl cdp",
+   "location": "cdp 字段",
+   "original_value": "0",
+   "revised_value": "0",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "0"
+  },
+  {
+   "item": "GPU计数器",
+   "source_file": "ME-05",
+   "location": "checkpoints.jsonl",
+   "original_value": "检查点级四轮全失败",
+   "revised_value": "确认（checkpoints 无 GPU 计数器字段）",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "确认（checkpoints 无 GPU 计数器字段）"
+  },
+  {
+   "item": "温度通道",
+   "source_file": "resources.jsonl temps_note",
+   "location": "temps_note 字段",
+   "original_value": "null (ACPI 不可用)",
+   "revised_value": "null 确认",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "null 确认"
+  },
+  {
+   "item": "E3状态",
+   "source_file": "acceptance-matrix.md E3 行",
+   "location": "E3 记录行",
+   "original_value": "NOT_EXECUTED",
+   "revised_value": "NOT_EXECUTED",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "NOT_EXECUTED"
+  },
+  {
+   "item": "E4状态",
+   "source_file": "acceptance-matrix.md E4 行",
+   "location": "E4 记录行",
+   "original_value": "NOT_EXECUTED",
+   "revised_value": "NOT_EXECUTED",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "NOT_EXECUTED"
+  },
+  {
+   "item": "37条矩阵",
+   "source_file": "acceptance-matrix.md",
+   "location": "37 记录行",
+   "original_value": "29/4/0/0/4 = 37",
+   "revised_value": "29/4/0/0/4 = 37（逐 ID）",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "29/4/0/0/4 = 37（逐 ID）"
+  },
+  {
+   "item": "ME-01..13",
+   "source_file": "MISSING-EVIDENCE-REGISTER.json",
+   "location": "items[]",
+   "original_value": "13 项缺口",
+   "revised_value": "13 项全部独立确认",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "13 项全部独立确认"
+  },
+  {
+   "item": "A-G判词",
+   "source_file": "GLM-STABILITY-EVIDENCE-AUDIT-REPORT.md",
+   "location": "判词表",
+   "original_value": "全 PASS",
+   "revised_value": "维持（Correction-01 未改判）",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "维持（Correction-01 未改判）"
+  },
+  {
+   "item": "Correction-01判词",
+   "source_file": "CORRECTION-01-FINAL-REPORT.md",
+   "location": "判词表",
+   "original_value": "PASS（DIFFERENT_ARCHIVE_EXPLAINED 等）",
+   "revised_value": "维持",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "维持"
+  },
+  {
+   "item": "人工视觉验收",
+   "source_file": "历史判词报告",
+   "location": "状态字段",
+   "original_value": "INCOMPLETE",
+   "revised_value": "INCOMPLETE（不在37条矩阵内）",
+   "consistent": true,
+   "inconsistency_reason": "",
+   "impacts_verdict": "none",
+   "final_value": "INCOMPLETE（不在37条矩阵内）"
+  },
+  {
+   "item": "最终交付身份",
+   "source_file": "FINAL-PACKAGE-IDENTITY.json",
+   "location": "—",
+   "original_value": "本包指纹（两层哈希体系）",
+   "revised_value": "True",
+   "consistent": "新增",
+   "inconsistency_reason": "new",
+   "impacts_verdict": "见 FINAL-PACKAGE-IDENTITY",
+   "final_value": "True"
+  }
+ ],
+ "all_consistent_after_notation": false
+}

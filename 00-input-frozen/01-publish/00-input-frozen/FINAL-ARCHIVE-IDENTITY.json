@@ -1,0 +1,28 @@
+{
+ "schema": ".../final-archive-identity/v1",
+ "task": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02",
+ "generated_at_utc": "2026-12-28T18:59:16.119168+00:00",
+ "containers": {
+  "V0_dev_frozen_authoritative_zip": {
+   "bytes": 287604175,
+   "sha256": "3cd36ba027bb1255b7e1eb5c057c0b6b7598e75fcd4cb565ed83cf0a65804e4f",
+   "members": 59,
+   "role": "原始历史证据的权威冻结容器（唯一权威）"
+  },
+  "codeload_repo_archive": {
+   "bytes": 287621057,
+   "sha256": "35ffb5015b3538d782bd8624d241b0226277c65188d7e7b94e4154fd10c28684",
+   "raw_entries": 80,
+   "file_members": 62,
+   "directory_entries": 18,
+   "role": "部署仓库 main 分支的 codeload 归档（内容等价的第二容器）"
+  }
+ },
+ "identity_relation": "同一冻结内容的两个不同 ZIP 容器；59 个内容成员逐字节一致；codeload 容器多 3 个仓库根文件（26,729B 解压）与 18 个目录条目，且每个成员名带顶层前缀",
+ "conclusion": "DIFFERENT_ARCHIVE_EXPLAINED",
+ "evidence_files": [
+  "FINAL-ARCHIVE-MEMBER-COMPARISON.json",
+  "FINAL-ARCHIVE-BYTE-ACCOUNTING.json",
+  "FINAL-ARCHIVE-STRUCTURE-ANALYSIS.json"
+ ]
+}

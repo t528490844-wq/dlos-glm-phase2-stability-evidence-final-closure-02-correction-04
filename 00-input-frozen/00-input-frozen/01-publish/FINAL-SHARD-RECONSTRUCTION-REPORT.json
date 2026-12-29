@@ -1,0 +1,30 @@
+{
+ "schema": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01/shard-reconstruction/v2",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01",
+ "generated_at_utc": "2026-12-29T03:33:28.690830+00:00",
+ "parts": [
+  {
+   "path": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-AUDIT-CORRECTION-01/_shards/p1",
+   "bytes": 96000000,
+   "sha256": "22eff197cb51495725eb1226198cfdc1b92d201a98496957e98443ca6c975fa0"
+  },
+  {
+   "path": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-AUDIT-CORRECTION-01/_shards/p2",
+   "bytes": 96000000,
+   "sha256": "8c2b0d4a17621ca30321d561a65881c3b907f1c9fdd8a4b442f5f50088a0680a"
+  },
+  {
+   "path": "C:/Users/SHAONVDEMENG/Desktop/DLOS-GLM-Phase2-STABILITY-EVIDENCE-AUDIT-CORRECTION-01/_shards/p3",
+   "bytes": 95621057,
+   "sha256": "5969769562ed23640fbe84186b2bde831244bc5fd51af1084365ee874aa4e841"
+  }
+ ],
+ "declared_part_sizes": [
+  96000000,
+  96000000,
+  95621057
+ ],
+ "joined_bytes": 287621057,
+ "joined_sha256": "35ffb5015b3538d782bd8624d241b0226277c65188d7e7b94e4154fd10c28684",
+ "joined_matches_codeload": true
+}

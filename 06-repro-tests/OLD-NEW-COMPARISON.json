@@ -1,0 +1,9 @@
+{
+ "generated_at_utc": "2026-12-29T09:40:34.443960+00:00",
+ "script_version": "c3_p1_run_repro_tests.py/1.0",
+ "old_source": "03-logs/CORRECTION-02-VERIFICATION-SUMMARY.json (Correction-02 historical)",
+ "new_source": "D:/DLOS-REPRO-TEST/Correction-03/03-logs/independent-run/FINAL-EXECUTION-SUMMARY.json (independent copy)",
+ "compared_keys": 25,
+ "differences": [],
+ "OLD_NEW_RESULT_STATUS": "PASS"
+}

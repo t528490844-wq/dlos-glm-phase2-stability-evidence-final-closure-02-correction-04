@@ -1,0 +1,55 @@
+{
+ "schema": ".../final-unresolved-issues/v1",
+ "task": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02",
+ "generated_at_utc": "2026-12-28T18:59:16.125185+00:00",
+ "issues": [
+  {
+   "id": "U-01",
+   "item": "人工视觉生命感验收",
+   "status": "INCOMPLETE",
+   "why": "无人工验收记录",
+   "needed": "Owner 组织人工验收或豁免",
+   "affects": "Phase 2 结项条件"
+  },
+  {
+   "id": "U-02",
+   "item": "E3 连续 8h 稳定性",
+   "status": "NOT_EXECUTED",
+   "why": "四次部分运行未达 8h；Owner 已指示停止重试",
+   "needed": "Owner 裁定豁免或批准补测（需 8h+ 设备在线窗口）",
+   "affects": "Phase 2 结项条件"
+  },
+  {
+   "id": "U-03",
+   "item": "E4 异常恢复",
+   "status": "NOT_EXECUTED",
+   "why": "无有效恢复样本",
+   "needed": "Owner 裁定",
+   "affects": "Phase 2 结项条件"
+  },
+  {
+   "id": "U-04",
+   "item": "设备离线根因",
+   "status": "NOT_VERIFIABLE",
+   "why": "无 OS 级事件日志（ME-11）",
+   "needed": "若需判定：接入系统事件日志后复测或提供日志",
+   "affects": "录像截断解释完整性"
+  },
+  {
+   "id": "U-05",
+   "item": "GPU 完整计数器",
+   "status": "NOT_VERIFIABLE",
+   "why": "检查点级采样四轮失败（ME-05）",
+   "needed": "若需判定：修复采样脚本并重测（Owner 批准）",
+   "affects": "性能证据完整性"
+  },
+  {
+   "id": "U-06",
+   "item": "原始测试计划/Owner 指令原始记录",
+   "status": "NOT_VERIFIABLE",
+   "why": "包内不存在（ME-01/02）",
+   "needed": "Owner 提供原始记录",
+   "affects": "通过标准的原始定义"
+  }
+ ]
+}

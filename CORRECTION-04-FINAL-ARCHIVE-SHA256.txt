@@ -1,0 +1,7 @@
+# Correction-04 Final Outer Archive SHA-256 Sidecar
+algorithm: SHA-256
+filename: DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-04.zip
+size_bytes: 130649408
+sha256: 76083293888802c393d0090aa06655711b3394f1db304e8129f885b835018a06
+generated_at_utc: 2026-12-29T10:35:30.784259+00:00
+scope: Correction-04 outer delivery ZIP (NOT Correction-02 internal FINAL-ARCHIVE.zip)

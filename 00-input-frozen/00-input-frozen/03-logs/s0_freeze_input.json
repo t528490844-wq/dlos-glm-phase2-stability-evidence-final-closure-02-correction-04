@@ -1,0 +1,12 @@
+{
+ "zip_bytes": 16224061,
+ "zip_sha256": "ba3db79bc35bbebc89413554abb6cfdc396084f64e01439448ea29f5dd1a4693",
+ "sidecar_ok": true,
+ "members": 66,
+ "testzip": null,
+ "zip_matches_dir": true,
+ "files": 66,
+ "total_bytes": 17961029,
+ "frozen_ok": true,
+ "readonly_files": 66
+}

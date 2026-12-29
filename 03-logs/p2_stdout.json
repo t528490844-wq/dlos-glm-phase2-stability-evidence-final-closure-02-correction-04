@@ -1,0 +1,16 @@
+{
+ "generated_at_utc": "2026-12-29T08:26:12.684859+00:00",
+ "script_version": "p2_generate_publish_manifest.py/1.0",
+ "DAG_order": [
+  "CORRECTION-01-ARCHIVE-IDENTITY.md",
+  "SHA256SUMS.txt",
+  "CORRECTION-01-ARCHIVE-IDENTITY.json"
+ ],
+ "publish_file_count": 177,
+ "publish_total_bytes": 36377175,
+ "sha256sums_entries": 175,
+ "sha256sums_bytes": 20584,
+ "sha256sums_sha256": "d5276ec6e12315eb8626fc060e13ad15ef0b824dfa6e50db7d6c2c2246548912",
+ "identity_self_hash_policy": "null + self_reference=true + external coverage",
+ "PUBLISH_MANIFEST_STATUS": "PASS"
+}
