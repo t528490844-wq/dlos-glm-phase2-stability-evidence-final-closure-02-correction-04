@@ -1,0 +1,21 @@
+{
+ "generated_at_utc": "2026-12-29T10:35:38.157919+00:00",
+ "script_version": "c4_p3_build_manifest_and_archive.py/1.0",
+ "archive_filename": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-04.zip",
+ "archive_size_bytes": 130649408,
+ "archive_sha256": "76083293888802c393d0090aa06655711b3394f1db304e8129f885b835018a06",
+ "sha_before_extract": "76083293888802c393d0090aa06655711b3394f1db304e8129f885b835018a06",
+ "sha_after_extract": "76083293888802c393d0090aa06655711b3394f1db304e8129f885b835018a06",
+ "member_count": 693,
+ "publish_file_count": 693,
+ "uncompressed_total_bytes": 143075177,
+ "independent_extract_dir": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-independent-extract-zpniiqrv",
+ "independent_extract_verified": true,
+ "crc_all_ok": true,
+ "testzip": null,
+ "unsafe_paths": 0,
+ "case_conflicts": 0,
+ "directory_entry_count": 0,
+ "ARCHIVE_BUILD_STATUS": "PASS",
+ "INDEPENDENT_EXTRACT_STATUS": "PASS"
+}

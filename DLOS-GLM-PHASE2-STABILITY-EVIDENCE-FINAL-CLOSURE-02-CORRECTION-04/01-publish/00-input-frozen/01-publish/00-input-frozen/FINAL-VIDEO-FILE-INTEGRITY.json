@@ -1,0 +1,171 @@
+{
+ "schema": ".../final-video-file-integrity/v1",
+ "task": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02",
+ "generated_at_utc": "2026-12-28T18:59:16.121175+00:00",
+ "per_segment": [
+  {
+   "segment": "seg-000-144726Z.webm",
+   "bytes": 14196031,
+   "sha256": "8cb87bf3a8af9888eb2d559e9e3070f434e985e710fc9c929ca47cac66550773",
+   "container": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "codec": "VP9",
+   "decoded_frames": 901,
+   "fully_decodable": true,
+   "truncated": false,
+   "decode_anomalies": [],
+   "last_frame_dark": false
+  },
+  {
+   "segment": "seg-001-150234Z.webm",
+   "bytes": 14858932,
+   "sha256": "c2b1925469427a5033e60c96eef79cf044cf8a32e04c12849952ac5b1e780021",
+   "container": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "codec": "VP9",
+   "decoded_frames": 899,
+   "fully_decodable": true,
+   "truncated": false,
+   "decode_anomalies": [],
+   "last_frame_dark": false
+  },
+  {
+   "segment": "seg-002-151737Z.webm",
+   "bytes": 14691257,
+   "sha256": "bff5540961b1bd98f769ec0617edec092d169b674e5b9258cb6da1437851149a",
+   "container": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "codec": "VP9",
+   "decoded_frames": 899,
+   "fully_decodable": true,
+   "truncated": false,
+   "decode_anomalies": [],
+   "last_frame_dark": false
+  },
+  {
+   "segment": "seg-003-153240Z.webm",
+   "bytes": 15107921,
+   "sha256": "e95820ce2d0d809504213131c369d32a023b9740ad05f63b5a0b5e2994084201",
+   "container": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "codec": "VP9",
+   "decoded_frames": 899,
+   "fully_decodable": true,
+   "truncated": false,
+   "decode_anomalies": [],
+   "last_frame_dark": false
+  },
+  {
+   "segment": "seg-004-154743Z.webm",
+   "bytes": 15446209,
+   "sha256": "c078a0a5b52e05989380cc3173db05c6d0eb18ab074bc456187aee3267a22626",
+   "container": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "codec": "VP9",
+   "decoded_frames": 899,
+   "fully_decodable": true,
+   "truncated": false,
+   "decode_anomalies": [],
+   "last_frame_dark": false
+  },
+  {
+   "segment": "seg-005-160247Z.webm",
+   "bytes": 16625883,
+   "sha256": "40982a3db21583f3684c4b6708b38cf92379eef770cdc447d3b7a8ce22222f79",
+   "container": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "codec": "VP9",
+   "decoded_frames": 899,
+   "fully_decodable": true,
+   "truncated": false,
+   "decode_anomalies": [],
+   "last_frame_dark": false
+  },
+  {
+   "segment": "seg-006-161750Z.webm",
+   "bytes": 16315307,
+   "sha256": "5444f466ce0ccbed68df34d8c5b689669a42281285d997a662f17110703070c9",
+   "container": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "codec": "VP9",
+   "decoded_frames": 898,
+   "fully_decodable": true,
+   "truncated": false,
+   "decode_anomalies": [],
+   "last_frame_dark": false
+  },
+  {
+   "segment": "seg-007-163253Z.webm",
+   "bytes": 14269332,
+   "sha256": "cd9bc1e88080ecf808e66ca6d647f8ff6f6044a59e56553875a072682c8185b4",
+   "container": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "codec": "VP9",
+   "decoded_frames": 899,
+   "fully_decodable": true,
+   "truncated": false,
+   "decode_anomalies": [],
+   "last_frame_dark": false
+  },
+  {
+   "segment": "seg-008-164756Z.webm",
+   "bytes": 14407992,
+   "sha256": "0c930a6024d5fcf8e03b9dec8d7d9d85ec474d383259d2f06b0c86954c649726",
+   "container": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "codec": "VP9",
+   "decoded_frames": 899,
+   "fully_decodable": true,
+   "truncated": false,
+   "decode_anomalies": [],
+   "last_frame_dark": false
+  },
+  {
+   "segment": "seg-009-170259Z.webm",
+   "bytes": 14436879,
+   "sha256": "7f4c16134253290754c554d374af08bfb69088eb4075aeaa264025f2ae8fd820",
+   "container": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "codec": "VP9",
+   "decoded_frames": 899,
+   "fully_decodable": true,
+   "truncated": false,
+   "decode_anomalies": [],
+   "last_frame_dark": false
+  },
+  {
+   "segment": "seg-010-171802Z.webm",
+   "bytes": 14697629,
+   "sha256": "c8393e3f15e7fd143c5cdffd5571ac75941d1634b75dea96418092cb17c099a1",
+   "container": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "codec": "VP9",
+   "decoded_frames": 899,
+   "fully_decodable": true,
+   "truncated": false,
+   "decode_anomalies": [],
+   "last_frame_dark": false
+  },
+  {
+   "segment": "seg-011-173306Z.webm",
+   "bytes": 15046934,
+   "sha256": "78726e51f528e33336c801d159e77a53bb6bcc38b984ca82e683372a61971b0a",
+   "container": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "codec": "VP9",
+   "decoded_frames": 899,
+   "fully_decodable": true,
+   "truncated": false,
+   "decode_anomalies": [],
+   "last_frame_dark": false
+  },
+  {
+   "segment": "seg-012-174809Z.webm",
+   "bytes": 9437184,
+   "sha256": "fc805720753ae9ab4433e095f9f59e48d130583529f4c5f643b2e14e90e74a70",
+   "container": "webm/matroska (VP9 video, no audio track observed by decoder)",
+   "codec": "VP9",
+   "decoded_frames": 672,
+   "fully_decodable": true,
+   "truncated": true,
+   "decode_anomalies": [
+    "File ended prematurely (truncated final segment)"
+   ],
+   "last_frame_dark": false
+  }
+ ],
+ "distinguish": {
+  "video_decodable": "13/13 段全部可逐帧解码",
+  "file_integrity_complete": "PARTIAL —— seg-012 截断（672 帧 vs 满段 ~899），其余 12 段完整",
+  "device_offline": "2026-12-27T18:00:06Z（截断的直接关联事件，根因未知）"
+ },
+ "frame_evidence": "FRAME-EVIDENCE/ 内每段首末帧 PNG；烙印格式 DLOS-OBSERVER <UTC> seg=NNN frame=N"
+}

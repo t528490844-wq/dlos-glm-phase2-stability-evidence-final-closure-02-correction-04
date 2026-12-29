@@ -1,0 +1,244 @@
+{
+ "schema": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01/verification-summary/v1",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01",
+ "generated_at_utc": "2026-12-29T03:50:10.351660+00:00",
+ "checks": [
+  {
+   "code": "V-01",
+   "ok": true,
+   "detail": {
+    "frozen_files": 66,
+    "orig_files": 66,
+    "matches_input_identity": true,
+    "matches_original_final_closure_02": true,
+    "input_zip_sha256": "ba3db79bc35bbebc89413554abb6cfdc396084f64e01439448ea29f5dd1a4693",
+    "expected": "ba3db79bc35bbebc89413554abb6cfdc396084f64e01439448ea29f5dd1a4693"
+   }
+  },
+  {
+   "code": "V-02",
+   "ok": true,
+   "detail": {
+    "input_zip": 16224061,
+    "v0_zip": 287604175
+   }
+  },
+  {
+   "code": "V-03",
+   "ok": true,
+   "detail": {
+    "publish_files": 66,
+    "publish_bytes": 18095928,
+    "path_set_equals_input": true,
+    "duplicate_paths": 0
+   }
+  },
+  {
+   "code": "V-04",
+   "ok": true,
+   "detail": {
+    "entries": 56,
+    "all_match_disk": true
+   }
+  },
+  {
+   "code": "V-05",
+   "ok": true,
+   "detail": {
+    "entries": 64,
+    "all_match_disk": true
+   }
+  },
+  {
+   "code": "V-06",
+   "ok": true,
+   "detail": {
+    "inventory_count": 58,
+    "total_bytes": 18023576,
+    "self_ref_entries": 4,
+    "same_path_conflicts": 0
+   }
+  },
+  {
+   "code": "V-07",
+   "ok": true,
+   "detail": {
+    "layers": [
+     66,
+     64,
+     58,
+     56
+    ],
+    "uncovered": 0
+   }
+  },
+  {
+   "code": "V-08",
+   "ok": true,
+   "detail": {
+    "layer2_fp": "b1ac4d61f2ec2fc03aee0042a74b79a6424f09fbe55744089150ba46b6bac164",
+    "outer_fp": "c4bc0a3053d4fc3da772e2b8efeeba34db449c638b5a584cf88a5f646080c524",
+    "layer1_sums": "759b3c90cad78347ffa7e58932441e8aeeac889891462b6f5de119d9136b4f14",
+    "outer_sums": "9cd56abca0fafd76e669998cd669274cd7166f3ad93438616e29d319637e1c01"
+   }
+  },
+  {
+   "code": "V-09",
+   "ok": true,
+   "detail": {
+    "final_files": 66,
+    "v3_conflicts": 4,
+    "counts": {
+     "66": 66,
+     "64": 64,
+     "58": 58,
+     "56": 56
+    }
+   }
+  },
+  {
+   "code": "V-10",
+   "ok": true,
+   "detail": {
+    "checks": "14/14",
+    "all_consistent_after_notation": true,
+    "historical_retained": 7
+   }
+  },
+  {
+   "code": "V-11",
+   "ok": true,
+   "detail": {
+    "passed": 13,
+    "total": 13,
+    "verdicts": {
+     "INPUT_IDENTITY_STATUS": "PASS",
+     "ARCHIVE_MEMBER_STATUS": "PASS",
+     "ARCHIVE_BYTE_ACCOUNTING_STATUS": "PASS",
+     "SHARD_RECONSTRUCTION_STATUS": "PASS",
+     "HASH_COVERAGE_STATUS": "PASS",
+     "VIDEO_EVIDENCE_STATUS": "PASS",
+     "GLOBAL_CONSISTENCY_STATUS": "PASS",
+     "HISTORICAL_MATRIX_STATUS": "PASS",
+     "E3_E4_STATUS_REVIEW": "PASS",
+     "EVIDENCE_TRACEABILITY_STATUS": "PASS",
+     "REPRODUCIBILITY_STATUS": "PASS",
+     "ADVERSARIAL_REVIEW_STATUS": "PASS",
+     "FINAL_CLOSURE_02_STATUS": "PASS"
+    }
+   }
+  },
+  {
+   "code": "V-12",
+   "ok": true,
+   "detail": {
+    "archive_delta": 16882,
+    "residual": 0,
+    "frames": 11461,
+    "seg012_last_frame_dark": false
+   }
+  },
+  {
+   "code": "V-13",
+   "ok": true,
+   "detail": {
+    "claims": 16,
+    "verified": 15,
+    "not_verifiable": 1,
+    "authoritative_zip_sha256": "3cd36ba027bb1255b7e1eb5c057c0b6b7598e75fcd4cb565ed83cf0a65804e4f"
+   }
+  },
+  {
+   "code": "V-14",
+   "ok": true,
+   "detail": {
+    "report_consistent": true
+   }
+  },
+  {
+   "code": "V-15",
+   "ok": true,
+   "detail": {
+    "missing_root": [],
+    "scripts": [
+     "s0_freeze_input.py",
+     "s1_archive_byte_accounting.py",
+     "s2_video_frame_verification.py",
+     "s3_inventory_and_identity.py",
+     "s4_global_consistency.py",
+     "s5_claim_to_evidence.py",
+     "s6_update_publish_reports.py",
+     "s7_final_verification.py",
+     "s8_write_root_reports.py",
+     "s9_build_final_archive.py"
+    ],
+    "log_count": 22
+   }
+  },
+  {
+   "code": "V-16",
+   "ok": true,
+   "detail": {
+    "refs_checked": 17,
+    "missing": []
+   }
+  },
+  {
+   "code": "V-17",
+   "ok": true,
+   "detail": {
+    "E3": "NOT_EXECUTED",
+    "E4": "NOT_EXECUTED",
+    "visual": "INCOMPLETE (not among the 37 matrix rows; carried by historical verdict reports)",
+    "owner_addendum_present": true
+   }
+  },
+  {
+   "code": "V-18",
+   "ok": true,
+   "detail": {
+    "zip_bytes": 32580638,
+    "zip_sha256": "120151de093944a0dc294f1482981ef27cd8b90d9f37a176365182d31af4b30b",
+    "members": 177,
+    "testzip": null,
+    "duplicates": 0,
+    "member_mismatches": [],
+    "historical_superseded": true,
+    "historical_record_only": true,
+    "reason": "Intermediate pass1 ZIP declaration from the original Correction-01 build; no longer the authoritative input ZIP and not the Correction-02 final ZIP.",
+    "final_zip_identity_source": "04-external-identity/FINAL-ARCHIVE-IDENTITY.json (outside ZIP, avoids circular hash)"
+   }
+  }
+ ],
+ "checks_passed": 18,
+ "checks_total": 18,
+ "all_ok": true,
+ "scope_statement": "本验证仅针对证据整改包本体；E3/E4 NOT_EXECUTED；人工视觉验收 INCOMPLETE；CORRECTION-01-DELIVERY PASS 不代表 Phase 2 整体 PASS。",
+ "correction_02_identity_policy": {
+  "supersedes_historical_zip_declarations": true,
+  "historical_zip_identity_records": [
+   {
+    "archive_size_bytes": 32579203,
+    "archive_sha256": "71bdacb62f6c7f6b96aa15bad2e31a327f454732174cb317fb5f3da2cd7135b3",
+    "source": "03-logs/s9_build_final_archive.json",
+    "status": "HISTORICAL_SUPERSEDED"
+   },
+   {
+    "archive_size_bytes": 32580638,
+    "archive_sha256": "120151de093944a0dc294f1482981ef27cd8b90d9f37a176365182d31af4b30b",
+    "source": "V-18 / Desktop/CORRECTION-01-S9-PASS1-STDOUT.json",
+    "status": "HISTORICAL_SUPERSEDED"
+   },
+   {
+    "archive_size_bytes": 32580742,
+    "archive_sha256": "520e9fe159de5c8b1e0de7ad8856c6eaab25911bb9b5631d138ffe1e3460f511",
+    "source": "actual Correction-01 delivered ZIP + external sidecar",
+    "status": "AUTHORITATIVE_CORRECTION_01_INPUT_ZIP"
+   }
+  ],
+  "final_correction_02_zip_sha256": "EXTERNAL_ONLY: 04-external-identity/FINAL-ARCHIVE-IDENTITY.json and FINAL-ARCHIVE-SHA256.txt",
+  "E3_TEST_STATUS": "NOT_EXECUTED",
+  "E4_TEST_STATUS": "NOT_EXECUTED",
+  "E3_E4_STATUS_REVIEW": "PASS"
+ }
+}

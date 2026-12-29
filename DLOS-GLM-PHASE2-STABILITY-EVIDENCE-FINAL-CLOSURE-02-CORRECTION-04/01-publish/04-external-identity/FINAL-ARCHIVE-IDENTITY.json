@@ -1,0 +1,70 @@
+{
+ "schema": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-02/external-archive-identity/v1",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-02",
+ "generated_at_utc": "2026-12-29T08:27:29.146093+00:00",
+ "archive_filename": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-02.zip",
+ "archive_size_bytes": 32561638,
+ "archive_sha256": "45c96d6d5ecc23623a60fc105d32b7818cf2ce0eabe2bf5641896718096c4ec1",
+ "archive_member_count": 177,
+ "publish_file_count": 177,
+ "publish_total_bytes": 36377175,
+ "archive_uncompressed_total_bytes": 36377175,
+ "archive_directory_entry_count": 0,
+ "sha256sums_covered_count": 175,
+ "self_reference_excluded_count": 1,
+ "zip_whole_file_sha256_location": "EXTERNAL ONLY: 04-external-identity/FINAL-ARCHIVE-SHA256.txt (sidecar) and this file; never inside ZIP",
+ "manifest_exclusion_policy": "SHA256SUMS.txt excludes itself and CORRECTION-01-ARCHIVE-IDENTITY.json (generated later in strict DAG); both are covered here and in FINAL-ARCHIVE-PUBLISH-MANIFEST external layer.",
+ "self_reference_policy": "Internal CORRECTION-01-ARCHIVE-IDENTITY.json stores sha256=null with self_reference=true; this external record plus FINAL-PUBLISH-MANIFEST.json stores the exact final SHA-256 of all 177 publish files.",
+ "publish_manifest_sha256": "d5276ec6e12315eb8626fc060e13ad15ef0b824dfa6e50db7d6c2c2246548912",
+ "publish_manifest_sha256_source": "01-publish/SHA256SUMS.txt",
+ "publish_full_manifest_sha256": "9c76fcaf9bc56ca039ceb1e37b24df16e7462ab9da94a3f1df9d0264ae180887",
+ "build_script_version": "p3_build_final_archive.py/1.0",
+ "verification_script_version": "p4_verify_archive.py/1.0",
+ "generation_script_version": "p5_generate_external_identity.py/1.0",
+ "build_timestamp": "2026-12-29T08:26:58.380194+00:00",
+ "archive_sha256_timestamp": "2026-12-29T08:26:59.338717+00:00",
+ "verification_timestamp": "2026-12-29T08:27:00.883059+00:00",
+ "external_identity_timestamp": "2026-12-29T08:27:29.146093+00:00",
+ "timezone": "UTC (ISO-8601, +00:00)",
+ "verification_status": "PASS",
+ "historical_zip_identities": [
+  {
+   "identity_source": "actual_input_zip_on_disk + external_sidecar",
+   "evidence_files": [
+    "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01.zip",
+    "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01.zip.sha256"
+   ],
+   "archive_size_bytes": 32580742,
+   "archive_sha256": "520e9fe159de5c8b1e0de7ad8856c6eaab25911bb9b5631d138ffe1e3460f511",
+   "sidecar_content": "520e9fe159de5c8b1e0de7ad8856c6eaab25911bb9b5631d138ffe1e3460f511  32580742  DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01.zip",
+   "sidecar_consistent": true,
+   "status": "AUTHORITATIVE_INPUT_ZIP"
+  },
+  {
+   "identity_source": "CORRECTION-01 03-logs/s9_build_final_archive.json",
+   "evidence_files": [
+    "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01/03-logs/s9_build_final_archive.json"
+   ],
+   "archive_size_bytes": 32579203,
+   "archive_sha256": "71bdacb62f6c7f6b96aa15bad2e31a327f454732174cb317fb5f3da2cd7135b3",
+   "matches_actual_zip": false,
+   "status": "HISTORICAL_BUILD_RECORD_SUPERSEDED"
+  },
+  {
+   "identity_source": "Desktop/CORRECTION-01-S9-PASS1-STDOUT.json",
+   "evidence_files": [
+    "CORRECTION-01-S9-PASS1-STDOUT.json"
+   ],
+   "archive_size_bytes": 32580638,
+   "archive_sha256": "120151de093944a0dc294f1482981ef27cd8b90d9f37a176365182d31af4b30b",
+   "matches_actual_zip": false,
+   "status": "HISTORICAL_BUILD_RECORD_SUPERSEDED"
+  }
+ ],
+ "historical_vs_final_separation": "Historical three ZIP identities (32579203/71bdacb6..., 32580638/120151de..., 32580742/520e9fe1...) are preserved solely as input reconciliation records in 03-logs/INPUT-ZIP-RECONCILIATION.json; the authoritative Correction-02 final ZIP identity is the single value in this file.",
+ "E3_TEST_STATUS": "NOT_EXECUTED",
+ "E4_TEST_STATUS": "NOT_EXECUTED",
+ "E3_E4_STATUS_REVIEW": "PASS",
+ "visual_life_acceptance": "INCOMPLETE",
+ "scope_statement": "PASS 仅表示 Correction-02 归档身份链与交付冻结通过；不代表 Phase 2 整体 PASS；E3/E4 未执行；人工视觉验收 INCOMPLETE；AC-03 Owner 方案 A 裁定不变。"
+}

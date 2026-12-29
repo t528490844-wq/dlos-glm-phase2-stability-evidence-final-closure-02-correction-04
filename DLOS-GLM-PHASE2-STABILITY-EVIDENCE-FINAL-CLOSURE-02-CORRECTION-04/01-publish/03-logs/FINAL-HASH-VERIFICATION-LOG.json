@@ -1,0 +1,11 @@
+{
+ "generated_at_utc": "2026-12-29T08:27:00.883059+00:00",
+ "script_version": "p4_verify_archive.py/1.0",
+ "archive_sha256": "45c96d6d5ecc23623a60fc105d32b7818cf2ce0eabe2bf5641896718096c4ec1",
+ "publish_files": 177,
+ "extracted_files": 177,
+ "file_by_file_sha256_status": "PASS",
+ "sha256sums_status": "PASS",
+ "identity_member_status": "PASS",
+ "mismatches": []
+}

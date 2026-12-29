@@ -1,0 +1,13 @@
+{
+ "generated_at_utc": "2026-12-29T10:35:25.454421+00:00",
+ "script_version": "c4_p2_build_publish.py/1.0",
+ "publish_file_count": 693,
+ "publish_total_bytes": 143075177,
+ "added_counts": {
+  "c3_uploaded_zip_members": 664,
+  "c3_post_zip_files": 4,
+  "c3_desktop_external": 2,
+  "c4_additions": 23
+ },
+ "frozen_before_build": true
+}

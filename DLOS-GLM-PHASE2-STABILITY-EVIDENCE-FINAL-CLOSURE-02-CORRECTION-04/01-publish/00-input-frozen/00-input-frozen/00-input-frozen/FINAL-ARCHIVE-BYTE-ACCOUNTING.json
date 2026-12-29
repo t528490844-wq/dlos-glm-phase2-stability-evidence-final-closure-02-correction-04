@@ -1,0 +1,21 @@
+{
+ "schema": ".../final-archive-byte-accounting/v1",
+ "task": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02",
+ "generated_at_utc": "2026-12-28T18:59:16.120172+00:00",
+ "raw_size_delta": 16882,
+ "decomposition": {
+  "A_59_content_members_compressed_data_delta": -3560,
+  "B_59_content_members_local_header_delta": 3953,
+  "C_59_content_members_central_dir_delta": 3953,
+  "D_3_extra_files_compressed_data": 5274,
+  "E_3_extra_files_local_header_delta": 3443,
+  "F_3_extra_files_central_dir_delta": 3779,
+  "G_18_directory_entries_local_delta": 3119,
+  "H_18_directory_entries_central_delta": 3407,
+  "I_eocd_region_delta": 40,
+  "unexplained_residual": 0
+ },
+ "sum_check": 23408,
+ "explanation": "16,882B 完全归属：A=-3,560（codeload 压缩器对相同内容压缩更小）+ B/C=3,953+3,953（每成员文件名加 53 字符顶层前缀）+ D/E/F=5,274+约3,443+3,779（3 个仓库根文件）+ G/H=3,119+3,407（18 个目录条目，含长前缀名）+ I=40（codeload EOCD 带 40 字节注释）。本表取代 V2 版本中残差 9,894B 的粗分账。",
+ "data_descriptor_note": "两个 ZIP 均无实际 data descriptor（本地头直写 CRC/大小）；标志位 bit3 置位但布局顺序无描述符——已从分账剔除并如实记录"
+}

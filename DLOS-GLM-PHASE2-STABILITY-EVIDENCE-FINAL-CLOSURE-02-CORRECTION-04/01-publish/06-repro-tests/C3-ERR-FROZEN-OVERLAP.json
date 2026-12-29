@@ -1,0 +1,11 @@
+{
+ "test": "C3-ERR-FROZEN-OVERLAP",
+ "command": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe -X utf8 -B -I D:\\DLOS-REPRO-TEST\\Correction-03\\02-scripts\\run_all_verifications.py --output-dir D:\\DLOS-REPRO-TEST\\Correction-03\\00-input-frozen",
+ "cwd": "D:/DLOS-REPRO-TEST",
+ "exit_code": 2,
+ "stdout": "",
+ "stderr": "ERROR (portable_paths): output directory must not be inside frozen input: D:\\DLOS-REPRO-TEST\\Correction-03\\00-input-frozen\n",
+ "expected_exit_zero": false,
+ "exit_code_ok": true,
+ "generated_at_utc": "2026-12-29T09:40:34.436826+00:00"
+}

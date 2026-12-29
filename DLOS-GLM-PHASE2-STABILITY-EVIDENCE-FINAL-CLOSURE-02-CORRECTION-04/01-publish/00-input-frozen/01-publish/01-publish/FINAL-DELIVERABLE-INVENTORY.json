@@ -1,0 +1,475 @@
+{
+ "schema": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01/deliverable-inventory/v2",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01",
+ "generated_at_utc": "2026-12-29T03:32:09.955514+00:00",
+ "calculation_object": "01-publish/ (final actual published directory)",
+ "file_count": 58,
+ "total_bytes": 18023576,
+ "self_reference_policy": "Manifest entries never store the SHA-256 of themselves or of ledgers generated later in the DAG; see covered_by for the covering outer layer.",
+ "files": [
+  {
+   "path": "FINAL-ARCHIVE-BYTE-ACCOUNTING.json",
+   "bytes": 4314,
+   "sha256": "a9ec8b350ee22cc59d5153cfab4439330cf2f41a054d064da843cf06e50b0b62",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-ARCHIVE-IDENTITY.json",
+   "bytes": 1548,
+   "sha256": "fc0579a55c5cb336fa987e98fedacf2b9d6c62ad51d9a0f2ab0a9918d49d0a5c",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-ARCHIVE-MEMBER-COMPARISON.json",
+   "bytes": 77114,
+   "sha256": "e2ad3915bca348f3bb11a534251f753e3f0f54c2350d6f32804c370ef70fc690",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-ARCHIVE-STRUCTURE-ANALYSIS.json",
+   "bytes": 2208,
+   "sha256": "8e5cd1deba205e6f4bf2f8d62e5ac2f5c3cc441c444a758df1853a1b645e1e6f",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-AUDIT-A-G-VERDICT-REVIEW.json",
+   "bytes": 735,
+   "sha256": "5b015ec36a194b2a6d1487594c84efdc01410f23d34859f1353d17ff1934732f",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-CHANGELOG.md",
+   "bytes": 1146,
+   "sha256": "d2b16053d5916866da4c085dee4374f4b4e4dd2c0471cb8d19ce6ff248608654",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-CLAIM-TO-EVIDENCE-MATRIX.json",
+   "bytes": 19505,
+   "sha256": "439d40891bf8196eb6a90fd08655542328c4cd871446c0d05d26e8e2bfc93bad",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-DELIVERABLE-INVENTORY.json",
+   "bytes": 16015,
+   "sha256": null,
+   "category": "自引用清单/身份文件",
+   "self_reference": true,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-E3-E4-STATUS-REVIEW.json",
+   "bytes": 876,
+   "sha256": "43112b821f8e3c119dac14935a48f109c35eec805810bb77849220c07d2f869f",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-EVIDENCE-COVERAGE-REPORT.md",
+   "bytes": 449,
+   "sha256": "747c9eacc6acadfaf912ff5660d32914b1a8f9a29694efb6501937fc870789db",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-EVIDENCE-TRACEABILITY.json",
+   "bytes": 7894,
+   "sha256": "d97a5991a76c80f16c2a0d45428af3726c01ad52c8fba5e07c6ba5b367f02810",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-EXECUTIVE-SUMMARY.md",
+   "bytes": 1270,
+   "sha256": "405f00a63b8f788db291fea5b273d4ef72edd67e71a49e45c3dd812bf854ada1",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-GLOBAL-CONSISTENCY-MATRIX.json",
+   "bytes": 11317,
+   "sha256": "8a3351e055cd8276eea39801799d77f9a42ac8022e613ebcd9a106bdb2988e25",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-HASH-COVERAGE-MATRIX.json",
+   "bytes": 39534,
+   "sha256": null,
+   "category": "自引用清单/身份文件",
+   "self_reference": true,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-HISTORICAL-MATRIX-REVIEW.json",
+   "bytes": 10290,
+   "sha256": "a37044e42679388dddd1d91edfa3c818c5eb9f4fc177c7c4fbe85edada0c26c9",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-MISSING-EVIDENCE-REVIEW.json",
+   "bytes": 6870,
+   "sha256": "2356f4e76a4f7ddac71f8c1591370669bd37b9b2958978039c7750463cc76a70",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-PACKAGE-IDENTITY.json",
+   "bytes": 1162,
+   "sha256": null,
+   "category": "自引用清单/身份文件",
+   "self_reference": true,
+   "covered_by": "FINAL-CLOSURE-02-SHA256SUMS.txt (Outer)"
+  },
+  {
+   "path": "FINAL-REPRODUCIBILITY-REPORT.md",
+   "bytes": 1594,
+   "sha256": "8e5d46f9b7ce21cec0ef02ea8d11b1de32de24f5630b0ff6553a5c80727973ef",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-RUN04-VIDEO-REVIEW.json",
+   "bytes": 42839,
+   "sha256": "a67fd63e2d8e48a6eb97250c5bb74ab552b99af90cf8d42d7bc5354e5c0b01fe",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-SHA256SUMS.txt",
+   "bytes": 5641,
+   "sha256": null,
+   "category": "自引用清单/身份文件",
+   "self_reference": true,
+   "covered_by": "FINAL-CLOSURE-02-SHA256SUMS.txt (Outer)"
+  },
+  {
+   "path": "FINAL-SHARD-RECONSTRUCTION-REPORT.json",
+   "bytes": 1160,
+   "sha256": "504dc36195eb365196ecf2113caa0ab030cebeee06144951c3e321ed27c5f1ef",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-SOURCE-TO-OUTPUT-MAP.json",
+   "bytes": 1922,
+   "sha256": "6db2486b6222aa709c59a5b6b511adb67ca2723e31c9ea9d8e56dee4d3e5f161",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-UNRESOLVED-ISSUES.json",
+   "bytes": 1634,
+   "sha256": "90ad52e5fe37144a06d1e42d65763cdd58c81dca2bb90d1e8778e2cccc9e8c88",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-VALIDATION-LOG.txt",
+   "bytes": 1031,
+   "sha256": "c3a7c5fed7c85b093888adc7fdf9be8f11ca1ca00f93ef08b41a7547320fb017",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-VERDICT-MATRIX.json",
+   "bytes": 1698,
+   "sha256": "fdcf641d9adbf7e251f61f70b3f7f98aca340e4e98b95631523a59d435851731",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-VIDEO-BOUNDARY-MATRIX.json",
+   "bytes": 5669,
+   "sha256": "85e7af2eed0999742dd8dcc539bbf04b5bd08c9479fcebb2baa7bc7ee9bb9014",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FINAL-VIDEO-FILE-INTEGRITY.json",
+   "bytes": 8021,
+   "sha256": "620eac0d3d5778efc501ea39131218cb25e73c7052bbd48ef4021179ff21dce7",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-000-144726Z-first.png",
+   "bytes": 616327,
+   "sha256": "648651e5dd2497850985f0a41ad79a81a0b2f7adfa0b5b167011757b34b43a01",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-000-144726Z-last.png",
+   "bytes": 629038,
+   "sha256": "79628a823dff78e727b1ed8951995f0faf7da917778e582a6fe8da9dc734c681",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-001-150234Z-first.png",
+   "bytes": 599885,
+   "sha256": "4cb292a4a8a7b70c0c5324323a10e1ea8a062f3b203f7e9c95da33adbff61c9f",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-001-150234Z-last.png",
+   "bytes": 679643,
+   "sha256": "6e16ff9761c0407a8faef8da94d971745d99dbd43c5e51424ba4a4e36e5ce7d5",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-002-151737Z-first.png",
+   "bytes": 626513,
+   "sha256": "030ec8c0cca2b994fe93dffbe2ee34d520e92722bbca0ebe55a42b6a32add388",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-002-151737Z-last.png",
+   "bytes": 741272,
+   "sha256": "c2303d9aefebca72ede7f7b4ee2592bd4b1e78ce8d5567fea44f0c342df96b24",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-003-153240Z-first.png",
+   "bytes": 633388,
+   "sha256": "55b7c8e4df2ad78a02807d8f0cf5270ca4e3ead6d02349cb0676f2bad5360eae",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-003-153240Z-last.png",
+   "bytes": 739464,
+   "sha256": "0d70636404eef8a21329c01b3511cfb3d846930f6296512a14746ae803dd633f",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-004-154743Z-first.png",
+   "bytes": 632773,
+   "sha256": "3a70570481363395c8742c7d1966c7b06d421030760c50b85fbc4f59b722c7a9",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-004-154743Z-last.png",
+   "bytes": 803072,
+   "sha256": "d9d4684e1c1ab5f6140e60b45c7d526c3cd95ccde56075a1507ca3a3b20cf036",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-005-160247Z-first.png",
+   "bytes": 753825,
+   "sha256": "bc5895a779ef0195e8a9b81900921f42367dafb8fbdf8ea3091091faf7983ddd",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-005-160247Z-last.png",
+   "bytes": 801085,
+   "sha256": "e1d9c2f605f1fc63f5065b0bdbca74d4c242b8657a4b9a8573dee6911953afd5",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-006-161750Z-first.png",
+   "bytes": 754282,
+   "sha256": "c639122725af67a709aee60ceb28977de520c101d0f9bd9699b39e78196b58e0",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-006-161750Z-last.png",
+   "bytes": 700049,
+   "sha256": "038369ddb0e15f00e0470293ad79490c4627a77a76e4b6639e530fe9c803910f",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-007-163253Z-first.png",
+   "bytes": 647923,
+   "sha256": "244b80deb40bb1fe568dd1be7edd0e5112adc66ca209bc0653468b1408955ef7",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-007-163253Z-last.png",
+   "bytes": 698247,
+   "sha256": "2ac4f927b93776980c2dd3c01f8825abdceb6be52a7ea8921e2924ca60e425fe",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-008-164756Z-first.png",
+   "bytes": 647051,
+   "sha256": "b9313b6d7a8a52738190bca227d5a31c318774e3dc27ee1128cac3a487a134e1",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-008-164756Z-last.png",
+   "bytes": 676708,
+   "sha256": "84d30f19a16314337d337efb70b99711b107c87277198f2a0082129669786865",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-009-170259Z-first.png",
+   "bytes": 625203,
+   "sha256": "e1881d3db7b2658b473307677be9fadfd39aaab9578ee1adcb8610d923a43c71",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-009-170259Z-last.png",
+   "bytes": 676789,
+   "sha256": "01ad42ff74d54a47a906cfc8284add552261506d846e882f486291da90dfca74",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-010-171802Z-first.png",
+   "bytes": 624967,
+   "sha256": "f432a2f98bee2a50bbae4a3a1c274325306d382542dfa8e2a4c2c231d7ac9b76",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-010-171802Z-last.png",
+   "bytes": 739654,
+   "sha256": "89a6650dabeef045690829f6d4083d9ab974f9d60e3ae597960d3cf3fb339fa4",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-011-173306Z-first.png",
+   "bytes": 632109,
+   "sha256": "cabeea6a34cdd84d765e44e76cb20ce4faf46df5b2925ba9b3c6cd99beac3138",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-011-173306Z-last.png",
+   "bytes": 740680,
+   "sha256": "9925e503d5a6471b435e9fc535e41d309ac90538a5f4e68b63f2ec9af6e15e7b",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-012-174809Z-first.png",
+   "bytes": 633600,
+   "sha256": "3d4252e2947d57c24b3724b13aa81f6d37c74a2a0a552eec0e0f795f12ffa2c8",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "FRAME-EVIDENCE/seg-012-174809Z-last.png",
+   "bytes": 565710,
+   "sha256": "385d0535e2e395804714df85e7d818e6d839f87a54540c10fa65b9de1076cc24",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "_inv_tmp.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "_p1_inputs.json",
+   "bytes": 30166,
+   "sha256": "bb9080ae4dd556483beeff6436e85aca9ac209e4b7eb0154975fb20a0c9218b7",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "_p2_archive_forensics.json",
+   "bytes": 49789,
+   "sha256": "8d3fb72a83edab60fc05aba04bcdda8657b09d4b03da51d3b2d270e3dab46a44",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "_p3_video.json",
+   "bytes": 14934,
+   "sha256": "899957b14cf1ddea4720d8012d1c1bfe7e295944ac67a5121a08813c309ec82f",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  },
+  {
+   "path": "_p45_data.json",
+   "bytes": 35972,
+   "sha256": "085199a61cfda4010deeb05c5c6c1c2a3213f486d6a09852f08f5aa76715aafb",
+   "category": "最终交付物",
+   "self_reference": false,
+   "covered_by": "FINAL-SHA256SUMS.txt (Layer-1)"
+  }
+ ]
+}

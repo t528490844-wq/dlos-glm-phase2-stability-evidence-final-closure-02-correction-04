@@ -1,0 +1,43 @@
+{
+ "generated_at_utc": "2026-12-29T10:30:07.130949+00:00",
+ "script_version": "c4_p0_freeze_inputs.py/1.0",
+ "inputs": {
+  "A_local_directory": {
+   "path": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-03",
+   "file_count": 668,
+   "total_bytes": 142680401,
+   "manifest": "CORRECTION-03-LOCAL-INPUT-MANIFEST.json"
+  },
+  "B_uploaded_zip": {
+   "path": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-03.zip",
+   "size_bytes": 130508759,
+   "sha256": "eb693ec404dc55f3775cac8e2a42e5e40942bbea88bda2e481fb3e6b4669654c",
+   "member_count": 664,
+   "uncompressed_total_bytes": 142466266,
+   "manifest": "CORRECTION-03-UPLOADED-ZIP-MANIFEST.json"
+  },
+  "C_desktop_external_c3_files": [
+   {
+    "path": "C:\\Users\\SHAONVDEMENG\\Desktop\\CORRECTION-03-DELIVERY-SUMMARY.md",
+    "bytes": 4822,
+    "sha256": "d08fe15b8fc0db8c490e1bcaee4c91a0e27f3bd7febd1e592e91c13c31e9632d"
+   },
+   {
+    "path": "C:\\Users\\SHAONVDEMENG\\Desktop\\CORRECTION-03-EXTERNAL-ARCHIVE-IDENTITY.json",
+    "bytes": 2141,
+    "sha256": "9d45aa8cc38409d1d6576bc37270f5b7c0cd58b46043565d55c653d56a1b540f"
+   }
+  ]
+ },
+ "input_difference_summary": {
+  "count_delta_local_minus_zip": 4,
+  "bytes_delta_local_minus_zip": 214135,
+  "local_only_paths": [
+   "06-repro-tests/CORRECTION-03-ARCHIVE-IDENTITY.json",
+   "06-repro-tests/FINAL-ARCHIVE-MEMBER-LIST.txt",
+   "06-repro-tests/FINAL-ARCHIVE-SHA256.txt",
+   "06-repro-tests/FINAL-DIRECTORY-INVENTORY.json"
+  ]
+ },
+ "frozen_read_only": true
+}

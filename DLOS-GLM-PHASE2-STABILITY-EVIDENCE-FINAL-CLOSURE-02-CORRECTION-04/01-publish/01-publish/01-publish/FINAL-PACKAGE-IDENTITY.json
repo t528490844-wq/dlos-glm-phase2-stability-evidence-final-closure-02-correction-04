@@ -1,0 +1,18 @@
+{
+ "schema": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01/package-identity/v2",
+ "task": "DLOS-GLM-VISUAL-LIFE-ENGINE-ROUND03-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-01",
+ "generated_at_utc": "2026-12-29T03:32:09.955514+00:00",
+ "package": "01-publish/ (final actual published directory)",
+ "file_count": 58,
+ "layer1_sums_file": "FINAL-SHA256SUMS.txt",
+ "layer1_sums_entries": 56,
+ "layer1_sums_sha256": "759b3c90cad78347ffa7e58932441e8aeeac889891462b6f5de119d9136b4f14",
+ "layer2_package_fingerprint_sha256": "b1ac4d61f2ec2fc03aee0042a74b79a6424f09fbe55744089150ba46b6bac164",
+ "fingerprint_definition": "sha256 over domain header 'DLOS-CORRECTION-01-FINGERPRINT-v2\\n' + sorted 56 lines 'path  bytes  sha256' (LF, trailing LF)",
+ "self_reference_policy": "This identity file is excluded from Layer-1 and from its own fingerprint; covered by FINAL-CLOSURE-02-SHA256SUMS.txt.",
+ "independent_recompute_steps": [
+  "1) 校验 FINAL-SHA256SUMS.txt 56 行对磁盘文件逐项复算",
+  "2) 以 56 行 path/bytes/sha256 重建 layer2 指纹并比对",
+  "3) 校验外层 64 项清单与包外 SHA256SUMS.txt / ZIP sidecar"
+ ]
+}

@@ -1,0 +1,31 @@
+seg-000-144726Z.webm frames 901 dark False png_first_eq True png_last_eq True
+seg-001-150234Z.webm frames 899 dark False png_first_eq True png_last_eq True
+seg-002-151737Z.webm frames 899 dark False png_first_eq True png_last_eq True
+seg-003-153240Z.webm frames 899 dark False png_first_eq True png_last_eq True
+seg-004-154743Z.webm frames 899 dark False png_first_eq True png_last_eq True
+seg-005-160247Z.webm frames 899 dark False png_first_eq True png_last_eq True
+seg-006-161750Z.webm frames 898 dark False png_first_eq True png_last_eq True
+seg-007-163253Z.webm frames 899 dark False png_first_eq True png_last_eq True
+seg-008-164756Z.webm frames 899 dark False png_first_eq True png_last_eq True
+seg-009-170259Z.webm frames 899 dark False png_first_eq True png_last_eq True
+seg-010-171802Z.webm frames 899 dark False png_first_eq True png_last_eq True
+seg-011-173306Z.webm frames 899 dark False png_first_eq True png_last_eq True
+seg-012-174809Z.webm frames 672 dark False png_first_eq True png_last_eq True
+{
+ "segment_count": 13,
+ "total_frames": 11461,
+ "formula_ok": true,
+ "global_range": [
+  0,
+  11460
+ ],
+ "boundaries": 12,
+ "strict": 11,
+ "equal": 1,
+ "seg012_frames": 672,
+ "seg012_mean_bgr": 105.372883,
+ "seg012_median_gray": 130.0,
+ "seg012_dark_frac_lt20": 0.019396,
+ "seg012_last_frame_dark": false,
+ "png_identical": true
+}

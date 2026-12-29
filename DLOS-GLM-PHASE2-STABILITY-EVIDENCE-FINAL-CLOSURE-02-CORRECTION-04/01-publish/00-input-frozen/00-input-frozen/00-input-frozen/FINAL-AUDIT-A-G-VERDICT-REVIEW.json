@@ -1,0 +1,18 @@
+{
+ "schema": ".../final-audit-ag-verdict-review/v1",
+ "task": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02",
+ "generated_at_utc": "2026-12-28T18:59:16.122177+00:00",
+ "original_verdicts": {
+  "A_VERSION_IDENTITY": "PASS",
+  "B_RUN_INDEPENDENCE_AND_CONTINUITY": "PASS",
+  "C_RUN04_EVIDENCE_INTEGRITY": "PASS",
+  "D_STABILITY_METRICS_INTERPRETATION": "PASS",
+  "E_E3_VERDICT": "PASS",
+  "F_E4_STATUS": "PASS",
+  "G_HISTORICAL_MATRIX_CROSSCHECK": "PASS",
+  "OVERALL_INDEPENDENT_AUDIT": "PASS"
+ },
+ "preserved": true,
+ "new_evidence_impacting_verdicts": "无——V3 独立复算与 V1/V2 结论一致；仅新增解释性发现（堆范围注记、p95 口径、矩阵过期总结行），均不改判",
+ "silent_changes": "none"
+}

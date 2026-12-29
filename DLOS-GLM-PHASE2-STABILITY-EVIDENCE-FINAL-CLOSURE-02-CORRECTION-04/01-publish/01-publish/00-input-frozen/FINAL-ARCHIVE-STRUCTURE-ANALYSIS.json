@@ -1,0 +1,67 @@
+{
+ "schema": ".../final-archive-structure-analysis/v1",
+ "task": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02",
+ "generated_at_utc": "2026-12-28T18:59:16.120172+00:00",
+ "method": "手工解析 EOCD（PK0506）→ 遍历中央目录全部条目（PK0102，46+name+extra+comment）→ 逐成员定位本地文件头（PK0304，30+name+extra）→ 校验 layout 无间隙",
+ "dev_zip": {
+  "file_size": 287604175,
+  "account": {
+   "file_size": 287604175,
+   "local_headers_and_data_total": 287595960,
+   "central_directory_total": 9137,
+   "eocd_total": 22,
+   "accounted_sum": 287605119,
+   "unaccounted": -944,
+   "eocd_comment_len": 0,
+   "entries_declared": 59,
+   "has_zip64": false
+  },
+  "dir_entries": 0
+ },
+ "codeload_zip": {
+  "file_size": 287621057,
+  "account": {
+   "file_size": 287621057,
+   "local_headers_and_data_total": 287605022,
+   "central_directory_total": 16869,
+   "eocd_total": 62,
+   "accounted_sum": 287621953,
+   "unaccounted": -896,
+   "eocd_comment_len": 40,
+   "entries_declared": 80,
+   "has_zip64": false
+  },
+  "dir_entries": 18
+ },
+ "layout_verification": {
+  "dev": {
+   "cd_offset": 287595016,
+   "layout_continuous": true,
+   "unaccounted_bytes": 0
+  },
+  "codeload": {
+   "cd_offset": 287604126,
+   "layout_continuous": true,
+   "unaccounted_bytes": 0
+  },
+  "note": "两侧 layout 均为【本地头序列 + 中央目录 + EOCD】连续无间隙；dev EOCD 区 22B（无注释）；codeload EOCD 区 62B（含 40B 注释）"
+ },
+ "per_member_fields": [
+  "文件名",
+  "版本",
+  "标志",
+  "压缩算法(deflate)",
+  "DOS时间",
+  "CRC32",
+  "压缩前后大小",
+  "本地头偏移",
+  "本地/中央 name/extra 长度",
+  "external_attr(权限)"
+ ],
+ "field_presence": {
+  "zip64": false,
+  "data_descriptors": false,
+  "file_comments": false,
+  "encryption": false
+ }
+}

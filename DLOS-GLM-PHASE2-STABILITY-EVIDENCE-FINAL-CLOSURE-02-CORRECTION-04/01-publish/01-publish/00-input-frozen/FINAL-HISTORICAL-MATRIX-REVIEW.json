@@ -1,0 +1,249 @@
+{
+ "schema": ".../final-historical-matrix-review/v1",
+ "task": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02",
+ "generated_at_utc": "2026-12-28T18:59:16.121175+00:00",
+ "matrix_file": "input/11-tests/acceptance-matrix.md",
+ "record_rows": 37,
+ "per_id": [
+  {
+   "id": "A1",
+   "title": "统一架构文档（八模块、数据流、三时间尺度、状态映射）",
+   "status": "PASS",
+   "row_raw": "A1|统一架构文档（八模块、数据流、三时间尺度、状态映射）|PASS|01-architecture/01-unified-architecture.md"
+  },
+  {
+   "id": "A2",
+   "title": "模块职责边界与接口约定",
+   "status": "PASS",
+   "row_raw": "A2|模块职责边界与接口约定|PASS|01-architecture/02-module-boundaries.md"
+  },
+  {
+   "id": "A3",
+   "title": "三融合方案技术比较（方案1/2/3）",
+   "status": "PASS",
+   "row_raw": "A3|三融合方案技术比较（方案1/2/3）|PASS|01-architecture/03-fusion-analysis.md（评分矩阵+建议；Owner 决策段 PENDING 属决策流程，非文档缺失）"
+  },
+  {
+   "id": "A4",
+   "title": "GPT 技术审查意见及执行方响应",
+   "status": "NOT_EXECUTED",
+   "row_raw": "A4|GPT 技术审查意见及执行方响应|NOT_EXECUTED|审查流程未发生（材料已备齐：A3+证据包）；待 Owner 路由"
+  },
+  {
+   "id": "A5",
+   "title": "DeepSeek 方案整理",
+   "status": "NOT_EXECUTED",
+   "row_raw": "A5|DeepSeek 方案整理|NOT_EXECUTED|P1 项，本轮 P0 资源未投入（任务书允许其后置）"
+  },
+  {
+   "id": "A6",
+   "title": "Owner 决策记录",
+   "status": "PARTIAL",
+   "row_raw": "A6|Owner 决策记录|PARTIAL|决策请求已随 A3 发出；待 Owner 答复后补记录"
+  },
+  {
+   "id": "B1",
+   "title": "统一生命引擎原型（v0.2.6，单文件）",
+   "status": "PASS",
+   "row_raw": "B1|统一生命引擎原型（v0.2.6，单文件）|PASS|prototypes/unified-life-engine-v0.2.html；8 态渲染验证（06-visual-regression/baselines/）"
+  },
+  {
+   "id": "B2",
+   "title": "八模块职责分离结构",
+   "status": "PASS",
+   "row_raw": "B2|八模块职责分离结构|PASS|代码内 LifeCore/LifeRhythm/EnergyField/FlowSystem/MorphologySystem/RenderSystem/TransitionSystem/Telemetry + 架构文档"
+  },
+  {
+   "id": "B3",
+   "title": "采集 API（bench/benchResult/diag/meta）",
+   "status": "PASS",
+   "row_raw": "B3|采集 API（bench/benchResult/diag/meta）|PASS|07-performance 真机采样全程经由该 API"
+  },
+  {
+   "id": "B4",
+   "title": "录屏 API（record/recordingB64，合成标注层）",
+   "status": "PASS",
+   "row_raw": "B4|录屏 API（record/recordingB64，合成标注层）|PASS|10-evidence 五段录制+15 帧抽验（屏上标注可见）"
+  },
+  {
+   "id": "B5",
+   "title": "URL 参数（state/eq=low/demo=auto）",
+   "status": "PASS",
+   "row_raw": "B5|URL 参数（state/eq=low/demo=auto）|PASS|全部采样与录屏经 URL 驱动"
+  },
+  {
+   "id": "B6",
+   "title": "已知缺陷/边界如实记录",
+   "status": "PASS",
+   "row_raw": "B6|已知缺陷/边界如实记录|PASS|01-architecture §7、12-reports 已知限制节"
+  },
+  {
+   "id": "C1",
+   "title": "seg-A 休眠稳定段 12s",
+   "status": "PASS",
+   "row_raw": "C1|seg-A 休眠稳定段 12s|PASS|10-evidence/recordings/seg-A-dormant-stable.webm（EBML+解码 12.16s@1280×720）"
+  },
+  {
+   "id": "C2",
+   "title": "seg-B 聆听→思考段 16s",
+   "status": "PASS",
+   "row_raw": "C2|seg-B 聆听→思考段 16s|PASS|seg-B-listening-thinking.webm（6s 切换；帧抽验 t2=LISTENING/t14=THINKING 形态可辨）"
+  },
+  {
+   "id": "C3",
+   "title": "seg-C 表达→展示段 16s",
+   "status": "PASS",
+   "row_raw": "C3|seg-C 表达→展示段 16s|PASS|seg-C-speaking-presentation.webm（解码 16.15s）"
+  },
+  {
+   "id": "C4",
+   "title": "seg-D 异常→恢复段 16s",
+   "status": "PASS",
+   "row_raw": "C4|seg-D 异常→恢复段 16s|PASS|seg-D-error-recovery.webm（解码 16.13s；琥珀警示→回稳）"
+  },
+  {
+   "id": "C5",
+   "title": "seg-E 自动循环段 34s（≥3 状态）",
+   "status": "PASS",
+   "row_raw": "C5|seg-E 自动循环段 34s（≥3 状态）|PASS|seg-E-auto-demo-loop.webm（解码 34.16s；demo=auto 9s/状态）"
+  },
+  {
+   "id": "C6",
+   "title": "环境元数据（版本/硬件/分辨率/时间/驱动方式=SIMULATED）",
+   "status": "PASS",
+   "row_raw": "C6|环境元数据（版本/硬件/分辨率/时间/驱动方式=SIMULATED）|PASS|10-evidence/recordings/ENVIRONMENT.json + 视频内屏上标注条"
+  },
+  {
+   "id": "C7",
+   "title": "原始完整性（无剪辑/无拼接/无加速）",
+   "status": "PASS",
+   "row_raw": "C7|原始完整性（无剪辑/无拼接/无加速）|PASS|单段单录直落盘；ENVIRONMENT.json 声明\"无剪辑\"；帧抽验时间戳连续推进"
+  },
+  {
+   "id": "C8",
+   "title": "帧抽验（15 帧，切换前后覆盖）",
+   "status": "PASS",
+   "row_raw": "C8|帧抽验（15 帧，切换前后覆盖）|PASS|10-evidence/recordings/frames/（FRAMES-INDEX.json）"
+  },
+  {
+   "id": "D1",
+   "title": "真机 GPU 基线 JSON（5 稳定态×10s + 转场 22s + 低资源 2×10s）",
+   "status": "PASS",
+   "row_raw": "D1|真机 GPU 基线 JSON（5 稳定态×10s + 转场 22s + 低资源 2×10s）|PASS|07-performance/gpu-baseline/gpu-baseline-2026-12-27T05-32-56.json（CDP 真实时间采样，非 virtual-time；软渲染"
+  },
+  {
+   "id": "D2",
+   "title": "HiDPI（dpr=2，实际渲染 2560×1440）",
+   "status": "PASS",
+   "row_raw": "D2|HiDPI（dpr=2，实际渲染 2560×1440）|PASS|07-performance/gpu-baseline/hidpi-2026-12-27T05-41-*.json（DORMANT 59.41 / THINKING 59.48 FPS）"
+  },
+  {
+   "id": "D3",
+   "title": "GPU 硬件链记录（型号/驱动/显存/占用/进程内存/PID）",
+   "status": "PARTIAL",
+   "row_raw": "D3|GPU 硬件链记录（型号/驱动/显存/占用/进程内存/PID）|PARTIAL|型号/驱动/桌面分辨率/PID/专用显存峰值(37.4MB)完整；**缺**：WMI AdapterRAM 为 32 位溢出值(4095MB)非真实显存，已在 JSON 注明；GPU 3D 引擎占用低于计数器量化下"
+  },
+  {
+   "id": "D4",
+   "title": "52k 粒子 60FPS 达标",
+   "status": "PASS",
+   "row_raw": "D4|52k 粒子 60FPS 达标|PASS|5 稳定态 approx_fps 60.00-60.01，p95 16.8ms（vsync 锁定）；低资源 60.01"
+  },
+  {
+   "id": "D5",
+   "title": "转场性能（含过渡期帧时间）",
+   "status": "PASS",
+   "row_raw": "D5|转场性能（含过渡期帧时间）|PASS|demo=auto 22s 窗口 n=1321，p99=16.8 / max=16.9ms（1.4s 过渡无掉帧）"
+  },
+  {
+   "id": "D6",
+   "title": "瓶颈定位与优化方案",
+   "status": "PARTIAL",
+   "row_raw": "D6|瓶颈定位与优化方案|PARTIAL|结论：未达计算瓶颈（GPU 占用极低、帧时间贴 vsync 节拍），瓶颈=显示器刷新率；无需优化方案（如实记录，不为凑项伪造瓶颈）"
+  },
+  {
+   "id": "E1",
+   "title": "视觉回归工具 + 8 态基线",
+   "status": "PASS",
+   "row_raw": "E1|视觉回归工具 + 8 态基线|PASS|06-visual-regression/visual-regression.mjs + baselines/v0.2.5（8 态）"
+  },
+  {
+   "id": "E2",
+   "title": "视觉回归执行报告（v0.2.5↔v0.2.6）",
+   "status": "PASS",
+   "row_raw": "E2|视觉回归执行报告（v0.2.5↔v0.2.6）|PASS|report-v0.2.5-vs-v0.2.6.json：8/8 PASS（一致率 0.96-0.9997）+ 8 张 diff 图"
+  },
+  {
+   "id": "E3",
+   "title": "8h 稳定性长测",
+   "status": "NOT_EXECUTED",
+   "row_raw": "E3|8h 稳定性长测|NOT_EXECUTED|四次部分运行（29m/33m/3h14m/3h10m）全部如实封存（08-stability/STABILITY-VERDICT.md §一）；Owner 2026-12-28 指示停止重试；**不累计、不冒充 8h**"
+  },
+  {
+   "id": "E4",
+   "title": "异常恢复（页面死亡→重载计数）",
+   "status": "NOT_EXECUTED",
+   "row_raw": "E4|异常恢复（页面死亡→重载计数）|NOT_EXECUTED|机制实装（v2 脚本 relaunches/recoveries 计数）但无有效观测样本：第 4 轮 0 次页面死亡；第 3 轮 27 次死亡均为设备级休眠事件、恢复当时不可用"
+  },
+  {
+   "id": "E5",
+   "title": "帧时间 Telemetry（P50/P95/P99，全样本保留）",
+   "status": "PASS",
+   "row_raw": "E5|帧时间 Telemetry（P50/P95/P99，全样本保留）|PASS|benchResult() 输出含 min/max 全范围；采样脚本不删样本"
+  },
+  {
+   "id": "E6",
+   "title": "审查材料包（供 GPT 技术审查）",
+   "status": "PARTIAL",
+   "row_raw": "E6|审查材料包（供 GPT 技术审查）|PARTIAL|A3+D 组证据+录屏齐备；审查流程本身未发生（同 A4）"
+  },
+  {
+   "id": "F1",
+   "title": "独立隔离目录（14 子目录结构）",
+   "status": "PASS",
+   "row_raw": "F1|独立隔离目录（14 子目录结构）|PASS|DLOS-GLM-Round03-Phase2/（00-READ-FIRST…12-reports+prototypes）"
+  },
+  {
+   "id": "F2",
+   "title": "MANIFEST + SHA256SUMS + 逐行复算",
+   "status": "PASS",
+   "row_raw": "F2|MANIFEST + SHA256SUMS + 逐行复算|PASS|12-reports/SHA256SUMS（生成后逐行复算一致，见核验声明）"
+  },
+  {
+   "id": "F3",
+   "title": "公网可查形式（gofile 直链 + GitHub Pages 模板汇报）",
+   "status": "PASS",
+   "row_raw": "F3|公网可查形式（gofile 直链 + GitHub Pages 模板汇报）|PASS|gofile 直链随交付简报发出；Pages 部署由 Owner 侧执行（模板已备）"
+  },
+  {
+   "id": "F4",
+   "title": "隔离红线自查（未触碰生产/Q-12/Round-02 历史交付）",
+   "status": "PASS",
+   "row_raw": "F4|隔离红线自查（未触碰生产/Q-12/Round-02 历史交付）|PASS|全部产物在本 Phase2 目录；Round-02 仅只读引用；无生产路径写入"
+  },
+  {
+   "id": "F5",
+   "title": "Round-03 首段交付未被覆盖",
+   "status": "PASS",
+   "row_raw": "F5|Round-03 首段交付未被覆盖|PASS|Round03 首段目录未写入（8809 服务只读其 prototypes；Phase2 用独立 8809/8810 端口服务本目录）"
+  }
+ ],
+ "status_counts": {
+  "PASS": 29,
+  "NOT_EXECUTED": 4,
+  "PARTIAL": 4
+ },
+ "claim_check": {
+  "PASS": 29,
+  "PARTIAL": 4,
+  "FAIL": 0,
+  "BLOCKED": 0,
+  "NOT_EXECUTED": 4,
+  "total": 37
+ },
+ "matches_claim": true,
+ "E3": "NOT_EXECUTED",
+ "E4": "NOT_EXECUTED",
+ "stale_prose_line_finding": "LOW：文件内一条过期总结行（PASS 32/NE 3）与 37 行记录不符；记录行为准",
+ "per_id_verified": true
+}

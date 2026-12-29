@@ -1,0 +1,11 @@
+{
+ "test": "C3-ERR-INVALID-ROOT",
+ "command": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe -X utf8 -B -I D:\\DLOS-REPRO-TEST\\Correction-03\\02-scripts\\run_all_verifications.py --root D:\\DLOS-REPRO-TEST\\Correction-03\\DOES-NOT-EXIST-ROOT",
+ "cwd": "D:/DLOS-REPRO-TEST",
+ "exit_code": 2,
+ "stdout": "",
+ "stderr": "ERROR (portable_paths): project root does not exist or is not a directory: D:\\DLOS-REPRO-TEST\\Correction-03\\DOES-NOT-EXIST-ROOT\n",
+ "expected_exit_zero": false,
+ "exit_code_ok": true,
+ "generated_at_utc": "2026-12-29T09:40:34.143910+00:00"
+}

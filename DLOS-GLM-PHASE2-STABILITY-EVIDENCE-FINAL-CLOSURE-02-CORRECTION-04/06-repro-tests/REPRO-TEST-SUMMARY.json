@@ -1,0 +1,412 @@
+{
+ "generated_at_utc": "2026-12-29T10:35:55.510973+00:00",
+ "script_version": "c4_p6_repro_tests.py/1.0",
+ "clean_extract_dir": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg",
+ "final_zip_sha256": "76083293888802c393d0090aa06655711b3394f1db304e8129f885b835018a06",
+ "tests_run": 21,
+ "tests_passed": 21,
+ "ALL_TESTS_PASSED": true,
+ "OLD_NEW_RESULT_STATUS": "PASS",
+ "test_records": [
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 0,
+   "stderr": "",
+   "test": "P1-DEFAULT-NO-ARGS-OUTSIDE-ROOT",
+   "expected_exit_zero": true,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py",
+    "--root",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 0,
+   "stderr": "",
+   "test": "P2-EXPLICIT-ROOT",
+   "expected_exit_zero": true,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py",
+    "--root",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg",
+    "--publish-dir",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\01-publish",
+    "--archive",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\FINAL-ARCHIVE.zip",
+    "--output-dir",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\03-logs\\p3"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg",
+   "exit_code": 0,
+   "stderr": "",
+   "test": "P3-EXPLICIT-PUBLISH-DIR",
+   "expected_exit_zero": true,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py",
+    "--archive",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\FINAL-ARCHIVE.zip"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg",
+   "exit_code": 0,
+   "stderr": "",
+   "test": "P4-EXPLICIT-ARCHIVE",
+   "expected_exit_zero": true,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py",
+    "--output-dir",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\03-logs\\p5"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg",
+   "exit_code": 0,
+   "stderr": "",
+   "test": "P5-EXPLICIT-OUTPUT-DIR",
+   "expected_exit_zero": true,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg",
+   "exit_code": 0,
+   "stderr": "",
+   "test": "P6-CWD-PROJECT-ROOT",
+   "expected_exit_zero": true,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 0,
+   "stderr": "",
+   "test": "P7-CWD-EXTERNAL-TEMP",
+   "expected_exit_zero": true,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py"
+   ],
+   "cwd": "C:\\Users\\SHAONVDEMENG\\Desktop",
+   "exit_code": 0,
+   "stderr": "",
+   "test": "P8-CWD-DESKTOP",
+   "expected_exit_zero": true,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\07-correction-04\\scripts\\c4_p4_verify_archive_cli.py",
+    "--root",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg",
+    "--publish-dir",
+    "01-publish",
+    "--manifest",
+    "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-04\\03-logs\\c4-p6-test-manifest.json"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 0,
+   "stderr": "",
+   "test": "P9-C4-CLI-PUBLISH-MANIFEST",
+   "expected_exit_zero": true,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\07-correction-04\\scripts\\c4_p4_verify_archive_cli.py",
+    "--root",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg",
+    "--archive",
+    "FINAL-ARCHIVE.zip",
+    "--manifest",
+    "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-04\\03-logs\\c4-p6-test-manifest.json",
+    "--extract-dir",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\06-repro-tests\\independent-extract"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 0,
+   "stderr": "",
+   "test": "P10-C4-CLI-ARCHIVE+EXTRACT",
+   "expected_exit_zero": true,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py",
+    "--root",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\DOES-NOT-EXIST"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 2,
+   "stderr": "ERROR (portable_paths): project root does not exist or is not a directory: C:\\Users\\SHAONVDEMENG\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\DOES-NOT-EXIST\n",
+   "test": "N1-INVALID-ROOT",
+   "expected_exit_zero": false,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py",
+    "--publish-dir",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\NO-PUBLISH"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 2,
+   "stderr": "ERROR (portable_paths): publish directory does not exist: C:\\Users\\SHAONVDEMENG\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\NO-PUBLISH\n",
+   "test": "N2-MISSING-PUBLISH",
+   "expected_exit_zero": false,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py",
+    "--archive",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\NO-ARCHIVE.zip"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 2,
+   "stderr": "ERROR (portable_paths): archive ZIP does not exist: C:\\Users\\SHAONVDEMENG\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\NO-ARCHIVE.zip (use --archive to specify)\n",
+   "test": "N3-MISSING-ZIP",
+   "expected_exit_zero": false,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py",
+    "--archive",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\06-repro-tests\\INVALID.zip"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 1,
+   "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py\", line 252, in <module>\n    sys.exit(main())\n             ~~~~^^\n  File \"C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py\", line 120, in main\n    with zipfile.ZipFile(archive) as zf:\n         ~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\Lib\\zipfile\\__init__.py\", line 1407, in __init__\n    self._RealGetContents()\n    ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\Lib\\zipfile\\__init__.py\", line 1474, in _RealGetContents\n    raise BadZipFile(\"File is not a zip file\")\nzipfile.BadZipFile: File is not a zip file\n",
+   "test": "N4-INVALID-ZIP",
+   "expected_exit_zero": false,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py",
+    "--output-dir",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\06-repro-tests\\OUTPUT-BLOCKED-BY-FILE"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 2,
+   "stderr": "ERROR (portable_paths): output directory is not writable: C:\\Users\\SHAONVDEMENG\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\06-repro-tests\\OUTPUT-BLOCKED-BY-FILE ([WinError 183] 当文件已存在时，无法创建该文件。: 'C:\\\\Users\\\\SHAONVDEMENG\\\\AppData\\\\Local\\\\Temp\\\\c4-clean-copy-ywi6tbcg\\\\06-repro-tests\\\\OUTPUT-BLOCKED-BY-FILE')\n",
+   "test": "N5-UNWRITABLE-OUTPUT",
+   "expected_exit_zero": false,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\02-scripts\\run_all_verifications.py",
+    "--publish-dir",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\01-publish",
+    "--output-dir",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\01-publish\\nested"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 2,
+   "stderr": "ERROR (portable_paths): input publish directory and output directory overlap: C:\\Users\\SHAONVDEMENG\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\01-publish vs C:\\Users\\SHAONVDEMENG\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\01-publish\\nested\n",
+   "test": "N6-INPUT-OUTPUT-OVERLAP",
+   "expected_exit_zero": false,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\07-correction-04\\scripts\\c4_p4_verify_archive_cli.py",
+    "--negative-selftest",
+    "unsafe"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 2,
+   "stderr": "",
+   "test": "N7-UNSAFE-ARCHIVE-PATH",
+   "expected_exit_zero": false,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\07-correction-04\\scripts\\c4_p4_verify_archive_cli.py",
+    "--negative-selftest",
+    "duplicate"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 2,
+   "stderr": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\Lib\\zipfile\\__init__.py:1661: UserWarning: Duplicate name: 'a.txt'\n  return self._open_to_write(zinfo, force_zip64=force_zip64)\n",
+   "test": "N8-DUPLICATE-MEMBER",
+   "expected_exit_zero": false,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\07-correction-04\\scripts\\c4_p4_verify_archive_cli.py",
+    "--root",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg",
+    "--publish-dir",
+    "01-publish",
+    "--manifest",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\06-repro-tests\\MANIFEST-MISSING.json"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 2,
+   "stderr": "",
+   "test": "N9-MANIFEST-MISSING-FILE",
+   "expected_exit_zero": false,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\07-correction-04\\scripts\\c4_p4_verify_archive_cli.py",
+    "--root",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg",
+    "--publish-dir",
+    "01-publish",
+    "--manifest",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\06-repro-tests\\MANIFEST-EXTRA.json"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 2,
+   "stderr": "",
+   "test": "N10-MANIFEST-EXTRA-FILE",
+   "expected_exit_zero": false,
+   "passed": true
+  },
+  {
+   "command": [
+    "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "-X",
+    "utf8",
+    "-B",
+    "-I",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\07-correction-04\\scripts\\c4_p4_verify_archive_cli.py",
+    "--root",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg",
+    "--publish-dir",
+    "01-publish",
+    "--manifest",
+    "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp\\c4-clean-copy-ywi6tbcg\\06-repro-tests\\MANIFEST-BAD-SHA.json"
+   ],
+   "cwd": "C:\\Users\\SHAONV~1\\AppData\\Local\\Temp",
+   "exit_code": 2,
+   "stderr": "",
+   "test": "N11-SHA-MISMATCH",
+   "expected_exit_zero": false,
+   "passed": true
+  }
+ ]
+}

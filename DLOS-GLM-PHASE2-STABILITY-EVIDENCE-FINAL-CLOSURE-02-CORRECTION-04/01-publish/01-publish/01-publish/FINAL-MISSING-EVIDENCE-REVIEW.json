@@ -1,0 +1,163 @@
+{
+ "schema": ".../final-missing-evidence-review/v1",
+ "task": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02",
+ "generated_at_utc": "2026-12-28T18:59:16.122177+00:00",
+ "register_total": 13,
+ "review": {
+  "items": [
+   {
+    "id": "ME-01",
+    "severity": "MODERATE",
+    "category": "plan_document",
+    "finding_summary": "No standalone original stability test plan / 8h pass-condition document exists in the Phase 2 delivery.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-02",
+    "severity": "MODERATE",
+    "category": "owner_directive",
+    "finding_summary": "No standalone original Owner instruction record ('直接提交报告不必跑了', 2026-12-28T07:12:58Z) exists in the Phase 2 delivery.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-03",
+    "severity": "MODERATE",
+    "category": "historical_consistency",
+    "finding_summary": "STABILITY-VERDICT.md §一 claims 1 valid checkpoint for run 2, but checkpoints.jsonl contains 4 valid records.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-04",
+    "severity": "MINOR",
+    "category": "run_evidence",
+    "finding_summary": "Runs 1 and 2 contain only a note JSON and checkpoints.jsonl; no desktop recording, resources.jsonl, summary.json, or completion note.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-05",
+    "severity": "MODERATE",
+    "category": "gpu_counters",
+    "finding_summary": "Checkpoint-level gpu_counters sampling failed in every run because the script references 08-stability/sampler-gpu.ps1, which does not exist in the delivery (act",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-06",
+    "severity": "MODERATE",
+    "category": "run_evidence",
+    "finding_summary": "Run 3 summary.json is self-declared INVALID; observer crashed (observer-fatal.txt); OBSERVER-TIMELINE.json is absent.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-07",
+    "severity": "MODERATE",
+    "category": "recording_coverage",
+    "finding_summary": "Run 3 desktop recording starts at 10:37:15Z, about 77 minutes after the run started at 09:20:22Z, and covers only 6 segments.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-08",
+    "severity": "MODERATE",
+    "category": "run_evidence",
+    "finding_summary": "Run 4 OBSERVER-TIMELINE.json and summary.json are absent; seg-012 is truncated.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-09",
+    "severity": "MINOR",
+    "category": "historical_consistency",
+    "finding_summary": "COMPLETION-NOTE.json describes the 17:32:27Z resource sample as the last one, while resources.jsonl has a 12th sample at 17:47:27Z.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-10",
+    "severity": "MINOR",
+    "category": "environment",
+    "finding_summary": "GPU core temperature is unavailable (null) in resource samples.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-11",
+    "severity": "MODERATE",
+    "category": "device_events",
+    "finding_summary": "No independent OS event log / Capy session export is included for the device sleep (run 3) or device offline (run 4) events.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-12",
+    "severity": "INFO",
+    "category": "manifest",
+    "finding_summary": "No per-run original manifest/hash file exists; original hashes are covered by the global 12-reports/SHA256SUMS.txt.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   },
+   {
+    "id": "ME-13",
+    "severity": "INFO",
+    "category": "scope",
+    "finding_summary": "8h continuous stability and E4 error-recovery were not executed to completion; four partial runs must not be summed into 8h.",
+    "disclosed_by_developer": true,
+    "independently_confirmed": true,
+    "evidence_note": "confirmed by GLM independent reads in the original audit and re-confirmed in Final Closure-02"
+   }
+  ],
+  "total": 13,
+  "all_disclosed": true,
+  "all_confirmed": true,
+  "new_gaps_found_by_glm": [
+   {
+    "id": "GLM-N1",
+    "finding": "STABILITY-VERDICT R2 行（33分钟/1检查点）与原始检查点（29.1分钟/4条）不一致",
+    "severity": "MINOR",
+    "registered_by_dev": "DISC-01/ME-03"
+   },
+   {
+    "id": "GLM-N2",
+    "finding": "COMPLETION-NOTE 末条资源采样时间 17:32:27Z vs 实际 17:47:27Z",
+    "severity": "MINOR",
+    "registered_by_dev": "DISC-02/ME-09"
+   },
+   {
+    "id": "GLM-N3",
+    "finding": "堆范围注记 0.8-1.4MB vs 复算 0.7-1.5MB（趋势结论不变）",
+    "severity": "MINOR",
+    "registered_by_dev": null
+   },
+   {
+    "id": "GLM-N4",
+    "finding": "p95 18.2ms 为末窗口径；跨窗最大 18.3ms",
+    "severity": "INFO",
+    "registered_by_dev": null
+   },
+   {
+    "id": "GLM-N5",
+    "finding": "矩阵文件内过期 prose 总结行与 37 行记录不符",
+    "severity": "LOW",
+    "registered_by_dev": null
+   }
+  ]
+ },
+ "conclusion": "13 项缺口全部由开发如实登记并经 GLM 独立确认；GLM 另补 5 项（N1-N5）；无被隐瞒的缺口发现"
+}

@@ -1,0 +1,30 @@
+{
+ "generated_at_utc": "2026-12-29T09:57:13.879817+00:00",
+ "script_version": "c3_p3_build_archive.py/1.1-strict-dag",
+ "archive_filename": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-03.zip",
+ "archive_size_bytes": 130508759,
+ "archive_sha256": "eb693ec404dc55f3775cac8e2a42e5e40942bbea88bda2e481fb3e6b4669654c",
+ "sidecar_sha256": "fbc4b2cc8cdf912ac280657483f736b511aeae4ba2a6939d3d104b8ccc6fe554",
+ "member_count": 664,
+ "directory_entries": 0,
+ "uncompressed_total_bytes": 142466266,
+ "publish_file_count": 664,
+ "build_started_at_utc": "2026-12-29T09:57:05.344615+00:00",
+ "time_format": "UTC ISO-8601 (+00:00)",
+ "compression": "ZIP_DEFLATED level 6, deterministic sorted order, 1980-01-01 timestamps, UTF-8 filename flag",
+ "independent_extract_verified": true,
+ "crc_failures": [],
+ "testzip": null,
+ "strict_dag": "All deployed files frozen before ZIP build; whole-ZIP SHA-256 recorded only in external sidecar and post-ZIP identity files; deployed files are not mutated by this script.",
+ "generated_after_zip_excluded_from_zip": [
+  "06-repro-tests/CORRECTION-03-ARCHIVE-IDENTITY.json",
+  "06-repro-tests/FINAL-ARCHIVE-MEMBER-LIST.txt",
+  "06-repro-tests/FINAL-DIRECTORY-INVENTORY.json",
+  "06-repro-tests/FINAL-ARCHIVE-SHA256.txt"
+ ],
+ "correction_02_zip_unchanged": {
+  "size_bytes": 32561638,
+  "sha256": "45c96d6d5ecc23623a60fc105d32b7818cf2ce0eabe2bf5641896718096c4ec1"
+ },
+ "ARCHIVE_STATUS": "PASS"
+}

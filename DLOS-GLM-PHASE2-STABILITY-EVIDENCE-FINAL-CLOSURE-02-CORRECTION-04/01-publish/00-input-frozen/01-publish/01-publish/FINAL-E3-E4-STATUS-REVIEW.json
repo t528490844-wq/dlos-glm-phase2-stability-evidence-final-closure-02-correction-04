@@ -1,0 +1,18 @@
+{
+ "schema": ".../final-e3-e4-status-review/v1",
+ "task": "DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02",
+ "generated_at_utc": "2026-12-28T18:59:16.122177+00:00",
+ "E3_TEST_STATUS": "NOT_EXECUTED",
+ "E3_REPORT_AUDIT_STATUS": "PASS",
+ "E3_BASIS": "max single-run valid duration 3.2316h (recomputed from R3 checkpoints); no 8h run; four windows disjoint; durations never summed",
+ "E4_TEST_STATUS": "NOT_EXECUTED",
+ "E4_BASIS": "no recovery-test evidence meeting the original standard; R3 deaths were device-level with recovery unavailable; R4 had zero page deaths",
+ "owner_exemption": false,
+ "visual_life_acceptance": "INCOMPLETE (not among the 37 matrix rows; carried by historical verdict reports)",
+ "boundaries_respected": {
+  "e3_not_called_pass": true,
+  "e4_not_called_pass": true,
+  "no_owner_exemption": true,
+  "visual_acceptance_still_incomplete": true
+ }
+}

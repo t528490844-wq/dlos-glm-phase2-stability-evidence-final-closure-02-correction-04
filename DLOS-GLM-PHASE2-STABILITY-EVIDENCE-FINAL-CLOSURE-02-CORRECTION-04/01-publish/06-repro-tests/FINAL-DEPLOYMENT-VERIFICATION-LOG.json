@@ -1,0 +1,655 @@
+{
+ "generated_at_utc": "2026-12-29T09:57:04.597413+00:00",
+ "script_version": "c3_p4_deploy_verify.py/1.2-final-dag",
+ "pages_propagation_rounds": 0,
+ "repo": "https://github.com/t528490844-wq/dlos-glm-phase2-stability-evidence-final-closure-02-correction-03",
+ "pages_url": "https://t528490844-wq.github.io/dlos-glm-phase2-stability-evidence-final-closure-02-correction-03/",
+ "repo_created": false,
+ "checked_files": 86,
+ "matched_files": 86,
+ "staged_total_bytes": 530844,
+ "scope": {
+  "review_dirs": [
+   "02-scripts",
+   "03-logs",
+   "04-external-identity",
+   "05-reports",
+   "06-repro-tests"
+  ],
+  "root_files": [
+   "README.md",
+   "FINAL-ARCHIVE.zip.sha256"
+  ],
+  "publish_context_files": [
+   "01-publish/README.md",
+   "01-publish/SHA256SUMS.txt",
+   "01-publish/CORRECTION-01-ARCHIVE-IDENTITY.json",
+   "01-publish/CORRECTION-01-VERIFICATION-SUMMARY.json"
+  ],
+  "generated_site_files": [
+   ".nojekyll",
+   "index.html"
+  ],
+  "excluded_self_referential_outputs": [
+   "06-repro-tests/DEPLOYMENT-GIT-LOG.txt",
+   "06-repro-tests/FINAL-DEPLOYMENT-VERIFICATION-LOG.json",
+   "06-repro-tests/CORRECTION-03-ARCHIVE-IDENTITY.json",
+   "06-repro-tests/FINAL-ARCHIVE-MEMBER-LIST.txt",
+   "06-repro-tests/FINAL-DIRECTORY-INVENTORY.json",
+   "06-repro-tests/FINAL-ARCHIVE-SHA256.txt"
+  ],
+  "excluded_bulk_frozen_trees": [
+   "00-input-frozen/",
+   "01-publish/ (except 4 context files)",
+   "FINAL-ARCHIVE.zip"
+  ],
+  "identity_rule": "staged == committed == verified; hashes computed from staging tree before git init"
+ },
+ "mismatches": [],
+ "DEPLOYMENT_IDENTITY_STATUS": "PASS",
+ "note": "Non-overwriting deployment of Correction-03 review materials; Correction-02 site untouched; SHA-256 verified per file.",
+ "results": [
+  {
+   "path": ".nojekyll",
+   "http_status": 200,
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "matches": true
+  },
+  {
+   "path": "01-publish/CORRECTION-01-ARCHIVE-IDENTITY.json",
+   "http_status": 200,
+   "bytes": 31914,
+   "sha256": "1d0289aa13659162b9e073767a407d1d8601bfc8135d497b790368f2e05a4c86",
+   "matches": true
+  },
+  {
+   "path": "01-publish/CORRECTION-01-VERIFICATION-SUMMARY.json",
+   "http_status": 200,
+   "bytes": 6153,
+   "sha256": "a5e0b0c18d75274317919a844d4ee5051549682c8ec4017764ba5e99ee561ce4",
+   "matches": true
+  },
+  {
+   "path": "01-publish/README.md",
+   "http_status": 200,
+   "bytes": 2778,
+   "sha256": "42e20ddeee5e518f70196b659f7e279d72a373c9907fe4ad48a4503fc1ec4b53",
+   "matches": true
+  },
+  {
+   "path": "01-publish/SHA256SUMS.txt",
+   "http_status": 200,
+   "bytes": 20584,
+   "sha256": "d5276ec6e12315eb8626fc060e13ad15ef0b824dfa6e50db7d6c2c2246548912",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/c3_p0_freeze_input.py",
+   "http_status": 200,
+   "bytes": 4948,
+   "sha256": "c4ede42af6375680ac2119b8c9d02ebc4c9930fda58d3ed5d5c4458712ab071c",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/c3_p1_run_repro_tests.py",
+   "http_status": 200,
+   "bytes": 7545,
+   "sha256": "f593bd453859842dc28b69ca38e09f309e61ea2d6d691ef4e607564ceab49659",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/c3_p2_write_reports.py",
+   "http_status": 200,
+   "bytes": 17066,
+   "sha256": "607ec438d53e34942cedc84adecf1c4937b4bd544e456f58b3d0667970806c5e",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/c3_p3_build_archive.py",
+   "http_status": 200,
+   "bytes": 6855,
+   "sha256": "ce34049be5517962bb566a126459e983a2ec9498b85fbfe6c38294f7b8c3f00f",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/c3_p4_deploy_verify.py",
+   "http_status": 200,
+   "bytes": 11865,
+   "sha256": "b03ce95d171c1724dc34e1fe95f7cf24497c52b0268aa0ef3753402487e647e2",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/p0_freeze_input.py",
+   "http_status": 200,
+   "bytes": 10932,
+   "sha256": "658a0c1027ab1e64232b98d6a91a187ca091aa83209ccf89e62e20df12035c82",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/p1_generate_publish.py",
+   "http_status": 200,
+   "bytes": 8948,
+   "sha256": "346eaf2d302f94953b06db30a36bd26891ae3b162e362c59f5f4b06c71e75fd0",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/p2_generate_publish_manifest.py",
+   "http_status": 200,
+   "bytes": 8592,
+   "sha256": "efe4944b2306e936ad0edb4fe5f0f90b973a212c4563ad75f5ceed914a482689",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/p3_build_final_archive.py",
+   "http_status": 200,
+   "bytes": 3851,
+   "sha256": "760602af439401edb3965fc353805188131c79e73a1562a43dde923d6e75339d",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/p4_verify_archive.py",
+   "http_status": 200,
+   "bytes": 9472,
+   "sha256": "481c6ccb89e921b63d37f0cbdaa0e0d8b04c8d4744944d09ae6e8b3433c08478",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/p5_generate_external_identity.py",
+   "http_status": 200,
+   "bytes": 10267,
+   "sha256": "43d3c4b40db11eb9274f03b2b27f823aa5daef66a581b30f3e969e1c51f1829c",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/p6_deploy_and_verify.py",
+   "http_status": 200,
+   "bytes": 11441,
+   "sha256": "36226539afd83e1303df220f9115bc78975f4e0a39b8fb7e93963380148e1251",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/p7_write_reports.py",
+   "http_status": 200,
+   "bytes": 9835,
+   "sha256": "5bbbdd63934a1b666c8f941d049f5537f0e26f68ac793faf2be7c1a1926c938e",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/p8_write_delivery_docs.py",
+   "http_status": 200,
+   "bytes": 5618,
+   "sha256": "53f7224da58edd919dc792c808fecd1bf06a4f88a401f2523eb1a562e751d5b8",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/portable_paths.py",
+   "http_status": 200,
+   "bytes": 6213,
+   "sha256": "268a3374ab912568a438984114f35799e3eecc8f0d01af0c2e53fe9e4c18810a",
+   "matches": true
+  },
+  {
+   "path": "02-scripts/run_all_verifications.py",
+   "http_status": 200,
+   "bytes": 13257,
+   "sha256": "2c683b32f9e6c570d4d3f6f8c5e400576c9fd175bdfabc2845c3f0d50bcd3490",
+   "matches": true
+  },
+  {
+   "path": "03-logs/C3-INPUT-FREEZE-LOG.json",
+   "http_status": 200,
+   "bytes": 67860,
+   "sha256": "ffa74d31288c4c87335d9b476530ff4d9d6560aa123c3250cbe800724625a324",
+   "matches": true
+  },
+  {
+   "path": "03-logs/CORRECTION-02-VERIFICATION-SUMMARY.json",
+   "http_status": 200,
+   "bytes": 2287,
+   "sha256": "ece2f9fd2b8e154d0e745cc2c57b1e9880a2ec6b3929dfc96ae0229ecc55d2e7",
+   "matches": true
+  },
+  {
+   "path": "03-logs/DEPLOYMENT-GIT-LOG.txt",
+   "http_status": 200,
+   "bytes": 1496,
+   "sha256": "e5b60eaf0179d8a36482391291171f5b99d0dacb38debee10dc48deb15117ffa",
+   "matches": true
+  },
+  {
+   "path": "03-logs/FINAL-ARCHIVE-VERIFICATION-LOG.json",
+   "http_status": 200,
+   "bytes": 1876,
+   "sha256": "054074dfecd5423547da5829d83d9371a4d14916f2723bb559187d7b031905d0",
+   "matches": true
+  },
+  {
+   "path": "03-logs/FINAL-BUILD-LOG.json",
+   "http_status": 200,
+   "bytes": 1126,
+   "sha256": "5bd2f22c64f1b3b581bad5bde8dc8f70af8adef209cd777a3de200b409628b7f",
+   "matches": true
+  },
+  {
+   "path": "03-logs/FINAL-DEPLOYMENT-VERIFICATION-LOG.json",
+   "http_status": 200,
+   "bytes": 71859,
+   "sha256": "24bcca3e859494d335a878ee46f0c85f666e1b427e0f026c5f41dd6d9899540a",
+   "matches": true
+  },
+  {
+   "path": "03-logs/FINAL-EXECUTION-SUMMARY.json",
+   "http_status": 200,
+   "bytes": 2287,
+   "sha256": "ece2f9fd2b8e154d0e745cc2c57b1e9880a2ec6b3929dfc96ae0229ecc55d2e7",
+   "matches": true
+  },
+  {
+   "path": "03-logs/FINAL-EXTERNAL-IDENTITY-LOG.json",
+   "http_status": 200,
+   "bytes": 765,
+   "sha256": "ac811e7a0347b2788c5d6bb7fbedf61c44bfe91691f5448b71e383b44623a460",
+   "matches": true
+  },
+  {
+   "path": "03-logs/FINAL-HASH-VERIFICATION-LOG.json",
+   "http_status": 200,
+   "bytes": 365,
+   "sha256": "fcf2b013e1d7297e59be8217acac6be6661c163bc8f9f9bff18c9f98397e0e17",
+   "matches": true
+  },
+  {
+   "path": "03-logs/FINAL-PUBLISH-BUILD-LOG.json",
+   "http_status": 200,
+   "bytes": 1128,
+   "sha256": "dd6234b13d907eaafc687b49a91e840a6e838a0fbd9c046678cc496eb618567d",
+   "matches": true
+  },
+  {
+   "path": "03-logs/FINAL-PUBLISH-MANIFEST-LOG.json",
+   "http_status": 200,
+   "bytes": 561,
+   "sha256": "ea100f39fdc65469f13c09c6d019a0d580060958bdc5e1c58753dc2ec96fb458",
+   "matches": true
+  },
+  {
+   "path": "03-logs/INPUT-DEPLOYMENT-VERIFICATION.json",
+   "http_status": 200,
+   "bytes": 444,
+   "sha256": "452626767e3435755b2bb9c38ba185d5251a1816ac95c95cf94c1116719b773f",
+   "matches": true
+  },
+  {
+   "path": "03-logs/INPUT-FREEZE-LOG.json",
+   "http_status": 200,
+   "bytes": 28340,
+   "sha256": "b64e6e873bc169b76802ed2aab9a99b918ed26b4f0337a918c66c543493f9883",
+   "matches": true
+  },
+  {
+   "path": "03-logs/INPUT-ZIP-RECONCILIATION.json",
+   "http_status": 200,
+   "bytes": 2711,
+   "sha256": "0ba6543c9e0165dff63a9011295e25dc5088d1d58bc8ac6c2ee031737661c1cd",
+   "matches": true
+  },
+  {
+   "path": "03-logs/c3_p1_stderr.log",
+   "http_status": 200,
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "matches": true
+  },
+  {
+   "path": "03-logs/c3_p1_stdout.json",
+   "http_status": 200,
+   "bytes": 2606,
+   "sha256": "6cc7f24ab6e94c004ae84135e293821001ba9dfa7eb46dc27dce9fa367b163c1",
+   "matches": true
+  },
+  {
+   "path": "03-logs/c3_p4_stderr.log",
+   "http_status": 200,
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "matches": true
+  },
+  {
+   "path": "03-logs/c3_p4_stdout.json",
+   "http_status": 200,
+   "bytes": 30413,
+   "sha256": "8a4a06161d6d34e40da30f1bb2cded5155a7409ef935e313231a1676820e96fb",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p0_stderr.log",
+   "http_status": 200,
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p0_stdout.json",
+   "http_status": 200,
+   "bytes": 298,
+   "sha256": "2437a8c63259194aef548a1dbc1b716723c82b5f57bf8bff4cc21a09037e7d33",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p1_stderr.log",
+   "http_status": 200,
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p1_stdout.json",
+   "http_status": 200,
+   "bytes": 1156,
+   "sha256": "48ed67d85bffc06437f047fb9057c19e9f9b2f062892c83c5934ad59d2c706a7",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p2_stderr.log",
+   "http_status": 200,
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p2_stdout.json",
+   "http_status": 200,
+   "bytes": 577,
+   "sha256": "23f5ff8f2e2039b8a0fa2dd1d01c1c7e29190fff18bd407484d7ff39e9eaf53b",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p3_stderr.log",
+   "http_status": 200,
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p3_stdout.json",
+   "http_status": 200,
+   "bytes": 1151,
+   "sha256": "7734c59df4e9fba1eee1cb184431041114b4844b568730e0855009e346f988f8",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p4-portable-test/FINAL-ARCHIVE-VERIFICATION-LOG.json",
+   "http_status": 200,
+   "bytes": 2353,
+   "sha256": "244b33ae8b14383380bda285337f57a5c9df4ff145de3851a96a08a5d022df3c",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p4-portable-test/FINAL-HASH-VERIFICATION-LOG.json",
+   "http_status": 200,
+   "bytes": 374,
+   "sha256": "8cb87bf1615f7dbe67088c54446ecbbce5e95d2897c66fffe09216ab6bc62830",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p4_stderr.log",
+   "http_status": 200,
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p4_stdout.json",
+   "http_status": 200,
+   "bytes": 334,
+   "sha256": "1fb50086ec681d8a054e7005c355441a5e8b3d215b33f1d02e94017d14a1dff1",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p5_stderr.log",
+   "http_status": 200,
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p5_stdout.json",
+   "http_status": 200,
+   "bytes": 783,
+   "sha256": "c667ed4d54873268fd49be2c111edced07420487a6ca88b6ec3b19dd56e90277",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p6_stderr.log",
+   "http_status": 200,
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p6_stdout.json",
+   "http_status": 200,
+   "bytes": 1095,
+   "sha256": "d921f45ef8c6d6a27f1607dc506e1621e832c0817c5e2e650f857f3e93664990",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p7_stderr.log",
+   "http_status": 200,
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "matches": true
+  },
+  {
+   "path": "03-logs/p7_stdout.json",
+   "http_status": 200,
+   "bytes": 344,
+   "sha256": "fe5eef6308d39f2acefdb1de2f351bef1f29383c8e7c1009e3fc565a2c97f50f",
+   "matches": true
+  },
+  {
+   "path": "04-external-identity/FINAL-ARCHIVE-IDENTITY.json",
+   "http_status": 200,
+   "bytes": 4208,
+   "sha256": "ff168b53cdd002fc2448ffca6227962d68973f710ba86f231a2fd3186cacfe87",
+   "matches": true
+  },
+  {
+   "path": "04-external-identity/FINAL-ARCHIVE-MEMBER-LIST.txt",
+   "http_status": 200,
+   "bytes": 21085,
+   "sha256": "da35f90a80582128f8325bf037cf329ca3892893bbd7358856aa77a21f3c4298",
+   "matches": true
+  },
+  {
+   "path": "04-external-identity/FINAL-ARCHIVE-SHA256.txt",
+   "http_status": 200,
+   "bytes": 146,
+   "sha256": "01405e7074a8aa7618dde4e4aac0dcc01f8c0abc72c21279b0c91217e8043f5e",
+   "matches": true
+  },
+  {
+   "path": "04-external-identity/FINAL-DELIVERY-RECEIPT.md",
+   "http_status": 200,
+   "bytes": 1684,
+   "sha256": "51ad25ee3ff62503e1a4005f2e85a88c53ffd6aaf1348944840d81e021769233",
+   "matches": true
+  },
+  {
+   "path": "04-external-identity/FINAL-PUBLISH-MANIFEST.json",
+   "http_status": 200,
+   "bytes": 30693,
+   "sha256": "9c76fcaf9bc56ca039ceb1e37b24df16e7462ab9da94a3f1df9d0264ae180887",
+   "matches": true
+  },
+  {
+   "path": "05-reports/CORRECTION-03-EXECUTIVE-SUMMARY.md",
+   "http_status": 200,
+   "bytes": 1829,
+   "sha256": "480bdb328b527e11a6e2bcf157a4562e37bf7e055b5309b4f50efcf9cd44ec19",
+   "matches": true
+  },
+  {
+   "path": "05-reports/CORRECTION-03-FINAL-REPORT.md",
+   "http_status": 200,
+   "bytes": 2168,
+   "sha256": "16fa50a69ae15d6055d4ba1188f7ceff26a0df7a76faf35595f4535dae053daf",
+   "matches": true
+  },
+  {
+   "path": "05-reports/CORRECTION-03-ISSUE-AND-RESOLUTION-MATRIX.md",
+   "http_status": 200,
+   "bytes": 1902,
+   "sha256": "9f9d69d8d4a33bcdd1dfaa58de62695c5b0a3c42693be0e333024581e9d199d5",
+   "matches": true
+  },
+  {
+   "path": "05-reports/CORRECTION-03-REPRODUCIBILITY-REPORT.md",
+   "http_status": 200,
+   "bytes": 4111,
+   "sha256": "34bdeb345ed844d602ff6f751762f7fe26f63b1c2689fc0cb96fa198084318e8",
+   "matches": true
+  },
+  {
+   "path": "05-reports/CORRECTION-03-UNRESOLVED-ISSUES.md",
+   "http_status": 200,
+   "bytes": 1396,
+   "sha256": "abeaa777183fc8c5f2047a1ca9d94df3da8670d66fafcc5a25cce54a43df2a54",
+   "matches": true
+  },
+  {
+   "path": "05-reports/CORRECTION-03-VERIFICATION-SUMMARY.json",
+   "http_status": 200,
+   "bytes": 1259,
+   "sha256": "a07ea1b25b575920be24eabcecbd3ac2da86e3b0318469f49b4eee7930f69fd0",
+   "matches": true
+  },
+  {
+   "path": "06-repro-tests/C1-DEFAULT-NO-ARGS.json",
+   "http_status": 200,
+   "bytes": 1538,
+   "sha256": "0faf2ca9894f433e3878c818ea66ac23ec7e98a9c508072c3223acc7cf892b1a",
+   "matches": true
+  },
+  {
+   "path": "06-repro-tests/C2-EXPLICIT-ARGS-INDEPENDENT-COPY.json",
+   "http_status": 200,
+   "bytes": 1693,
+   "sha256": "03ccc3ba0f2dcd99e5dae2e19f6b3e2f7ea790584cd9ff61ece886fd662b4916",
+   "matches": true
+  },
+  {
+   "path": "06-repro-tests/C3-ERR-FROZEN-OVERLAP.json",
+   "http_status": 200,
+   "bytes": 606,
+   "sha256": "5f3f8a6a732d3dd61f347b65922fe5e81bb3898f5b033499b7d86c9a58565d74",
+   "matches": true
+  },
+  {
+   "path": "06-repro-tests/C3-ERR-INPUT-OUTPUT-OVERLAP.json",
+   "http_status": 200,
+   "bytes": 674,
+   "sha256": "3f0c856f0a6dc0430e7bc3591f93024607e24c874eef6eafbe4380418abb9fed",
+   "matches": true
+  },
+  {
+   "path": "06-repro-tests/C3-ERR-INVALID-ROOT.json",
+   "http_status": 200,
+   "bytes": 607,
+   "sha256": "9d2890a901028e6f5af5c264d938856b31dc56829b0fe63fdd2b677ea43736f2",
+   "matches": true
+  },
+  {
+   "path": "06-repro-tests/C3-ERR-MISSING-PUBLISH.json",
+   "http_status": 200,
+   "bytes": 606,
+   "sha256": "ee891c4c2588b794ff5eb34422baa54e077cb98b38a60d481d6f43614a1010c0",
+   "matches": true
+  },
+  {
+   "path": "06-repro-tests/C3-ERR-MISSING-ZIP.json",
+   "http_status": 200,
+   "bytes": 611,
+   "sha256": "616378bd1c0e21899c698668418ac522302fe7df4211ef262b0df730ff73a187",
+   "matches": true
+  },
+  {
+   "path": "06-repro-tests/C3-ERR-UNWRITABLE-OUTPUT.json",
+   "http_status": 200,
+   "bytes": 732,
+   "sha256": "4e5e02cc2687613462c832a6f731529c76c66e6a6009bb505cf025fca8cbe090",
+   "matches": true
+  },
+  {
+   "path": "06-repro-tests/C4-CWD-EXTERNAL-TEMP.json",
+   "http_status": 200,
+   "bytes": 1475,
+   "sha256": "0a48f88912446de980c297ac6f8215c88ccf224bc4b74011aced05a9d6dbf22f",
+   "matches": true
+  },
+  {
+   "path": "06-repro-tests/C4-CWD-OTHER-DISK.json",
+   "http_status": 200,
+   "bytes": 1436,
+   "sha256": "288beee4694e942796c37512881dfdf9ad2ceef1bb424c4617d9f79e49487617",
+   "matches": true
+  },
+  {
+   "path": "06-repro-tests/C4-CWD-PROJECT-ROOT.json",
+   "http_status": 200,
+   "bytes": 1452,
+   "sha256": "39e26affa3d9e7ce3043df2e1c8893f53a2e64794f539e9e278d0715f6d6060d",
+   "matches": true
+  },
+  {
+   "path": "06-repro-tests/OLD-NEW-COMPARISON.json",
+   "http_status": 200,
+   "bytes": 403,
+   "sha256": "c19f03113211e4664fa2aff5efbebc779925c7f8b0b902f3ebb4031b03c955d2",
+   "matches": true
+  },
+  {
+   "path": "06-repro-tests/REPRO-TEST-SUMMARY.json",
+   "http_status": 200,
+   "bytes": 2527,
+   "sha256": "39a7b6f625013c914e4a249a94ddc89077b1c33717ac52dda67eb89d11d381f9",
+   "matches": true
+  },
+  {
+   "path": "06-repro-tests/SCRIPT-INVENTORY.json",
+   "http_status": 200,
+   "bytes": 8096,
+   "sha256": "2c03a95f87c2aaa7111bd9781404ea565ddd60c45a7dca18a1c25555ac84ba69",
+   "matches": true
+  },
+  {
+   "path": "06-repro-tests/SCRIPT-INVENTORY.md",
+   "http_status": 200,
+   "bytes": 2787,
+   "sha256": "5386eb073ee081670c63197ad66e7dd434b1667374ccca12f3ab21b4d52daf7e",
+   "matches": true
+  },
+  {
+   "path": "FINAL-ARCHIVE.zip.sha256",
+   "http_status": 200,
+   "bytes": 146,
+   "sha256": "01405e7074a8aa7618dde4e4aac0dcc01f8c0abc72c21279b0c91217e8043f5e",
+   "matches": true
+  },
+  {
+   "path": "README.md",
+   "http_status": 200,
+   "bytes": 1030,
+   "sha256": "a56aa32af9675295979d3eb79bdde45533691cda15248c170b5dfae3200dc873",
+   "matches": true
+  },
+  {
+   "path": "index.html",
+   "http_status": 200,
+   "bytes": 1221,
+   "sha256": "08264d953d3e137f0d4f29b791e291c2a232789418a00d17827fb561ff7488bc",
+   "matches": true
+  }
+ ]
+}

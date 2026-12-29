@@ -1,0 +1,18 @@
+{
+ "generated_at_utc": "2026-12-29T09:23:48.932606+00:00",
+ "script_version": "p6_deploy_and_verify.py/1.0",
+ "repo": "https://github.com/t528490844-wq/dlos-glm-phase2-stability-evidence-final-closure-02-correction-02",
+ "pages_url": "https://t528490844-wq.github.io/dlos-glm-phase2-stability-evidence-final-closure-02-correction-02/",
+ "publish_base_url": "https://t528490844-wq.github.io/dlos-glm-phase2-stability-evidence-final-closure-02-correction-02/01-publish/",
+ "archive_download_url": "https://t528490844-wq.github.io/dlos-glm-phase2-stability-evidence-final-closure-02-correction-02/archive/DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-02.zip",
+ "repo_created": false,
+ "pages_action": "existing",
+ "deployed_at_utc": "2026-12-29T09:17:39.388846+00:00",
+ "checked_files": 188,
+ "matched_files": 188,
+ "publish_files_checked": 177,
+ "publish_files_matched": 177,
+ "mismatches": [],
+ "DEPLOYMENT_IDENTITY_STATUS": "PASS",
+ "note": "All URI fetches compared exact byte length and SHA-256 against frozen local files; HTTP 200 alone is not accepted."
+}

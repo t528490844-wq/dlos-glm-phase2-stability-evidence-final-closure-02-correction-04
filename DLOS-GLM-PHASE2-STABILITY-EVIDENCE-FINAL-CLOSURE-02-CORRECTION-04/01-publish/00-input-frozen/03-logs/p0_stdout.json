@@ -1,0 +1,9 @@
+{
+ "INPUT_BASELINE_STATUS": "PASS",
+ "input_file_count": 177,
+ "input_total_bytes": 36379717,
+ "input_zip_size_bytes": 32580742,
+ "input_zip_sha256": "520e9fe159de5c8b1e0de7ad8856c6eaab25911bb9b5631d138ffe1e3460f511",
+ "distinct_zip_identities": 3,
+ "input_zip_independent_unpack": true
+}

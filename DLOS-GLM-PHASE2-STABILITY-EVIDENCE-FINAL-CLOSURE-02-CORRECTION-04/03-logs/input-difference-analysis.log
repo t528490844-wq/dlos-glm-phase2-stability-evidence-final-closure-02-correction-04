@@ -1,0 +1,73 @@
+{
+ "generated_at_utc": "2026-12-29T10:30:07.129046+00:00",
+ "script_version": "c4_p0_freeze_inputs.py/1.0",
+ "local_only": [
+  {
+   "path": "06-repro-tests/CORRECTION-03-ARCHIVE-IDENTITY.json",
+   "bytes": 1438,
+   "sha256": "9e8109306179e1d5452b3a9ee53f5014a035521b36181f4f8dd6612263958974"
+  },
+  {
+   "path": "06-repro-tests/FINAL-ARCHIVE-MEMBER-LIST.txt",
+   "bytes": 90018,
+   "sha256": "4be8295308beae50887843d54a73055e6c7307d4f79b93757596dc4ea73dbbcd"
+  },
+  {
+   "path": "06-repro-tests/FINAL-ARCHIVE-SHA256.txt",
+   "bytes": 147,
+   "sha256": "fbc4b2cc8cdf912ac280657483f736b511aeae4ba2a6939d3d104b8ccc6fe554"
+  },
+  {
+   "path": "06-repro-tests/FINAL-DIRECTORY-INVENTORY.json",
+   "bytes": 122532,
+   "sha256": "5fb142629161ca70e9fa0658722d10ac940f3092a07d2b675e53206cb5a7c601"
+  }
+ ],
+ "zip_only": [],
+ "same_path_different_bytes": [],
+ "same_name_different_path": [
+  {
+   "filename": "final-archive-member-list.txt",
+   "local_paths": [
+    "00-input-frozen/04-external-identity/FINAL-ARCHIVE-MEMBER-LIST.txt",
+    "04-external-identity/FINAL-ARCHIVE-MEMBER-LIST.txt",
+    "06-repro-tests/FINAL-ARCHIVE-MEMBER-LIST.txt"
+   ],
+   "zip_paths": [
+    "00-input-frozen/04-external-identity/FINAL-ARCHIVE-MEMBER-LIST.txt",
+    "04-external-identity/FINAL-ARCHIVE-MEMBER-LIST.txt"
+   ]
+  },
+  {
+   "filename": "final-archive-sha256.txt",
+   "local_paths": [
+    "00-input-frozen/04-external-identity/FINAL-ARCHIVE-SHA256.txt",
+    "04-external-identity/FINAL-ARCHIVE-SHA256.txt",
+    "06-repro-tests/FINAL-ARCHIVE-SHA256.txt"
+   ],
+   "zip_paths": [
+    "00-input-frozen/04-external-identity/FINAL-ARCHIVE-SHA256.txt",
+    "04-external-identity/FINAL-ARCHIVE-SHA256.txt"
+   ]
+  }
+ ],
+ "local_only_count": 4,
+ "zip_only_count": 0,
+ "same_path_different_bytes_count": 0,
+ "local_only_bytes": 214135,
+ "zip_only_bytes": 0,
+ "count_delta_local_minus_zip": 4,
+ "bytes_delta_local_minus_zip": 214135,
+ "external_desktop_c3_files": [
+  {
+   "path": "C:\\Users\\SHAONVDEMENG\\Desktop\\CORRECTION-03-DELIVERY-SUMMARY.md",
+   "bytes": 4822,
+   "sha256": "d08fe15b8fc0db8c490e1bcaee4c91a0e27f3bd7febd1e592e91c13c31e9632d"
+  },
+  {
+   "path": "C:\\Users\\SHAONVDEMENG\\Desktop\\CORRECTION-03-EXTERNAL-ARCHIVE-IDENTITY.json",
+   "bytes": 2141,
+   "sha256": "9d45aa8cc38409d1d6576bc37270f5b7c0cd58b46043565d55c653d56a1b540f"
+  }
+ ]
+}

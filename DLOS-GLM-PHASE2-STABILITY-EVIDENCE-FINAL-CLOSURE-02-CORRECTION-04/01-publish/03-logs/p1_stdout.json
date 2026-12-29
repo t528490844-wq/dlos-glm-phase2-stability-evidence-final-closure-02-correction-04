@@ -1,0 +1,28 @@
+{
+ "generated_at_utc": "2026-12-29T08:25:37.249139+00:00",
+ "script_version": "p1_generate_publish.py/1.0",
+ "source_frozen_dir": "C:/Users/SHAONVDEMENG/Desktop\\DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-02\\00-input-frozen",
+ "publish_dir": "C:/Users/SHAONVDEMENG/Desktop\\DLOS-GLM-PHASE2-STABILITY-EVIDENCE-FINAL-CLOSURE-02-CORRECTION-02\\01-publish",
+ "publish_file_count": 177,
+ "publish_total_bytes": 36387161,
+ "repaired_files": [
+  "01-publish/FINAL-CLAIM-TO-EVIDENCE-MATRIX.json",
+  "01-publish/FINAL-VERDICT-MATRIX.json",
+  "02-scripts/s3_inventory_and_identity.py",
+  "02-scripts/s5_claim_to_evidence.py",
+  "CORRECTION-01-EXECUTIVE-SUMMARY.md",
+  "CORRECTION-01-FINAL-REPORT.md",
+  "CORRECTION-01-ISSUE-AND-RESOLUTION-MATRIX.md",
+  "CORRECTION-01-REPRODUCIBILITY-REPORT.md",
+  "CORRECTION-01-UNRESOLVED-ISSUES.md",
+  "CORRECTION-01-VERIFICATION-SUMMARY.json",
+  "README.md"
+ ],
+ "generated_in_p2": [
+  "CORRECTION-01-ARCHIVE-IDENTITY.json",
+  "CORRECTION-01-ARCHIVE-IDENTITY.md",
+  "SHA256SUMS.txt"
+ ],
+ "historical_evidence_untouched": true,
+ "PUBLISH_DIRECTORY_STATUS": "REPAIRED_PENDING_P2"
+}

@@ -1,0 +1,66 @@
+{
+ "generated_at_utc": "2026-12-29T11:15:43.776302+00:00",
+ "script_version": "c4_p9_sync_final_reports.py/1.0",
+ "checked_files": 8,
+ "matched_files": 8,
+ "mismatches": [],
+ "results": [
+  {
+   "path": "07-correction-04/evidence/05-reports/CORRECTION-04-VERIFICATION-SUMMARY.json",
+   "http_status": 200,
+   "bytes": 3294,
+   "sha256": "948004186cd7667a99ed11250fc32b4f447e6f930712e0d4a8cf127fe2b37273",
+   "matches": true
+  },
+  {
+   "path": "07-correction-04/evidence/05-reports/CORRECTION-04-FINAL-REPORT.md",
+   "http_status": 200,
+   "bytes": 1900,
+   "sha256": "d31a20d87eefbe39f4b544e35c27b9accd72abc49f2197d914e4ed753b19206b",
+   "matches": true
+  },
+  {
+   "path": "07-correction-04/evidence/05-reports/CORRECTION-04-EXECUTIVE-SUMMARY.md",
+   "http_status": 200,
+   "bytes": 656,
+   "sha256": "225505d5f8e7a28e2bac969a24686f098f277308bdb2ca150df11874215e2259",
+   "matches": true
+  },
+  {
+   "path": "07-correction-04/evidence/05-reports/CORRECTION-04-REPRODUCIBILITY-REPORT.md",
+   "http_status": 200,
+   "bytes": 737,
+   "sha256": "b027185075315ac25de7cbbc5f9139f5f34409092307d32f795b9e7c77ad31f7",
+   "matches": true
+  },
+  {
+   "path": "07-correction-04/evidence/05-reports/CORRECTION-04-ISSUE-AND-RESOLUTION-MATRIX.md",
+   "http_status": 200,
+   "bytes": 933,
+   "sha256": "92aa9cda233333df1e2033eb8d254dcb699ba74e2cd3b214431106363c3b9594",
+   "matches": true
+  },
+  {
+   "path": "07-correction-04/evidence/05-reports/CORRECTION-04-UNRESOLVED-ISSUES.md",
+   "http_status": 200,
+   "bytes": 434,
+   "sha256": "f1e8aeadaeb3ca39d3d111dcc40dff5a64c089317a52e545e824cd87883c7b5e",
+   "matches": true
+  },
+  {
+   "path": "07-correction-04/evidence/03-logs/deployment-verification.log",
+   "http_status": 200,
+   "bytes": 280607,
+   "sha256": "21cb98e16e2e4859b2f17f350bca9415d624222aa46cc983b113baeeec96dee4",
+   "matches": true
+  },
+  {
+   "path": "07-correction-04/evidence/CORRECTION-04-DEPLOYMENT-MANIFEST.json",
+   "http_status": 200,
+   "bytes": 129299,
+   "sha256": "81f2229e99717e800f35a08b26ede9b355d65b4aa6df171c557e5ba238a1bc14",
+   "matches": true
+  }
+ ],
+ "SYNC_VERIFICATION_STATUS": "PASS"
+}

@@ -1,0 +1,1057 @@
+{
+ "generated_at_utc": "2026-12-29T09:46:50.248684+00:00",
+ "script_version": "c3_p4_deploy_verify.py/1.0",
+ "repo": "https://github.com/t528490844-wq/dlos-glm-phase2-stability-evidence-final-closure-02-correction-03",
+ "pages_url": "https://t528490844-wq.github.io/dlos-glm-phase2-stability-evidence-final-closure-02-correction-03/",
+ "repo_created": true,
+ "checked_files": 261,
+ "matched_files": 87,
+ "mismatches": [
+  {
+   "path": "01-publish/00-input-frozen/FINAL-ARCHIVE-BYTE-ACCOUNTING.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-ARCHIVE-IDENTITY.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-ARCHIVE-MEMBER-COMPARISON.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-ARCHIVE-STRUCTURE-ANALYSIS.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-AUDIT-A-G-VERDICT-REVIEW.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-CHANGELOG.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-CLAIM-TO-EVIDENCE-MATRIX.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-CLOSURE-02-PACKAGE-IDENTITY.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-CLOSURE-02-REPORT.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-CLOSURE-02-SHA256SUMS.txt",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-DELIVERABLE-INVENTORY.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-E3-E4-STATUS-REVIEW.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-EVIDENCE-COVERAGE-REPORT.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-EVIDENCE-TRACEABILITY.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-EXECUTIVE-SUMMARY.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-GLOBAL-CONSISTENCY-MATRIX.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-HASH-COVERAGE-MATRIX.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-HISTORICAL-MATRIX-REVIEW.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-MISSING-EVIDENCE-REVIEW.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-PACKAGE-IDENTITY.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-REPRODUCIBILITY-REPORT.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-RUN04-VIDEO-REVIEW.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-SHA256SUMS.txt",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-SHARD-RECONSTRUCTION-REPORT.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-SOURCE-TO-OUTPUT-MAP.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-UNRESOLVED-ISSUES.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-VALIDATION-LOG.txt",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-VALIDATION-SCRIPTS/README.txt",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-VALIDATION-SCRIPTS/f1_archive_structure_accounting.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-VALIDATION-SCRIPTS/f2_video_decode_boundaries.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-VALIDATION-SCRIPTS/f3_matrix_consistency_e34.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-VERDICT-MATRIX.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-VIDEO-BOUNDARY-MATRIX.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FINAL-VIDEO-FILE-INTEGRITY.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-000-144726Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-000-144726Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-001-150234Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-001-150234Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-002-151737Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-002-151737Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-003-153240Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-003-153240Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-004-154743Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-004-154743Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-005-160247Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-005-160247Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-006-161750Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-006-161750Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-007-163253Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-007-163253Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-008-164756Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-008-164756Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-009-170259Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-009-170259Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-010-171802Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-010-171802Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-011-173306Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-011-173306Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-012-174809Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/FRAME-EVIDENCE/seg-012-174809Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/README.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/_inv_tmp.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/_p1_inputs.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/_p2_archive_forensics.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/_p3_video.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/00-input-frozen/_p45_data.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-ARCHIVE-BYTE-ACCOUNTING.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-ARCHIVE-IDENTITY.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-ARCHIVE-MEMBER-COMPARISON.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-ARCHIVE-STRUCTURE-ANALYSIS.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-AUDIT-A-G-VERDICT-REVIEW.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-CHANGELOG.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-CLAIM-TO-EVIDENCE-MATRIX.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-CLOSURE-02-PACKAGE-IDENTITY.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-CLOSURE-02-REPORT.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-CLOSURE-02-SHA256SUMS.txt",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-DELIVERABLE-INVENTORY.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-E3-E4-STATUS-REVIEW.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-EVIDENCE-COVERAGE-REPORT.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-EVIDENCE-TRACEABILITY.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-EXECUTIVE-SUMMARY.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-GLOBAL-CONSISTENCY-MATRIX.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-HASH-COVERAGE-MATRIX.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-HISTORICAL-MATRIX-REVIEW.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-MISSING-EVIDENCE-REVIEW.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-PACKAGE-IDENTITY.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-REPRODUCIBILITY-REPORT.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-RUN04-VIDEO-REVIEW.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-SHA256SUMS.txt",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-SHARD-RECONSTRUCTION-REPORT.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-SOURCE-TO-OUTPUT-MAP.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-UNRESOLVED-ISSUES.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-VALIDATION-LOG.txt",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-VALIDATION-SCRIPTS/README.txt",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-VALIDATION-SCRIPTS/f1_archive_structure_accounting.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-VALIDATION-SCRIPTS/f2_video_decode_boundaries.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-VALIDATION-SCRIPTS/f3_matrix_consistency_e34.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-VERDICT-MATRIX.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-VIDEO-BOUNDARY-MATRIX.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FINAL-VIDEO-FILE-INTEGRITY.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-000-144726Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-000-144726Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-001-150234Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-001-150234Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-002-151737Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-002-151737Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-003-153240Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-003-153240Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-004-154743Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-004-154743Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-005-160247Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-005-160247Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-006-161750Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-006-161750Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-007-163253Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-007-163253Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-008-164756Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-008-164756Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-009-170259Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-009-170259Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-010-171802Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-010-171802Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-011-173306Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-011-173306Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-012-174809Z-first.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/FRAME-EVIDENCE/seg-012-174809Z-last.png",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/README.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/_inv_tmp.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/_p1_inputs.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/_p2_archive_forensics.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/_p3_video.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/01-publish/_p45_data.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/02-scripts/s0_freeze_input.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/02-scripts/s1_archive_byte_accounting.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/02-scripts/s2_video_frame_verification.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/02-scripts/s3_inventory_and_identity.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/02-scripts/s4_global_consistency.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/02-scripts/s5_claim_to_evidence.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/02-scripts/s6_update_publish_reports.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/02-scripts/s7_final_verification.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/02-scripts/s8_write_root_reports.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/02-scripts/s9_build_final_archive.py",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s0_freeze_input.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s1_archive_byte_accounting.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s1_archive_byte_accounting.stderr.log",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s2_video_frame_verification.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s2_video_frame_verification.stderr.log",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s3_inventory_and_identity.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s3_inventory_and_identity.stderr.log",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s4_global_consistency.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s4_global_consistency.stderr.log",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s5_claim_to_evidence.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s5_claim_to_evidence.stderr.log",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s6_update_publish_reports.log",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s6_update_publish_reports.stderr.log",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s7_final.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s7_final.stderr.log",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s7_pre.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s7_pre.stderr.log",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s8_write_root_reports.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s8_write_root_reports.stderr.log",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s9_build_final_archive.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s9_pass1.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/03-logs/s9_pass1.stderr.log",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/CORRECTION-01-ARCHIVE-IDENTITY.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/CORRECTION-01-EXECUTIVE-SUMMARY.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/CORRECTION-01-FINAL-REPORT.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/CORRECTION-01-ISSUE-AND-RESOLUTION-MATRIX.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/CORRECTION-01-REPRODUCIBILITY-REPORT.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/CORRECTION-01-UNRESOLVED-ISSUES.md",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/CORRECTION-01-VIDEO-LAST-FRAME-ANALYSIS.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/FILE-LAYER-MAPPING.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "01-publish/INPUT-IDENTITY.json",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  },
+  {
+   "path": "06-repro-tests/DEPLOYMENT-GIT-LOG.txt",
+   "http_status": "ERR",
+   "error": "HTTP Error 404: Not Found",
+   "matches": false
+  }
+ ],
+ "DEPLOYMENT_IDENTITY_STATUS": "FAIL",
+ "note": "Non-overwriting deployment of Correction-03 review materials; Correction-02 site untouched; SHA-256 verified per file."
+}
